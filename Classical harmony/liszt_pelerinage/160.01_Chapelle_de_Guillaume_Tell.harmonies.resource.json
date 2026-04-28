@@ -1,0 +1,29 @@
+{
+  "name": "160.01_chapelle_de_guillaume_tell.harmonies",
+  "type": "table",
+  "path": "160.01_Chapelle_de_Guillaume_Tell.harmonies.tsv",
+  "scheme": "file",
+  "format": "tsv",
+  "mediatype": "text/tsv",
+  "encoding": "utf-8",
+  "dialect": {
+    "csv": {
+      "delimiter": "\t"
+    }
+  },
+  "schema": "https://raw.githubusercontent.com/DCMLab/frictionless_schemas/main/harmonies/3xXaI59c2f9xGQ.schema.yaml",
+  "creator": {
+    "@context": "https://schema.org/",
+    "@type": "SoftwareApplication",
+    "@id": "https://pypi.org/project/ms3/",
+    "name": "ms3",
+    "description": "A parser for MuseScore 3 files and data factory for annotated music corpora.",
+    "author": {
+      "name": "Johannes Hentschel",
+      "@id": "https://orcid.org/0000-0002-1986-9545"
+    },
+    "softwareVersion": "2.4.1"
+  },
+  "git_revision": "50754900d5906c94848c8036d925a2505a417cb5",
+  "git_tag": "v2.0"
+}
