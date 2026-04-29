@@ -1,0 +1,461 @@
+id,chart_date,target_rank,actual_rank,title,artist,peak_rank,weeks_on_chart
+3,1961-07-03,56,57,I Don't Mind,James Brown,47,8
+4,1971-08-07,32,31,You've Got A Friend,"Roberta Flack,Donny Hathaway",29,12
+6,1980-08-02,15,16,The Rose,Bette Midler,3,25
+12,1980-11-15,65,63,Lookin' For Love,Johnny Lee,5,21
+18,1981-01-31,56,55,Kiss On My List,Daryl Hall & John Oates,1,23
+19,1976-10-09,88,87,Here's Some Love,Tanya Tucker,82,5
+22,1971-11-20,18,19,Never My Love,The 5th Dimension,12,11
+34,1978-03-04,30,29,If I Can't Have You,Yvonne Elliman,1,22
+37,1968-04-13,67,65,Foggy Mountain Breakdown,Flatt & Scruggs,55,12
+40,1990-06-09,30,28,The Power,Snap,2,22
+43,1989-02-25,50,48,Two Hearts,Phil Collins,1,18
+46,1972-07-01,12,12,I'll Take You There,The Staple Singers,1,15
+49,1964-08-08,36,36,People,Barbra Streisand,5,19
+51,1980-03-08,66,66,Carrie,Cliff Richard,34,11
+54,1964-09-05,71,73,Last Kiss,J. Frank Wilson & The Cavaliers,2,20
+56,1965-06-19,72,74,I Love You So,Bobbi Martin,70,7
+59,1969-10-11,33,33,Is That All There Is,Peggy Lee,11,10
+62,1985-09-28,90,89,Hurts To Be In Love,Gino Vannelli,57,12
+67,1962-06-16,99,97,Bongo Stomp,Little Joey & The Flips,35,8
+70,1969-11-15,12,12,Hot Fun In The Summertime,Sly & The Family Stone,2,16
+74,1965-03-27,14,12,Nowhere To Run,Martha & The Vandellas,8,11
+78,1988-12-24,46,46,Dial My Heart,The Boys,13,19
+79,1967-07-29,56,58,Cold Sweat - Part 1,James Brown,7,12
+83,1984-04-07,33,34,Red Red Wine,UB40,1,40
+85,1987-08-22,12,10,I Just Can't Stop Loving You,Michael Jackson With Siedah Garrett,1,12
+97,1991-08-10,14,14,Motownphilly,Boyz II Men,3,24
+101,1980-03-08,85,85,A Lesson In Leavin',Dottie West,73,5
+102,1970-09-26,65,66,For The Good Times,Ray Price,11,24
+112,1962-01-27,27,27,Letter Full Of Tears,Gladys Knight & The Pips,19,11
+114,1968-03-30,60,60,Sunshine Of Your Love,Cream,5,26
+119,1970-11-28,61,61,Stand By Me,"David Ruffin,Jimmy Ruffin",61,7
+120,1963-09-28,1,3,Be My Baby,The Ronettes,2,13
+122,1987-02-21,75,74,Have You Ever Loved Somebody,Freddie Jackson,69,9
+123,1960-12-19,64,64,Silent Night,Bing Crosby,54,2
+131,1981-10-31,76,75,I Wouldn't Have Missed It For The World,Ronnie Milsap,20,17
+133,1963-07-20,24,24,Detroit City,Bobby Bare,16,12
+139,1990-09-29,79,79,The Way You Do The Things You Do,UB40,6,25
+145,1961-12-18,22,20,Runaround Sue,Dion,1,14
+147,1961-02-06,32,32,Wheels,The String-A-Longs,3,16
+154,1980-02-09,62,63,Lonely Eyes,Robert John,41,11
+160,1963-04-20,93,91,If You Need Me,Solomon Burke,37,11
+167,1974-06-08,38,39,No Charge,Melba Montgomery,39,10
+169,1961-06-19,96,95,Sea Of Heartbreak,Don Gibson,21,14
+172,1963-06-29,67,69,If You Need Me,Solomon Burke,37,11
+177,1977-02-05,74,74,I've Got Love On My Mind,Natalie Cole,5,21
+182,1974-09-21,67,68,Annie's Song,John Denver,1,17
+183,1979-12-15,34,35,Chiquitita,Abba,29,12
+185,1958-10-27,31,29,Just A Dream,Jimmy Clanton,4,18
+190,1975-02-08,20,20,Never Can Say Goodbye,Gloria Gaynor,9,17
+192,1959-11-02,30,29,Unforgettable,Dinah Washington,17,13
+196,1962-05-12,36,34,Love Me Warm And Tender,Paul Anka,12,12
+199,1980-10-11,40,41,Could I Have This Dance,Anne Murray,33,14
+202,1973-04-21,29,28,Love Train,The O'Jays,1,14
+203,1969-12-06,80,81,"Wonderful World, Beautiful People",Jimmy Cliff,25,11
+210,1971-02-20,22,24,She's A Lady,Tom Jones,2,14
+213,1962-12-29,36,36,Comin' Home Baby,Mel Torme,36,11
+214,1959-02-09,94,95,(Night Time Is) The Right Time,Ray Charles,95,1
+216,1972-04-08,29,30,Do Your Thing,Isaac Hayes,30,11
+217,1981-04-11,60,61,Jessie's Girl,Rick Springfield,1,32
+218,1976-10-09,26,24,Fernando,Abba,13,16
+220,1962-11-17,62,61,Ramblin' Rose,"Nat ""King"" Cole",2,16
+221,1974-09-28,39,38,Feel Like Makin' Love,Roberta Flack,1,16
+222,1973-11-10,49,49,For Ol' Times Sake,Elvis Presley,41,9
+223,1983-09-03,89,89,Wanna Be Startin' Somethin',Michael Jackson,5,15
+224,1969-03-15,18,18,Galveston,Glen Campbell,4,12
+241,1962-12-29,40,38,White Christmas,Bing Crosby,12,13
+242,1991-02-16,50,49,Because I Love You (The Postman Song),Stevie B,1,23
+246,1975-10-11,14,15,Rhinestone Cowboy,Glen Campbell,1,23
+247,1974-01-05,94,93,Last Kiss,J. Frank Wilson & The Cavaliers,2,20
+249,1979-05-19,32,30,Old Time Rock & Roll,Bob Seger,28,18
+251,1969-12-27,97,95,Theme From Electric Surfboard,Brother Jack McDuff,95,2
+253,1962-12-22,10,10,Love Came To Me,Dion,10,11
+257,1968-11-16,38,40,Shape Of Things To Come,Max Frost & The Troopers,22,12
+259,1979-07-14,59,60,Born To Be Alive,Patrick Hernandez,16,19
+260,1971-04-17,4,4,She's A Lady,Tom Jones,2,14
+263,1974-03-02,35,34,Last Kiss,Wednesday,34,18
+264,1967-09-16,43,42,Dandelion,The Rolling Stones,14,8
+265,1972-04-29,33,34,(Last Night) I Didn't Get To Sleep At All,The 5th Dimension,8,16
+267,1964-03-07,47,47,Worried Guy,Johnny Tillotson,37,7
+276,1970-10-17,25,24,Patches,Clarence Carter,4,14
+279,1979-06-30,79,78,Born To Be Alive,Patrick Hernandez,16,19
+280,1967-01-07,87,88,It Takes Two,"Marvin Gaye,Kim Weston",14,12
+284,1966-02-05,29,28,These Boots Are Made For Walkin',Nancy Sinatra,1,14
+288,1964-02-15,32,34,As Usual,Brenda Lee,12,11
+290,1972-11-18,51,52,Long Dark Road,The Hollies,26,11
+291,1978-01-21,74,73,The Way You Do The Things You Do,Rita Coolidge,20,11
+297,1971-12-18,72,71,That's The Way I Feel About Cha,Bobby Womack,27,13
+303,1982-08-21,74,74,Break It To Me Gently,Juice Newton,11,17
+304,1990-04-28,24,26,The Humpty Dance,Digital Underground,11,23
+306,1979-05-12,4,5,In The Navy,Village People,3,18
+307,1980-03-01,5,7,Cruisin',Smokey Robinson,4,25
+312,1980-04-12,69,69,Daydream Believer,Anne Murray,12,17
+314,1965-11-27,8,9,I Got You (I Feel Good),James Brown,3,12
+318,1961-04-03,12,12,Wheels,The String-A-Longs,3,16
+319,1976-06-26,14,15,I Want You,Marvin Gaye,15,13
+320,1972-01-08,100,98,Floy Joy,The Supremes,16,12
+324,1975-07-26,72,73,When Will I Be Loved,Linda Ronstadt,2,19
+325,1974-02-23,85,87,Let Me Get To Know You,Paul Anka,80,8
+330,1967-01-21,70,71,Go Where You Wanna Go,The 5th Dimension,16,10
+331,1974-01-19,22,22,Jungle Boogie,Kool & The Gang,4,22
+334,1984-01-28,73,73,Somebody s Watching Me,Rockwell,2,19
+336,1977-08-13,5,4,(Your Love Has Lifted Me) Higher And Higher,Rita Coolidge,2,27
+338,1981-12-26,84,82,Through The Years,Kenny Rogers,13,15
+343,1971-02-13,9,9,If I Were Your Woman,Gladys Knight & The Pips,9,15
+346,1976-11-06,76,75,Living It Down,Freddy Fender,72,4
+347,1977-07-23,63,62,Sunflower,Glen Campbell,39,11
+349,1991-03-09,85,86,Don t Treat Me Bad,Firehouse,19,23
+351,1975-01-25,55,55,Roll On Down The Highway,Bachman-Turner Overdrive,14,11
+352,1991-11-09,31,31,Good Vibrations,Marky Mark,1,19
+355,1964-06-20,44,42,"I Rise, I Fall",Johnny Tillotson,36,8
+356,1961-07-03,21,20,Dum Dum,Brenda Lee,4,12
+358,1973-02-24,73,73,Superman,Donna Fargo,41,9
+362,1974-02-09,42,43,Last Kiss,Wednesday,34,18
+364,1970-04-04,18,18,Evil Ways,Santana,9,13
+369,1967-01-07,66,66,Kind Of A Drag,The Buckinghams,1,13
+370,1989-10-07,23,24,Kisses On The Wind,Neneh Cherry,8,14
+371,1963-06-29,40,41,Losing You,Brenda Lee,6,13
+372,1983-08-20,95,94,Scarlet Fever,Kenny Rogers,94,2
+377,1973-09-22,68,70,I Can't Stand The Rain,Ann Peebles,38,21
+378,1990-04-28,25,26,The Humpty Dance,Digital Underground,11,23
+380,1974-06-08,41,42,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,3,17
+390,1976-06-26,38,40,Young Hearts Run Free,Candi Staton,20,16
+391,1969-06-07,19,19,It's Your Thing,The Isley Brothers,2,14
+396,1958-09-22,32,33,Fever,Peggy Lee,8,16
+397,1969-12-27,47,48,Kozmic Blues,Janis Joplin,41,9
+400,1975-01-25,53,54,Woman To Woman,Shirley Brown,22,14
+402,1964-10-17,4,5,Last Kiss,J. Frank Wilson & The Cavaliers,2,20
+403,1967-05-13,32,32,I Never Loved A Man (The Way I Love You),Aretha Franklin,9,11
+404,1962-12-08,12,11,He's A Rebel,The Crystals,1,18
+407,1987-05-16,71,72,Wild Horses,Gino Vannelli,55,15
+410,1961-02-20,28,27,Jimmy's Girl,Johnny Tillotson,25,11
+418,1967-12-23,16,17,Chain Of Fools,Aretha Franklin,2,12
+425,1963-02-02,47,48,See See Rider,LaVern Baker,34,11
+430,1984-05-12,77,77,I Want A New Drug,Huey Lewis,6,19
+432,1971-01-09,65,64,One Bad Apple,The Osmonds,1,15
+433,1972-09-23,47,47,If I Could Reach You,The 5th Dimension,10,15
+434,1960-03-07,15,15,Where Or When,Dion,3,16
+439,1963-02-09,6,7,Ruby Baby,Dion,2,13
+443,1981-12-05,99,97,Better Things,The Kinks,92,8
+450,1981-08-22,6,5,Jessie's Girl,Rick Springfield,1,32
+454,1974-09-07,10,11,Feel Like Makin' Love,Roberta Flack,1,16
+455,1962-06-09,31,32,Walk On The Wild Side (Part 1),Jimmy Smith,21,11
+461,1963-03-30,54,56,On Broadway,The Drifters,9,10
+471,1964-01-04,15,14,As Usual,Brenda Lee,12,11
+472,1978-01-28,43,44,Sweet Music Man,Kenny Rogers,44,8
+474,1969-10-18,83,84,Silver Threads And Golden Needles,The Cowsills,74,7
+475,1980-01-05,56,56,Daydream Believer,Anne Murray,12,17
+476,1991-08-24,19,18,I Adore Mi Amor,Color Me Badd,1,20
+477,1967-08-26,18,18,Carrie-Anne,The Hollies,9,13
+480,1981-06-27,49,50,Give It To Me Baby,Rick James,40,14
+481,1969-03-22,17,17,"Baby, Baby Don't Cry",The Miracles,8,14
+482,1981-08-15,62,61,I'm In Love,"Evelyn ""Champagne"" King",40,14
+483,1973-06-16,13,11,Right Place Wrong Time,Dr. John,9,20
+485,1977-05-07,31,30,Rich Girl,Daryl Hall & John Oates,1,20
+490,1974-07-06,51,51,My Thang,James Brown,29,13
+494,1981-10-10,94,96,I Don't Need You,Kenny Rogers,3,18
+497,1974-08-31,82,81,City In The Sky,The Staple Singers,79,7
+500,1959-04-27,93,93,The Battle Of New Orleans,Johnny Horton,1,20
+501,1978-07-01,17,17,Last Dance,Donna Summer,3,21
+502,1965-07-03,20,21,I've Been Loving You Too Long (To Stop Now),Otis Redding,21,11
+503,1991-11-09,30,31,Good Vibrations,Marky Mark,1,19
+506,1977-02-19,33,33,After The Lovin',Engelbert Humperdinck,8,19
+507,1980-01-19,22,22,Still,Commodores,1,20
+508,1973-09-29,58,58,For Ol' Times Sake,Elvis Presley,41,9
+510,1964-03-28,96,97,How Blue Can You Get,B.B. King,97,2
+511,1962-06-09,61,61,Oh My Angel,Bertha Tillman,61,9
+516,1963-07-20,31,33,Those Lazy-Hazy-Crazy Days Of Summer,"Nat ""King"" Cole",6,12
+521,1990-08-11,86,85,The Humpty Dance,Digital Underground,11,23
+522,1976-08-21,20,20,Young Hearts Run Free,Candi Staton,20,16
+526,1986-10-04,60,62,Love Comes Quickly,Pet Shop Boys,62,8
+528,1969-07-05,8,7,Crystal Blue Persuasion,Tommy James,2,15
+530,1990-12-22,87,89,This House,Tracie Spencer,3,23
+531,1985-12-14,59,58,Running Up That Hill,Kate Bush,30,20
+533,1961-08-28,65,65,"Baby, You're Right",James Brown,49,4
+540,1979-12-22,93,92,With You I'm Born Again,Billy Preston,4,29
+542,1984-10-27,6,6,Wake Me Up Before You Go-Go,Wham!,1,24
+546,1977-03-12,80,79,Disco Inferno,The Trammps,11,29
+547,1978-09-02,54,54,Almost Like Being In Love,Michael Johnson,32,12
+549,1966-04-30,93,92,Double Shot (Of My Baby's Love),Swingin' Medallions,17,13
+550,1978-12-23,69,71,Shake Your Groove Thing,Peaches & Herb,5,22
+552,1979-08-04,40,40,Born To Be Alive,Patrick Hernandez,16,19
+553,1983-06-25,49,48,Maniac,Michael Sembello,1,22
+554,1963-01-12,98,100,Walk Right In,The Moments,82,5
+559,1979-01-27,31,31,Baby I'm Burnin',Dolly Parton,25,14
+565,1967-09-09,87,89,Judy,Elvis Presley,78,5
+570,1963-06-15,76,75,Six Days On The Road,Dave Dudley,32,11
+571,1961-05-29,65,65,Quarter To Three,Gary U.S. Bonds,1,15
+573,1975-07-19,59,59,"Oh Me, Oh My (Dreams In My Arms)",Al Green,48,6
+578,1989-01-21,27,27,Giving You The Best That I Got,Anita Baker,3,22
+580,1962-05-26,75,75,I Found A Love,The Falcons,75,9
+582,1971-04-03,52,50,I Don't Blame You At All,The Miracles,18,12
+583,1961-08-07,57,58,Amor,Ben E. King,18,10
+585,1968-12-07,30,28,Too Weak To Fight,Clarence Carter,13,15
+587,1965-08-14,6,6,Unchained Melody,The Righteous Brothers,4,13
+590,1987-02-07,23,23,Talk To Me,Chico DeBarge,21,20
+594,1982-10-16,74,73,Situation,Yaz,73,8
+596,1962-02-10,19,19,Letter Full Of Tears,Gladys Knight & The Pips,19,11
+598,1964-04-25,34,32,Wish Someone Would Care,Irma Thomas,17,12
+605,1970-03-28,45,44,The Thrill Is Gone,B.B. King,15,14
+606,1973-12-29,58,57,I Love,Tom T. Hall,12,16
+607,1974-12-21,50,49,Everlasting Love,Carl Carlton,6,15
+614,1969-06-28,59,60,I Want To Take You Higher,Sly & The Family Stone,38,16
+615,1978-09-23,9,9,Hot Child In The City,Nick Gilder,1,31
+617,1961-09-04,31,32,(Marie's the Name) His Latest Flame,Elvis Presley,4,11
+618,1964-07-04,47,46,Everybody Loves Somebody,Dean Martin,1,15
+619,1967-12-23,22,23,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",10,11
+625,1973-09-01,29,30,Higher Ground,Stevie Wonder,4,14
+631,1971-09-04,36,37,If You Really Love Me,Stevie Wonder,8,14
+633,1983-03-05,72,71,Maneater,Daryl Hall & John Oates,1,23
+634,1987-04-25,47,48,Brass Monkey,Beastie Boys,48,10
+635,1964-07-04,21,22,The Little Old Lady (From Pasadena),Jan & Dean,3,11
+636,1977-02-05,25,24,After The Lovin',Engelbert Humperdinck,8,19
+637,1983-08-13,22,23,Human Nature,Michael Jackson,7,14
+638,1963-05-04,45,45,Out Of My Mind,Johnny Tillotson,24,10
+640,1973-06-09,79,77,Think,James Brown,33,16
+645,1968-03-23,1,1,(Sittin' On) The Dock Of The Bay,Otis Redding,1,16
+647,1987-03-21,85,85,Caught Up In The Rapture,Anita Baker,37,18
+649,1970-11-07,61,61,Stoned Love,The Supremes,7,14
+650,1964-03-28,8,8,"Hello, Dolly!",Louis Armstrong,1,22
+651,1983-01-29,80,78,It's Raining Men,The Weather Girls,46,11
+655,1976-08-28,67,66,Sunrise,Eric Carmen,34,10
+656,1980-08-16,79,79,Years From Now,Dr. Hook,51,9
+663,1980-08-09,61,62,He's So Shy,Pointer Sisters,3,26
+670,1991-06-08,10,12,Silent Lucidity,Queensryche,9,17
+671,1977-11-19,78,80,Heaven's Just A Sin Away,The Kendalls,69,7
+675,1968-11-23,84,85,With A Little Help From My Friends,Joe Cocker,68,6
+677,1971-06-05,20,20,Don't Knock My Love - Pt. 1,Wilson Pickett,13,12
+678,1964-10-31,95,95,Chained And Bound,Otis Redding,70,7
+683,1982-01-16,70,72,That Girl,Stevie Wonder,4,18
+685,1991-05-11,10,11,Silent Lucidity,Queensryche,9,17
+689,1964-10-10,82,82,"The Anaheim, Azusa & Cucamonga Sewing Circle, Book Review And Timing Association",Jan & Dean,77,3
+690,1981-07-04,22,23,Queen Of Hearts,Juice Newton,2,27
+691,1966-12-10,52,51,Tell It Like It Is,Aaron Neville,2,14
+692,1973-01-27,75,77,Fever,Rita Coolidge,76,7
+696,1965-06-05,76,78,Too Many Rivers,Brenda Lee,13,13
+699,1979-03-10,81,82,Heartaches,Bachman-Turner Overdrive,60,7
+700,1970-11-07,74,72,Does Anybody Really Know What Time It Is?,Chicago,7,13
+705,1977-08-20,69,67,Baby Don't Change Your Mind,Gladys Knight & The Pips,52,11
+707,1959-03-16,61,60,This Should Go On Forever,Rod Bernard,20,11
+708,1976-04-17,31,29,Sara Smile,Daryl Hall & John Oates,4,28
+709,1987-02-28,56,56,Caught Up In The Rapture,Anita Baker,37,18
+711,1981-09-19,37,36,Some Days Are Diamonds (Some Days Are Stone),John Denver,36,20
+713,1971-09-18,56,58,Ko-Ko Joe,Jerry Reed,51,6
+716,1981-07-11,36,35,Lady (You Bring Me Up),Commodores,8,22
+720,1972-12-23,47,46,Rocky Mountain High,John Denver,9,19
+722,1962-06-23,34,36,Where Are You,Dinah Washington,36,10
+723,1969-03-15,67,67,Maybe Tomorrow,Badfinger,67,6
+725,1970-12-12,22,23,For The Good Times,Ray Price,11,24
+729,1986-05-24,42,42,Pretty In Pink,Psychedelic Furs,41,11
+730,1961-09-04,30,32,(Marie's the Name) His Latest Flame,Elvis Presley,4,11
+731,1977-04-16,43,42,Lucille,Kenny Rogers,5,19
+734,1965-11-13,38,39,I Will,Dean Martin,10,10
+735,1976-09-25,16,15,Getaway,"Earth, Wind & Fire",12,19
+736,1982-07-10,13,13,Do I Do,Stevie Wonder,13,14
+740,1959-10-12,48,46,Living Doll,Cliff Richard,30,13
+742,1990-05-26,52,50,The Power,Snap,2,22
+746,1958-12-15,20,18,That Old Black Magic,Louis Prima & Keely Smith,18,13
+747,1989-01-14,52,52,Baby Can I Hold You,Tracy Chapman,48,12
+748,1965-12-25,60,61,Crying Time,Ray Charles,6,15
+758,1974-08-10,45,45,Come Monday,Jimmy Buffett,30,14
+759,1968-03-30,76,74,Foggy Mountain Breakdown,Flatt & Scruggs,55,12
+761,1977-07-09,62,63,Walk Right In,Dr. Hook,46,10
+765,1969-02-01,33,33,Too Weak To Fight,Clarence Carter,13,15
+768,1982-03-06,6,5,That Girl,Stevie Wonder,4,18
+772,1986-08-23,39,39,Press,Paul McCartney,21,11
+777,1965-10-30,15,14,Rescue Me,Fontella Bass,4,13
+779,1974-03-02,50,51,A Very Special Love Song,Charlie Rich,11,14
+781,1963-04-06,36,37,On Broadway,The Drifters,9,10
+782,1991-02-23,63,65,Because I Love You (The Postman Song),Stevie B,1,23
+783,1978-12-02,26,28,Hot Child In The City,Nick Gilder,1,31
+785,1966-03-05,92,90,(You're My) Soul And Inspiration,The Righteous Brothers,1,13
+788,1960-12-31,2,3,Last Date,Floyd Cramer,2,20
+789,1962-04-28,40,40,Hey! Baby,Bruce Channel,1,14
+790,1962-06-16,21,21,Everybody Loves Me But You,Brenda Lee,6,11
+791,1988-03-05,12,11,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,4,24
+795,1976-05-15,35,35,I Want You,Marvin Gaye,15,13
+796,1974-11-23,29,27,"You're The First, The Last, My Everything",Barry White,2,15
+797,1977-06-25,51,51,I Don't Love You Anymore,Teddy Pendergrass,41,14
+803,1986-09-13,38,40,True Colors,Cyndi Lauper,1,20
+804,1979-01-06,16,15,September,"Earth, Wind & Fire",8,17
+805,1958-09-15,6,5,Just A Dream,Jimmy Clanton,4,18
+809,1984-11-03,87,88,On The Wings Of A Nightingale,Everly Brothers,50,12
+811,1980-08-30,97,98,Let's Get Serious,Jermaine Jackson,9,23
+812,1981-12-19,74,72,Super Freak (Part I),Rick James,16,24
+813,1967-04-22,32,33,California Nights,Lesley Gore,16,14
+814,1960-03-21,67,67,Big Iron,Marty Robbins,26,10
+816,1960-03-14,18,17,Where Or When,Dion,3,16
+819,1971-08-07,10,10,Mercy Mercy Me (The Ecology),Marvin Gaye,4,12
+822,1959-02-09,14,12,I Cried A Tear,LaVern Baker,6,21
+823,1978-02-25,77,79,Lovely Day,Bill Withers,30,12
+827,1990-02-10,28,29,Just A Friend,Biz Markie,9,22
+830,1981-10-24,11,11,Tryin' To Live My Life Without You,Bob Seger,5,19
+831,1980-03-08,48,48,Sexy Eyes,Dr. Hook,5,21
+832,1982-01-23,32,30,Through The Years,Kenny Rogers,13,15
+837,1986-09-13,37,35,Sweet Love,Anita Baker,8,22
+839,1975-07-19,23,23,When Will I Be Loved,Linda Ronstadt,2,19
+852,1969-05-03,82,80,Bad Moon Rising,Creedence Clearwater Revival,2,14
+856,1991-07-20,67,67,I Like The Way (The Kissing Game),Hi-Five,1,23
+857,1970-09-12,34,32,Get Up (I Feel Like Being Like A) Sex Machine (Part 1),James Brown,15,9
+863,1961-02-06,33,32,Wheels,The String-A-Longs,3,16
+864,1981-05-30,48,48,Elvira,Oak Ridge Boys,5,22
+865,1982-03-20,24,24,Don't Talk To Strangers,Rick Springfield,2,21
+872,1975-11-22,28,28,Secret Love,Freddy Fender,20,11
+873,1959-08-24,26,25,The Battle Of New Orleans,Johnny Horton,1,20
+874,1973-02-24,71,73,Superman,Donna Fargo,41,9
+879,1986-08-02,56,55,Walk This Way,Run-D.M.C.,4,16
+885,1990-10-06,60,61,The Way You Do The Things You Do,UB40,6,25
+887,1989-09-09,99,99,Me Myself And I,De La Soul,34,17
+888,1977-08-06,67,67,Baby Don't Change Your Mind,Gladys Knight & The Pips,52,11
+890,1966-07-16,29,31,Let's Go Get Stoned,Ray Charles,31,9
+893,1970-07-25,24,25,War,Edwin Starr,1,15
+894,1981-07-04,91,91,On And On And On,Abba,90,6
+896,1967-03-11,25,27,California Nights,Lesley Gore,16,14
+900,1968-02-24,4,4,I Wish It Would Rain,The Temptations,4,14
+902,1974-09-21,73,72,"Honey, Honey",Abba,27,10
+903,1963-09-28,3,3,Be My Baby,The Ronettes,2,13
+909,1989-08-19,32,32,Kisses On The Wind,Neneh Cherry,8,14
+913,1989-04-22,8,8,Girl You Know It's True,Milli Vanilli,2,26
+914,1977-01-15,96,97,If Not You,Dr. Hook,55,11
+915,1972-09-09,63,63,Sweet Caroline (Good Times Never Seemed So Good),Bobby Womack,51,9
+917,1974-01-05,62,60,Love Song,Anne Murray,12,17
+923,1967-09-16,89,88,Judy,Elvis Presley,78,5
+925,1976-10-23,26,25,The Best Disco In Town,The Ritchie Family,17,20
+927,1969-09-06,54,53,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,52,9
+929,1987-05-23,64,65,Dirty Water,Rock And Hyde,61,10
+932,1971-05-08,44,45,Treat Her Like A Lady,Cornelius Brothers & Sister Rose,3,18
+933,1968-06-29,54,53,Eleanor Rigby,Ray Charles,35,10
+940,1974-08-03,3,3,Feel Like Makin' Love,Roberta Flack,1,16
+941,1986-08-16,93,91,Like A Rock,Bob Seger,12,13
+943,1968-10-05,50,49,I Found A True Love,Wilson Pickett,42,7
+944,1980-05-17,37,36,Starting Over Again,Dolly Parton,36,10
+946,1968-01-20,7,8,I Second That Emotion,The Miracles,4,15
+948,1962-03-17,25,24,The Twist,Chubby Checker,1,38
+954,1959-02-02,20,19,I Cried A Tear,LaVern Baker,6,21
+961,1978-05-06,32,30,Take A Chance On Me,Abba,3,18
+964,1967-01-07,63,65,Hello Hello,"The Sopwith ""Camel""",26,10
+965,1967-03-25,45,45,Sweet Soul Music,Arthur Conley,2,15
+967,1976-11-06,65,67,Breezin',George Benson,63,6
+978,1971-03-06,84,82,The Look Of Love,Isaac Hayes,79,5
+981,1986-11-01,97,99,Venus,Bananarama,1,19
+982,1991-11-02,88,88,Unforgettable,Natalie Cole,14,17
+984,1963-07-06,4,4,Hello Stranger,Barbara Lewis,3,14
+985,1974-08-10,68,69,Dancing Machine,The Jacksons,2,22
+986,1977-01-22,3,3,You Make Me Feel Like Dancing,Leo Sayer,1,21
+987,1978-12-09,87,88,Baby I'm Burnin',Dolly Parton,25,14
+992,1985-05-18,22,24,Nightshift,Commodores,3,22
+1006,1961-06-26,34,35,Three Hearts In A Tangle,Roy Drusky,35,16
+1007,1990-10-20,25,25,Unchained Melody,Righteous Brothers,13,44
+1009,1975-09-06,93,95,The Millionaire,Dr. Hook,95,5
+1013,1984-02-11,45,44,Time Will Reveal,Debarge,18,18
+1016,1977-04-16,54,53,Disco Inferno,The Trammps,11,29
+1018,1965-07-10,85,83,In The Midnight Hour,Wilson Pickett,21,12
+1019,1989-12-16,35,36,The Arms Of Orion,Prince (With Sheena Easton),36,14
+1020,1973-05-26,64,65,Hey You! Get Off My Mountain,The Dramatics,43,12
+1021,1967-07-01,60,60,Soul Dance Number Three,Wilson Pickett,55,5
+1024,1960-05-16,93,93,Baby What You Want Me To Do,Jimmy Reed,37,14
+1027,1985-02-16,70,72,Lucky,Greg Kihn,30,12
+1032,1973-04-07,50,52,Down And Out In New York City,James Brown,50,7
+1033,1967-11-18,92,94,Goin' Back,The Byrds,89,3
+1037,1961-12-04,44,44,Town Without Pity,Gene Pitney,13,16
+1039,1989-09-02,13,12,Girl I m Gonna Miss You,Milli Vanilli,1,21
+1041,1962-06-09,6,6,It Keeps Right On A-Hurtin',Johnny Tillotson,3,12
+1042,1972-01-22,75,75,Oh Me Oh My (I'm A Fool For You Baby),Aretha Franklin,73,4
+1043,1983-09-10,46,45,Is There Something I Should Know,Duran Duran,4,17
+1044,1967-01-07,23,23,I've Passed This Way Before,Jimmy Ruffin,17,11
+1046,1962-02-03,92,94,Jamie,Eddie Holland,30,11
+1048,1968-12-14,22,23,Hooked On A Feeling,B.J. Thomas,5,16
+1054,1968-12-14,66,65,I Walk Alone,Marty Robbins,65,8
+1055,1959-09-21,50,49,My Wish Came True,Elvis Presley,12,11
+1058,1971-08-21,24,23,Ain't No Sunshine,Bill Withers,3,16
+1059,1962-10-20,86,86,I've Been Everywhere,Hank Snow,68,8
+1063,1963-06-08,40,39,This Little Girl,Dion,21,8
+1067,1985-11-30,75,76,Hurts To Be In Love,Gino Vannelli,57,12
+1068,1974-12-07,35,34,Never Can Say Goodbye,Gloria Gaynor,9,17
+1071,1977-08-06,44,43,Rock And Roll Never Forgets,Bob Seger,41,8
+1078,1978-11-25,41,41,There'll Never Be,Switch,36,13
+1082,1982-07-17,19,18,Take Me Down,Alabama,18,13
+1086,1977-05-28,65,64,Don't Leave Me This Way,Thelma Houston,1,24
+1087,1965-10-23,72,71,There But For Fortune,Joan Baez,50,7
+1091,1962-09-29,44,44,He's A Rebel,The Crystals,1,18
+1094,1961-11-20,91,92,There's No Other (Like My Baby),The Crystals,20,9
+1096,1970-01-31,56,56,Look-Ka Py Py,The Meters,56,10
+1099,1962-06-16,46,46,Where Are You,Dinah Washington,36,10
+1100,1967-12-23,24,23,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",10,11
+1101,1962-04-28,70,71,(I was) Born To Cry,Dion,42,7
+1103,1962-03-24,31,32,The Twist,Chubby Checker,1,38
+1106,1990-04-07,76,74,Bust A Move,Young MC,7,39
+1107,1976-12-11,49,49,"Ob-La-Di, Ob-La-Da",The Beatles,49,7
+1111,1963-08-17,99,98,Land Of 1000 Dances,Chris Kenner,77,7
+1112,1980-12-06,33,33,Never Knew Love Like This Before,Stephanie Mills,6,25
+1114,1969-01-11,3,3,Wichita Lineman,Glen Campbell,3,15
+1117,1967-12-09,49,47,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",10,11
+1118,1964-10-10,47,45,Funny Girl,Barbra Streisand,44,9
+1120,1960-05-09,42,43,Big Iron,Marty Robbins,26,10
+1125,1965-09-18,25,26,Treat Her Right,Roy Head,2,11
+1127,1971-02-13,12,13,One Less Bell To Answer,The 5th Dimension,2,19
+1132,1963-07-06,11,12,Those Lazy-Hazy-Crazy Days Of Summer,"Nat ""King"" Cole",6,12
+1133,1980-03-08,15,15,Cruisin',Smokey Robinson,4,25
+1134,1961-08-14,51,51,Mighty Good Lovin',The Miracles,51,6
+1135,1971-09-25,40,41,Loving Her Was Easier (Than Anything I'll Ever Do Again),Kris Kristofferson,26,13
+1139,1975-10-11,71,70,Are You Sure Hank Done It This Way,Waylon Jennings,60,9
+1140,1990-02-03,100,100,Oh Father,Madonna,20,13
+1141,1963-12-07,26,26,Talk Back Trembling Lips,Johnny Tillotson,7,13
+1143,1981-03-21,9,9,I Love A Rainy Night,Eddie Rabbitt,1,28
+1145,1991-11-16,74,74,Tell Me What You Want Me To Do,Tevin Campbell,6,25
+1146,1968-11-16,10,9,"Abraham, Martin And John",Dion,4,14
+1147,1972-04-15,10,10,A Cowboys Work Is Never Done,Sonny & Cher,8,13
+1149,1958-08-18,99,100,Going To Chicago Blues,Count Basie,100,1
+1151,1966-03-26,9,8,(You're My) Soul And Inspiration,The Righteous Brothers,1,13
+1152,1963-01-19,36,37,Love Came To Me,Dion,10,11
+1154,1966-05-28,99,99,Think Of Me,Buck Owens,74,5
+1155,1978-03-18,27,25,Running On Empty,Jackson Browne,11,17
+1160,1959-08-24,54,55,I Got Stripes,Johnny Cash,43,11
+1162,1979-12-01,29,28,Cruisin',Smokey Robinson,4,25
+1164,1976-06-19,87,88,Ten Percent,Double Exposure,54,9
+1166,1959-02-02,21,19,I Cried A Tear,LaVern Baker,6,21
+1168,1976-07-24,75,77,Ode To Billie Joe,Bobbie Gentry,1,20
+1173,1986-07-26,58,59,Live To Tell,Madonna,1,18
+1177,1980-07-05,6,6,Against The Wind,Bob Seger,5,17
+1178,1969-11-29,49,51,I Want You Back,The Jacksons,1,19
+1186,1969-01-04,54,53,"Baby, Baby Don't Cry",The Miracles,8,14
+1188,1988-04-23,11,11,Man In The Mirror,Michael Jackson,1,16
+1190,1976-01-24,54,53,Only Sixteen,Dr. Hook,6,22
+1192,1967-02-18,24,26,Standing In The Shadows Of Love,Four Tops,6,10
+1194,1971-10-23,40,42,The Year That Clayton Delaney Died,Tom T. Hall,42,12
+1201,1978-09-02,1,2,Three Times A Lady,Commodores,1,20
+1211,1964-03-07,14,13,You Don't Own Me,Lesley Gore,2,13
+1217,1978-09-23,99,98,Last Dance,Donna Summer,3,21
+1218,1973-06-30,20,20,Behind Closed Doors,Charlie Rich,15,19
+1220,1970-06-06,6,6,Get Ready,Rare Earth,4,20
+1221,1967-12-02,83,82,I'm In Love,Wilson Pickett,45,10
+1222,1980-03-15,58,59,Carrie,Cliff Richard,34,11
+1223,1983-07-23,28,29,I'll Tumble 4 Ya,Culture Club,9,16
+1225,1965-01-23,84,85,I've Got A Tiger By The Tail,Buck Owens,25,9
+1229,1971-06-19,68,67,You've Got A Friend,"Roberta Flack,Donny Hathaway",29,12
+1232,1979-11-03,29,28,Heaven Must Have Sent You,Bonnie Pointer,11,23
+1235,1973-09-22,81,81,For Ol' Times Sake,Elvis Presley,41,9
+1239,1961-01-09,6,5,Will You Love Me Tomorrow,The Shirelles,1,19
+1242,1978-05-20,77,75,Last Dance,Donna Summer,3,21
+1245,1973-10-20,10,10,Paper Roses,Marie Osmond,5,16
+1246,1982-05-22,88,86,Happy Man,Greg Kihn Band,62,7
+1247,1964-10-31,40,40,20-75,Willie Mitchell,31,10
+1250,1977-07-16,83,85,Baby Don't Change Your Mind,Gladys Knight & The Pips,52,11
+1253,1962-10-20,15,15,All Alone Am I,Brenda Lee,3,15
+1257,1975-01-18,81,80,Lovin' You,Minnie Riperton,1,18
+1258,1980-12-27,3,4,Lady,Kenny Rogers,1,25
+1263,1960-04-04,79,80,Baby What You Want Me To Do,Jimmy Reed,37,14
+1265,1966-10-01,51,51,If I Were A Carpenter,Bobby Darin,8,11
+1270,1990-04-28,78,77,Lambada,Kaoma,46,12
+1271,1980-07-05,3,3,The Rose,Bette Midler,3,25
+1272,1964-12-12,25,25,Sidewalk Surfin',Jan & Dean,25,8
+1276,1989-05-27,21,22,Baby Don't Forget My Number,Milli Vanilli,1,21
+1279,1984-01-14,26,26,Let The Music Play,Shannon,8,24
+1280,1971-06-12,8,8,Treat Her Like A Lady,Cornelius Brothers & Sister Rose,3,18
+1283,1967-02-11,17,18,Standing In The Shadows Of Love,Four Tops,6,10
+1285,1980-12-20,68,68,Upside Down,Diana Ross,1,29
+1286,1981-04-25,31,30,Sukiyaki,A Taste Of Honey,3,24
+1287,1959-08-24,69,70,Johnny Reb,Johnny Horton,54,8
+1290,1967-04-22,2,2,Happy Together,The Turtles,1,15
+1292,1963-03-09,17,19,He's So Fine,The Chiffons,1,15
