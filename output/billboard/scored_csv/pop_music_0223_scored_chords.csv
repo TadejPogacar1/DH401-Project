@@ -1,0 +1,193 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.069659863,0.069659863,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+2,0.069659863,1.030405098027027,0.9607452350270269,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+3,1.030405098027027,1.2705914067837836,0.24018630875675662,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+4,1.2705914067837836,3.1920818768378365,1.921490470054053,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+5,3.1920818768378365,5.113572346891889,1.9214904700540525,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+6,5.113572346891889,7.035062816945942,1.921490470054053,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+7,7.035062816945942,8.956553286999995,1.921490470054053,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+8,8.956553287,10.902942176000005,1.946388889000005,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+9,10.902942176000005,12.84933106500001,1.946388889000005,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+10,12.84933106500001,14.795719954000015,1.946388889000005,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+11,14.795719954000015,16.742108843000025,1.9463888890000103,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+12,16.742108843,18.72594671149999,1.9838378684999896,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+13,18.72594671149999,20.70978457999998,1.9838378684999896,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+14,20.70978457999998,22.69362244849997,1.9838378684999896,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+15,22.69362244849997,24.42948058343746,1.7358581349374909,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+16,24.42948058343746,24.67746031699996,0.2479797335624987,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+17,24.677460317,26.648718820499997,1.971258503499996,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+18,26.648718820499997,28.619977323999994,1.971258503499996,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+19,28.619977323999994,30.59123582749999,1.971258503499996,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+20,30.59123582749999,32.56249433099997,1.9712585034999783,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+21,32.562494331,34.51686507924998,1.9543707482499784,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+22,34.51686507925003,36.47123582749995,1.9543707482499215,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+23,36.47123582750006,38.425606575749924,1.9543707482498647,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+24,38.42560657575009,40.379977323999896,1.9543707482498078,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+25,40.379977324,42.334172335250024,1.9541950112500217,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+26,42.334172335250024,44.288367346500046,1.9541950112500217,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+27,44.288367346500046,46.24256235775007,1.9541950112500217,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+28,46.24256235775007,48.19675736900009,1.9541950112500217,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+29,48.196757369,50.17488095175001,1.9781235827500154,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+30,50.17488095175001,52.15300453450003,1.9781235827500154,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+31,52.15300453450003,54.13112811725004,1.9781235827500154,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+32,54.13112811725004,56.10925170000006,1.9781235827500154,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+33,56.1092517,58.08133786774998,1.9720861677499784,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+34,58.08133786774998,60.05342403549996,1.9720861677499784,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+35,60.05342403549996,62.02551020324994,1.9720861677499784,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+36,62.02551020324994,63.997596370999915,1.9720861677499784,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+37,63.997596371,65.93972789024998,1.9421315192499833,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+38,65.93972789024998,67.88185940949997,1.9421315192499833,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+39,67.88185940949997,69.82399092874995,1.9421315192499833,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+40,69.82399092874995,71.76612244799993,1.9421315192499833,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+41,71.766122448,73.72823696049997,1.9621145124999657,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+42,73.72823696049997,75.69035147299994,1.9621145124999657,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+43,75.69035147299994,77.6524659854999,1.9621145124999657,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+44,77.6524659854999,79.61458049799987,1.9621145124999657,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+45,79.614580498,81.58712018075003,1.972539682750039,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+46,81.58712018075003,83.55965986350007,1.972539682750039,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+47,83.55965986350007,85.53219954625011,1.972539682750039,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+48,85.53219954625011,87.50473922900015,1.972539682750039,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+49,87.504739229,89.46838435349997,1.9636451244999762,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+50,89.46838435349997,91.43202947799995,1.9636451244999762,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+51,91.43202947799995,93.39567460249992,1.9636451244999762,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+52,93.39567460249992,95.3593197269999,1.9636451244999762,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+53,95.359319727,97.31692176799997,1.9576020409999728,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+54,97.31692176799997,99.27452380899994,1.9576020409999728,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+55,99.27452380899994,101.23212584999992,1.9576020409999728,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+56,101.23212584999992,103.18972789099989,1.9576020409999728,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+57,103.189727891,105.161264172,1.9715362809999988,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+58,105.161264172,107.132800453,1.9715362809999988,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+59,107.132800453,109.104336734,1.9715362809999988,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+60,109.104336734,111.075873015,1.9715362809999988,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+61,111.075873015,113.02998299250002,1.9541099775000248,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+62,113.02998299250002,114.98409297000005,1.9541099775000248,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+63,114.98409297000005,116.93820294750007,1.9541099775000248,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+64,116.93820294750007,118.8923129250001,1.9541099775000248,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+65,118.892312925,120.85820294750005,1.965890022500048,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+66,120.85820294750005,122.8240929700001,1.965890022500048,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+67,122.8240929700001,124.78998299250014,1.965890022500048,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+68,124.78998299250014,126.75587301500019,1.965890022500048,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+69,126.755873015,128.71708049800003,1.961207483000024,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+70,128.71708049800003,130.6782879810002,1.9612074830001802,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+71,130.6782879810002,132.6394954640004,1.9612074830001802,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+72,132.6394954640004,134.60070294700057,1.9612074830001802,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+73,134.600702947,136.5683333324999,1.9676303854998878,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+74,136.5683333324999,138.53596371799978,1.9676303854998878,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+75,138.53596371799978,140.50359410349967,1.9676303854998878,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+76,140.50359410349967,142.47122448899955,1.9676303854998878,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+77,142.471224489,144.4327494325001,1.9615249435000806,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+78,144.4327494325001,146.39427437600017,1.9615249435000806,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+79,146.39427437600017,148.35579931950025,1.9615249435000806,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+80,148.35579931950025,150.31732426300033,1.9615249435000806,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+81,150.317324263,152.2789965985,1.9616723354999976,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+82,152.2789965985,154.24066893399998,1.9616723354999976,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+83,154.24066893399998,156.20234126949998,1.9616723354999976,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+84,156.20234126949998,158.16401360499998,1.9616723354999976,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+85,158.164013605,160.13714852549992,1.9731349204999162,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+86,160.13714852550012,162.1102834459998,1.9731349204996889,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+87,162.11028344600024,164.0834183664997,1.9731349204994615,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+88,164.08341836650035,166.0565532869996,1.9731349204992341,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+89,166.056553287,168.00302721,1.946473922999985,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+90,168.00302721,169.94950113299998,1.946473922999985,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+91,169.94950113299998,171.89597505599997,1.946473922999985,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+92,171.89597505599997,173.84244897899995,1.946473922999985,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+93,173.842448979,175.80205782250007,1.9596088435000638,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+94,175.80205782250007,177.76166666600014,1.9596088435000638,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+95,177.76166666600014,179.7212755095002,1.9596088435000638,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+96,179.7212755095002,181.68088435300027,1.9596088435000638,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+97,181.680884353,183.65054421700006,1.9696598640000502,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+98,183.65054421700006,185.6202040810001,1.9696598640000502,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+99,185.6202040810001,187.58986394500016,1.9696598640000502,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+100,187.58986394500016,189.5595238090002,1.9696598640000502,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+101,189.559523809,191.53570294725003,1.9761791382500178,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+102,191.53570294725003,193.51188208550005,1.9761791382500178,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+103,193.51188208550005,195.48806122375007,1.9761791382500178,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+104,195.48806122375007,197.46424036200008,1.9761791382500178,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+105,197.464240362,199.42275510124995,1.9585147392499493,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+106,199.42275510124995,201.3812698404999,1.9585147392499493,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+107,201.3812698404999,203.33978457974985,1.9585147392499493,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+108,203.33978457974985,205.05348497659355,1.7137003968437057,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+109,205.05348497659355,205.2982993189998,0.24481434240624367,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+110,205.298299319,207.25282879750003,1.9545294785000351,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+111,207.25282879750003,209.20735827600006,1.9545294785000351,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+112,209.20735827600006,211.1618877545001,1.9545294785000351,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+113,211.1618877545001,213.11641723300013,1.9545294785000351,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+114,213.116417233,215.08107709699993,1.964659863999941,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+115,215.08107709699993,217.04573696099988,1.964659863999941,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+116,217.04573696099988,219.01039682499982,1.964659863999941,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+117,219.01039682499982,220.72947420599976,1.7190773809999484,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+118,220.72947420599976,220.97505668899976,0.24558248299999264,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+119,220.975056689,222.93674036249993,1.9616836734999197,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+120,222.93674036249993,224.89842403599985,1.9616836734999197,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+121,224.89842403599985,226.86010770949977,1.9616836734999197,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+122,226.86010770949977,228.8217913829997,1.9616836734999197,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+123,228.821791383,230.79285147374992,1.9710600907499156,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+124,230.79285147374992,232.76391156449984,1.9710600907499156,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+125,232.76391156449984,234.73497165524975,1.9710600907499156,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+126,234.73497165524975,236.70603174599967,1.9710600907499156,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+127,236.706031746,238.66990362799993,1.9638718819999212,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+128,238.66990362799993,240.63377550999985,1.9638718819999212,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+129,240.63377550999985,242.59764739199977,1.9638718819999212,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+130,242.59764739199977,244.5615192739997,1.9638718819999212,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+131,244.561519274,246.51776077050008,1.9562414965000698,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+132,246.51776077050008,248.47400226700015,1.9562414965000698,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+133,248.47400226700015,250.43024376350021,1.9562414965000698,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+134,250.43024376350021,252.38648526000028,1.9562414965000698,D:1/1,,[2],single_note,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+135,252.38648526,254.3460714277501,1.9595861677501034,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+136,254.3460714277501,256.3056575955002,1.959586167750075,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+137,256.3056575955002,258.26524376325006,1.959586167749876,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+138,258.26524376325006,260.22482993099993,1.959586167749876,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+139,260.224829931,262.2039909287501,1.979160997750114,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+140,262.2039909287501,264.1831519265002,1.979160997750114,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+141,264.1831519265002,266.16231292425033,1.979160997750114,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+142,266.16231292425033,268.14147392200044,1.979160997750114,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+143,268.141473922,270.08944444375,1.947970521749994,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+144,270.08944444375,272.0374149655,1.947970521749994,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+145,272.0374149655,273.98538548724997,1.947970521749994,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+146,273.98538548724997,275.93335600899997,1.947970521749994,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+147,275.933356009,277.90894557800004,1.9755895690000216,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+148,277.90894557800004,279.88453514700007,1.9755895690000216,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+149,279.88453514700007,281.8601247160001,1.9755895690000216,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+150,281.8601247160001,283.8357142850001,1.9755895690000216,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+151,283.835714285,285.7889455774998,1.9532312924998223,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+152,285.7889455774998,287.74217686999964,1.9532312924998223,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+153,287.74217686999964,289.69540816249946,1.9532312924998223,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+154,289.69540816249946,291.6486394549993,1.9532312924998223,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+155,291.648639455,293.60708616699986,1.9584467119998408,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+156,293.60708616699986,295.5655328789997,1.9584467119998408,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+157,295.5655328789997,297.52397959099955,1.9584467119998408,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+158,297.52397959099955,299.4824263029994,1.9584467119998408,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+159,299.482426303,301.44015306050005,1.9577267575000405,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+160,301.44015306050005,303.3978798180001,1.9577267575000405,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+161,303.3978798180001,305.35560657550013,1.9577267575000405,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+162,305.35560657550013,307.3133333330002,1.9577267575000405,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+163,307.313333333,309.2824149655001,1.9690816325000924,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+164,309.2824149655001,311.2514965980002,1.9690816325000924,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+165,311.2514965980002,313.2205782305003,1.9690816325000924,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+166,313.2205782305003,315.1896598630004,1.9690816325000924,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+167,315.189659863,317.14163832124984,1.9519784582498687,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+168,317.14163832124984,319.0936167794997,1.9519784582498687,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+169,319.0936167794997,321.0455952377496,1.9519784582498687,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+170,321.0455952377496,322.99757369599945,1.9519784582498687,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+171,322.997573696,324.9480782310002,1.9505045350001637,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+172,324.9480782310002,326.89858276600035,1.9505045350001637,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+173,326.89858276600035,328.8490873010005,1.9505045350001637,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+174,328.8490873010005,330.7995918360007,1.9505045350001637,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+175,330.799591836,332.7520578225001,1.9524659865001013,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+176,332.7520578225001,334.7045238090002,1.9524659865001013,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+177,334.7045238090002,336.6569897955003,1.9524659865001013,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+178,336.6569897955003,338.6094557820004,1.9524659865001013,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+179,338.609455782,340.5729988657502,1.96354308375021,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+180,340.5729988657502,342.5365419495004,1.96354308375021,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+181,342.5365419495004,344.5000850332506,1.96354308375021,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+182,344.5000850332506,346.46362811700084,1.96354308375021,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+183,346.463628117,348.4212244889999,1.957596371999898,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+184,348.4212244889999,350.3788208609998,1.957596371999898,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+185,350.3788208609998,352.3364172329997,1.957596371999898,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+186,352.3364172329997,354.2940136049996,1.957596371999898,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+187,354.294013605,356.25757369574995,1.9635600907499793,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+188,356.25757369574995,358.22113378649993,1.9635600907499793,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+189,358.22113378649993,360.1846938772499,1.9635600907499793,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+190,360.1846938772499,361.90280895665614,1.7181150794062319,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+191,361.90280895665614,362.1482539679999,0.2454450113437474,E:maj/b7,"(2, 6, 9)","[4, 8, 11]",ok,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03
+192,362.148253968,362.447301587,0.29904761900002086,N,,,no_chord,,223,0223,Pop music,Wanna Be Startin' Somethin',Michael Jackson,1983-09-03

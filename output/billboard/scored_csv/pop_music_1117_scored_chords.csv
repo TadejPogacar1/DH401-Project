@@ -1,0 +1,133 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.255419501,0.255419501,N,,,no_chord,,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+2,0.255419501,0.7434415288285714,0.4880220278285714,N,,,no_chord,,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+3,0.7434415288285714,0.9874525427428571,0.2440110139142857,N,,,no_chord,,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+4,0.9874525427428571,1.9634965984,0.9760440556571428,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+5,1.9634965984,2.9395406540571427,0.9760440556571428,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+6,2.9395406540571427,3.9155847097142855,0.9760440556571428,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+7,3.9155847097142855,4.89162876537143,0.9760440556571446,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+8,4.89162876537143,5.867672821028575,0.9760440556571446,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+9,5.867672821028575,6.843716876685719,0.9760440556571446,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+10,6.843716876685719,7.819760932342864,0.9760440556571446,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+11,7.819760932342864,8.551793974085724,0.7320330417428602,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+12,8.551793974085724,8.795804988000011,0.24401101391428703,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+13,8.795804988,9.771312357625,0.9755073696249994,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+14,9.771312357625,10.74681972725,0.9755073696249994,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+15,10.74681972725,11.722327096874999,0.9755073696249994,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+16,11.722327096874999,12.697834466499998,0.9755073696249994,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+17,12.697834466499998,13.673341836124997,0.9755073696249994,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+18,13.673341836124997,14.648849205749997,0.9755073696249994,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+19,14.648849205749997,15.624356575374996,0.9755073696249994,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+20,15.624356575374996,16.599863944999992,0.9755073696249958,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+21,16.599863945,17.579815759125,0.9799518141250019,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+22,17.579815759125,18.559767573250003,0.9799518141250019,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+23,18.559767573250003,19.539719387375005,0.9799518141250019,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+24,19.539719387375005,20.519671201500007,0.9799518141250019,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+25,20.519671201500007,21.49962301562501,0.9799518141250019,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+26,21.49962301562501,22.47957482975001,0.9799518141250019,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+27,22.47957482975001,23.459526643875012,0.9799518141250019,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+28,23.459526643875012,24.439478458000014,0.9799518141250019,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+29,24.439478458,26.375544217499996,1.9360657594999964,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+30,26.375544217499996,28.311609976999993,1.9360657594999964,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+31,28.311609976999993,30.24767573649999,1.9360657594999964,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+32,30.24767573649999,32.18374149599998,1.9360657594999928,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+33,32.183741496,33.1649943305,0.9812528344999976,Eb:min,"(0, 3, 7)","[3, 6, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+34,33.1649943305,34.146247165,0.9812528344999976,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+35,34.146247165,36.10875283399999,1.9625056689999951,Ab:sus4,"(0, 5, 7)","[1, 3, 8]",ok,3.13333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+36,36.10875283399999,37.09000566849999,0.9812528344999976,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+37,37.09000566849999,38.07125850299999,0.9812528344999976,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+38,38.07125850299999,39.052511337499986,0.9812528344999976,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+39,39.052511337499986,39.543137754749985,0.4906264172499988,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+40,39.543137754749985,40.033764171999984,0.4906264172499988,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+41,40.033764172,41.02414965949999,0.9903854874999922,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+42,41.02414965949999,42.01453514699998,0.9903854874999922,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+43,42.01453514699998,43.004920634499975,0.9903854874999922,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+44,43.004920634499975,43.99530612199997,0.9903854874999922,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+45,43.99530612199997,44.98569160949996,0.9903854874999922,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+46,44.98569160949996,45.97607709699995,0.9903854874999922,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+47,45.97607709699995,46.96646258449994,0.9903854874999922,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+48,46.96646258449994,47.956848071999936,0.9903854874999922,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+49,47.956848072,48.93641156412501,0.9795634921250098,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+50,48.93641156412501,49.91597505625002,0.9795634921250098,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+51,49.91597505625002,50.89553854837503,0.9795634921250098,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+52,50.89553854837503,51.87510204050004,0.9795634921250098,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+53,51.87510204050004,52.85466553262505,0.9795634921250098,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+54,52.85466553262505,53.83422902475006,0.9795634921250098,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+55,53.83422902475006,54.81379251687507,0.9795634921250098,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+56,54.81379251687507,55.79335600900008,0.9795634921250098,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+57,55.793356009,57.73155895675002,1.938202947750021,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+58,57.73155895674997,59.66976190450005,1.938202947750078,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+59,59.66976190449994,61.60796485225008,1.9382029477501348,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+60,61.607964852249914,63.546167800000106,1.9382029477501916,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+61,63.5461678,64.523653627625,0.9774858276249958,Eb:min,"(0, 3, 7)","[3, 6, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+62,64.52365362762504,65.50113945525,0.9774858276249603,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+63,65.5011394552501,67.4561111105,1.9549716552499063,Ab:sus4,"(0, 5, 7)","[1, 3, 8]",ok,3.13333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+64,67.45611111050022,68.433596938125,0.9774858276247897,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+65,68.43359693812528,69.41108276575001,0.9774858276247329,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+66,69.41108276575034,70.38856859337501,0.9774858276246761,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+67,70.3885685933754,70.87731150718751,0.48874291381211776,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+68,70.87731150718793,71.36605442100002,0.48874291381208934,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+69,71.366054421,72.33989228950003,0.9738378685000271,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+70,72.33989228950003,73.31373015800006,0.9738378685000271,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+71,73.31373015800006,74.28756802650008,0.9738378685000271,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+72,74.28756802650008,75.26140589500011,0.9738378685000271,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+73,75.26140589500011,76.23524376350014,0.9738378685000271,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+74,76.23524376350014,77.20908163200016,0.9738378685000271,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+75,77.20908163200016,78.18291950050019,0.9738378685000271,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+76,78.18291950050019,79.15675736900022,0.9738378685000271,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+77,79.156757369,80.13531179075001,0.9785544217500046,Eb:min,"(0, 3, 7)","[3, 6, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+78,80.13531179075001,81.11386621250001,0.9785544217500046,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+79,81.11386621250001,82.09242063425002,0.9785544217500046,F:min7,"(0, 3, 7, 10)","[0, 3, 5, 8]",ok,3.06666666666667,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+80,82.09242063425002,83.07097505600002,0.9785544217500046,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+81,83.070975056,84.042755101375,0.9717800453749987,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+82,84.042755101375,85.01453514674999,0.9717800453749987,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+83,85.01453514674999,85.98631519212499,0.9717800453749987,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+84,85.98631519212499,86.95809523749999,0.9717800453749987,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+85,86.95809523749999,87.92987528287499,0.9717800453749987,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+86,87.92987528287499,88.90165532824999,0.9717800453749987,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+87,88.90165532824999,89.87343537362499,0.9717800453749987,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+88,89.87343537362499,90.84521541899998,0.9717800453749987,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+89,90.845215419,91.828197278375,0.9829818593750019,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+90,91.828197278375,92.81117913775,0.9829818593750019,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+91,92.81117913775,93.794160997125,0.9829818593750019,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+92,93.794160997125,94.7771428565,0.9829818593750019,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+93,94.7771428565,95.76012471587501,0.9829818593750019,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+94,95.76012471587501,96.74310657525001,0.9829818593750019,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+95,96.74310657525001,97.72608843462501,0.9829818593750019,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+96,97.72608843462501,98.70907029400001,0.9829818593750019,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+97,98.709070294,100.65757936425,1.9485090702499974,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+98,100.65757936425,102.6060884345,1.9485090702499974,C:min,"(0, 3, 7)","[0, 3, 7]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+99,102.6060884345,104.55459750474999,1.9485090702499974,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+100,104.55459750474999,106.50310657499999,1.9485090702499974,C:min,"(0, 3, 7)","[0, 3, 7]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+101,106.503106575,107.47096938683336,0.9678628118333563,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+102,107.47096938683336,108.43883219866672,0.9678628118333563,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+103,108.43883219866672,110.37455782233343,1.9357256236667126,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+104,110.37455782233343,111.34242063416679,0.9678628118333563,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+105,111.34242063416679,112.31028344600014,0.9678628118333563,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+106,112.31028344600014,114.24600906966685,1.9357256236667126,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+107,114.24600906966685,115.21387188150021,0.9678628118333563,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+108,115.21387188150021,116.18173469333357,0.9678628118333563,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+109,116.18173469333357,117.14959750516692,0.9678628118333563,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+110,117.14959750516692,118.11746031700028,0.9678628118333563,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+111,118.117460317,119.0884863940833,0.9710260770833088,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+112,119.0884863940833,120.05951247116661,0.9710260770833088,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+113,120.05951247116661,122.00156462533323,1.9420521541666176,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+114,122.00156462533323,122.97259070241654,0.9710260770833088,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+115,122.97259070241654,123.94361677949985,0.9710260770833088,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+116,123.94361677949985,125.88566893366647,1.9420521541666176,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+117,125.88566893366647,126.85669501074977,0.9710260770833088,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+118,126.85669501074977,127.82772108783308,0.9710260770833088,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+119,127.82772108783308,128.79874716491634,0.971026077083252,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+120,128.79874716491634,129.7697732419996,0.971026077083252,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+121,129.769773242,130.66254157158332,0.8927683295833049,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+122,130.66254157158332,131.55530990116662,0.8927683295833049,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+123,131.55530990116662,133.34084656033323,1.7855366591666098,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+124,133.34084656033323,134.23361488991654,0.8927683295833049,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+125,134.23361488991654,135.12638321949984,0.8927683295833049,G:min,"(0, 3, 7)","[2, 7, 10]",ok,3.4,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+126,135.12638321949984,136.91191987866645,1.7855366591666098,Bb:11,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+127,136.91191987866645,137.80468820824976,0.8927683295833049,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+128,137.80468820824976,138.69745653783306,0.8927683295833049,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+129,138.69745653783306,139.59022486741637,0.8927683295833049,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+130,139.59022486741637,140.25980111460385,0.6695762471874787,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+131,140.25980111460385,140.48299319699967,0.22319208239582622,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09
+132,140.482993197,146.233469387,5.7504761900000005,N,,,no_chord,,1117,1117,Pop music,If I Could Build My Whole World Around You,"Marvin Gaye,Tammi Terrell",1967-12-09

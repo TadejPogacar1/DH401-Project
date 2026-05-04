@@ -1,0 +1,83 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,1.764716553,1.764716553,N,,,no_chord,,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+2,1.764716553,3.452420634500001,1.687704081500001,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+3,3.452420634500001,5.1401247160000025,1.6877040815000015,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+4,5.1401247160000025,6.827828797500004,1.6877040815000015,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+5,6.827828797500004,8.304569868812505,1.4767410713125013,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+6,8.304569868812505,8.515532879000006,0.2109630101875002,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+7,8.515532879,10.211320860999999,1.6957879819999988,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+8,10.211320860999999,11.907108842999998,1.6957879819999988,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+9,11.907108842999998,13.602896824999997,1.6957879819999988,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+10,13.602896824999997,15.298684806999995,1.6957879819999988,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+11,15.298684807,16.955666414333336,1.6569816073333357,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+12,16.955666414333336,19.44113882533334,2.4854724110000035,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+13,19.44113882533334,21.098120432666676,1.6569816073333357,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+14,21.098120432666676,22.75510204000001,1.6569816073333357,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+15,22.75510204,24.393044217000014,1.6379421770000135,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+16,24.393044217000014,26.030986394000028,1.6379421770000135,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+17,26.030986394000028,27.66892857100004,1.6379421770000135,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+18,27.66892857100004,29.306870748000055,1.6379421770000135,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+19,29.306870748,30.959654194749994,1.652783446749993,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+20,30.959654194749994,32.61243764149999,1.652783446749993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+21,32.61243764149999,34.26522108824998,1.652783446749993,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+22,34.26522108824998,35.91800453499997,1.652783446749993,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+23,35.918004535,37.555663265,1.6376587299999983,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+24,37.555663265,39.193321995,1.6376587299999983,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+25,39.193321995,40.830980724999996,1.6376587299999983,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+26,40.830980724999996,42.468639454999995,1.6376587299999983,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+27,42.468639455,44.09408730099999,1.625447845999986,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+28,44.09408730099999,45.719535146999974,1.625447845999986,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+29,45.719535146999974,47.34498299299996,1.625447845999986,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+30,47.34498299299996,48.76724985824995,1.4222668652499877,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+31,48.76724985824995,48.970430838999945,0.20318098074999824,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+32,48.970430839,50.60839002250002,1.6379591835000156,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+33,50.60839002250002,52.24634920600003,1.6379591835000156,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+34,52.24634920600003,53.88430838950005,1.6379591835000156,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+35,53.88430838950005,55.522267573000065,1.6379591835000156,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+36,55.522267573,57.123356008500004,1.601088435500003,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+37,57.123356008500004,58.72444444400001,1.601088435500003,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+38,58.72444444400001,60.32553287950001,1.601088435500003,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+39,60.32553287950001,61.92662131500001,1.601088435500003,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+40,61.926621315,63.54859410399998,1.621972788999983,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+41,63.54859410399998,65.17056689299997,1.6219727889999902,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+42,65.17056689299997,66.79253968199995,1.621972788999983,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+43,66.79253968199995,68.41451247099994,1.621972788999983,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+44,68.414512471,70.01795918300004,1.60344671200005,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+45,70.01795918300004,71.6214058950001,1.60344671200005,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+46,71.6214058950001,73.22485260700014,1.60344671200005,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+47,73.22485260700014,74.8282993190002,1.60344671200005,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+48,74.828299319,76.45786847999995,1.6295691609999494,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+49,76.45786847999995,78.0874376409999,1.6295691609999494,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+50,78.0874376409999,79.71700680199984,1.6295691609999494,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+51,79.71700680199984,81.3465759629998,1.6295691609999494,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+52,81.346575963,82.96149092900002,1.6149149660000148,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+53,82.96149092900002,84.57640589500004,1.6149149660000148,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+54,84.57640589500004,86.19132086100005,1.6149149660000148,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+55,86.19132086100005,87.80623582700007,1.6149149660000148,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+56,87.806235827,89.44299319675005,1.6367573697500575,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+57,89.44299319675005,91.07975056650011,1.6367573697500575,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+58,91.07975056650011,92.71650793625017,1.6367573697500575,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+59,92.71650793625017,94.35326530600022,1.6367573697500575,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+60,94.353265306,95.96160997700005,1.6083446710000544,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+61,95.96160997700005,97.5699546480001,1.6083446710000544,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+62,97.5699546480001,99.17829931900016,1.6083446710000544,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+63,99.17829931900016,100.58560090612521,1.4073015871250476,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+64,100.58560090612521,100.78664399000021,0.2010430838750068,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+65,100.78664399,102.42875283374995,1.642108843749952,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+66,102.42875283374995,104.0708616774999,1.642108843749952,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+67,104.0708616774999,105.71297052124986,1.642108843749952,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+68,105.71297052124986,107.35507936499981,1.642108843749952,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+69,107.355079365,108.97787981849996,1.6228004534999627,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+70,108.97787981849996,110.60068027199992,1.6228004534999627,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+71,110.60068027199992,112.22348072549988,1.6228004534999627,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+72,112.22348072549988,113.84628117899985,1.6228004534999627,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+73,113.846281179,115.4751870745,1.6289058954999973,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+74,115.4751870745,117.10409297,1.6289058954999973,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+75,117.10409297,118.7329988655,1.6289058954999973,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+76,118.7329988655,120.36190476099999,1.6289058954999973,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+77,120.361904761,121.90281179049998,1.5409070294999765,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+78,121.90281179049998,123.44371881999996,1.5409070294999765,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+79,123.44371881999996,124.98462584949993,1.5409070294999765,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+80,124.98462584949993,126.33291950031241,1.3482936508124794,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+81,126.33291950031241,126.52553287899991,0.19261337868749706,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20
+82,126.525532879,129.358367346,2.832834466999998,N,,,no_chord,,802,0802,Rock,Theme From The Dukes Of Hazzard (Good Ol' Boys),Waylon Jennings,1980-09-20

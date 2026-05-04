@@ -1,0 +1,124 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,1.1472672672432433,1.1472672672432433,N,,,no_chord,,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+2,1.1472672672432433,1.4340840840540543,0.28681681681081095,N,,,no_chord,,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+3,1.4340840840540543,3.728618618540542,2.2945345344864876,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+4,3.728618618540542,6.02315315302703,2.294534534486488,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+5,6.02315315302703,8.317687687513518,2.2945345344864876,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+6,8.317687687513518,10.612222222000005,2.2945345344864876,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+7,10.612222222,12.924410430500004,2.312188208500004,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+8,12.924410430500004,15.236598639000007,2.312188208500004,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+9,15.236598639000007,17.54878684750001,2.312188208500004,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+10,17.54878684750001,19.571951529937515,2.0231646824375034,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+11,19.571951529937515,19.860975056000015,0.2890235260625005,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+12,19.860975056,22.220306121750014,2.3593310657500126,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+13,22.220306121750014,24.579637187500026,2.3593310657500126,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+14,24.579637187500026,26.93896825325004,2.3593310657500126,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+15,26.93896825325004,29.29829931900005,2.3593310657500126,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+16,29.298299319,31.66525510124999,2.3669557822499883,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+17,31.66525510124999,34.03221088349998,2.3669557822499883,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+18,34.03221088349998,36.399166665749966,2.3669557822499883,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+19,36.399166665749966,38.766122447999955,2.3669557822499883,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+20,38.766122448,41.12161564549998,2.3554931974999818,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+21,41.12161564549998,43.47710884299996,2.3554931974999818,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+22,43.47710884299996,45.83260204049994,2.3554931974999818,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+23,45.83260204049994,48.188095237999924,2.3554931974999818,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+24,48.188095238,50.528259637000005,2.3401643990000025,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+25,50.528259637000005,52.86842403600001,2.3401643990000025,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+26,52.86842403600001,55.20858843500001,2.3401643990000025,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+27,55.20858843500001,57.54875283400001,2.3401643990000025,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+28,57.548752834,59.86506802674998,2.3163151927499825,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+29,59.86506802674998,62.18138321949996,2.3163151927499825,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+30,62.18138321949996,64.49769841224996,2.3163151927499968,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+31,64.49769841224996,66.814013605,2.3163151927500394,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+32,66.814013605,69.11075396775003,2.296740362750029,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+33,69.11075396775003,71.40749433050006,2.296740362750029,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+34,71.40749433050006,73.70423469325009,2.296740362750029,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+35,73.70423469325009,76.00097505600012,2.296740362750029,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+36,76.000975056,78.29829931899995,2.2973242629999504,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+37,78.29829931899995,80.5956235819999,2.2973242629999504,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+38,80.5956235819999,82.89294784499985,2.2973242629999504,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+39,82.89294784499985,85.1902721079998,2.2973242629999504,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+40,85.190272108,87.49814058875002,2.3078684807500167,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+41,87.49814058875002,89.80600906950004,2.3078684807500167,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+42,89.80600906950004,92.11387755025005,2.3078684807500167,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+43,92.11387755025005,94.42174603100007,2.3078684807500167,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+44,94.421746031,96.74205215350003,2.3203061225000283,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+45,96.74205215350003,97.32212868412503,0.5800765306250071,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+46,97.32212868412503,97.90220521475004,0.5800765306250071,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+47,97.90220521475004,99.06235827600005,1.1601530612500142,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+48,99.06235827600005,101.38266439850008,2.3203061225000283,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+49,101.38266439850008,101.96274092912509,0.5800765306250071,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+50,101.96274092912509,102.5428174597501,0.5800765306250071,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+51,102.5428174597501,103.70297052100011,1.1601530612500142,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+52,103.702970521,106.01298752775006,2.3100170067500585,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+53,106.01298752775006,108.32300453450011,2.3100170067500585,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+54,108.32300453450011,110.63302154125017,2.3100170067500585,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+55,110.63302154125017,112.94303854800023,2.3100170067500585,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+56,112.943038548,115.23475623524996,2.2917176872499567,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+57,115.23475623524996,117.52647392249992,2.2917176872499567,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+58,117.52647392249992,119.81819160974987,2.2917176872499567,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+59,119.81819160974987,122.10990929699983,2.2917176872499567,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+60,122.109909297,124.41265306099996,2.302743763999956,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+61,124.41265306099996,126.71539682499991,2.302743763999956,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+62,126.71539682499991,129.0181405889998,2.3027437639998993,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+63,129.0181405889998,131.32088435299966,2.3027437639998425,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+64,131.320884353,133.5974433099999,2.2765589569999065,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+65,133.5974433099999,135.8740022669998,2.2765589569999065,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+66,135.8740022669998,138.15056122399972,2.2765589569999065,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+67,138.15056122399972,140.42712018099962,2.2765589569999065,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+68,140.427120181,142.71079365025005,2.2836734692500613,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+69,142.71079365025005,144.99446711950011,2.2836734692500613,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+70,144.99446711950011,147.27814058875018,2.2836734692500613,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+71,147.27814058875018,149.56181405800024,2.2836734692500613,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+72,149.561814058,151.84744897875,2.285634920749999,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+73,151.84744897875,152.4188577089375,0.5714087301874997,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+74,152.4188577089375,152.990266439125,0.5714087301874997,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+75,152.990266439125,154.1330838995,1.1428174603749994,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+76,154.1330838995,156.41871882025,2.285634920749999,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+77,156.41871882025,156.9901275504375,0.5714087301874997,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+78,156.9901275504375,157.561536280625,0.5714087301874997,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+79,157.561536280625,158.704353741,1.1428174603749994,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+80,158.704353741,160.96852040775005,2.264166666750043,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+81,160.96852040775005,163.2326870745001,2.264166666750043,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+82,163.2326870745001,165.49685374125013,2.264166666750043,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+83,165.49685374125013,167.76102040800018,2.264166666750043,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+84,167.761020408,170.04673469374993,2.2857142857499184,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+85,170.04673469374993,172.33244897949984,2.2857142857499184,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+86,172.33244897949984,174.61816326524976,2.2857142857499184,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+87,174.61816326524976,176.90387755099968,2.2857142857499184,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+88,176.903877551,179.17236394550008,2.268486394500087,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+89,179.17236394550008,181.44085034000017,2.268486394500087,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+90,181.44085034000017,183.70933673450025,2.268486394500087,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+91,183.70933673450025,185.97782312900034,2.268486394500087,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+92,185.977823129,188.25239795875,2.2745748297500086,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+93,188.25239795875,190.52697278850002,2.2745748297500086,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+94,190.52697278850002,192.80154761825003,2.2745748297500086,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+95,192.80154761825003,195.07612244800004,2.2745748297500086,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+96,195.076122448,197.34103174524992,2.2649092972499147,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+97,197.34103174524992,197.9072590695624,0.5662273243124787,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+98,197.9072590695624,198.47348639387488,0.5662273243124787,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+99,198.47348639387488,199.60594104249984,1.1324546486249574,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+100,199.60594104249984,201.87085033974975,2.2649092972499147,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+101,201.87085033974975,202.43707766406223,0.5662273243124787,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+102,202.43707766406223,203.0033049883747,0.5662273243124787,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+103,203.0033049883747,204.13575963699967,1.1324546486249574,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+104,204.135759637,206.40070294750004,2.26494331050003,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+105,206.40070294750004,208.66564625800007,2.26494331050003,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+106,208.66564625800007,210.9305895685001,2.26494331050003,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+107,210.9305895685001,213.19553287900013,2.26494331050003,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+108,213.195532879,215.46809523725008,2.2725623582500702,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+109,215.46809523725008,217.74065759550015,2.2725623582500702,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+110,217.74065759550015,220.01321995375022,2.2725623582500702,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+111,220.01321995375022,222.00171201721903,1.9884920634688115,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+112,222.00171201721903,222.2857823120003,0.2840702947812588,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+113,222.285782312,224.57236961374994,2.2865873017499325,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+114,224.57236961374994,225.14401643918742,0.5716468254374831,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+115,225.14401643918742,225.7156632646249,0.5716468254374831,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+116,225.7156632646249,226.85895691549987,1.1432936508749663,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+117,226.85895691549987,229.1455442172498,2.2865873017499325,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+118,229.1455442172498,229.7171910426873,0.5716468254374831,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+119,229.7171910426873,230.28883786812477,0.5716468254374831,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+120,230.28883786812477,231.43213151899974,1.1432936508749663,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+121,231.432131519,232.136337868,0.7042063490000032,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+122,232.136337868,232.236938775,0.10060090700000046,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24
+123,232.236938775,243.891632653,11.65469387799999,N,,,no_chord,,830,0830,Pop music,Tryin' To Live My Life Without You,Bob Seger,1981-10-24

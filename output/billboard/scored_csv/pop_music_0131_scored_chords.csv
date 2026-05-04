@@ -1,0 +1,121 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.441179138,0.441179138,N,,,no_chord,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+2,0.441179138,2.5479648522500007,2.106785714250001,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+3,2.5479648522500007,4.654750566500002,2.1067857142500017,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+4,4.654750566500002,6.761536280750004,2.1067857142500017,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+5,6.761536280750004,8.604973780718758,1.8434374999687542,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+6,8.604973780718758,8.86832199500001,0.2633482142812511,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+7,8.868321995,10.972148525500002,2.103826530500001,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+8,10.972148525500002,13.075975056000003,2.103826530500001,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+9,13.075975056000003,15.179801586500004,2.103826530500001,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+10,15.179801586500004,17.283628117000013,2.10382653050001,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+11,17.283628117,19.382630384749994,2.099002267749995,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+12,19.382630384749994,21.48163265249999,2.099002267749995,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+13,21.48163265249999,23.580634920249985,2.099002267749995,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+14,23.580634920249985,25.67963718799998,2.099002267749995,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+15,25.679637188,27.774438775250005,2.0948015872500036,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+16,27.774438775250005,29.86924036250001,2.0948015872500036,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+17,29.86924036250001,31.964041949750012,2.0948015872500036,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+18,31.964041949750012,34.058843537000016,2.0948015872500036,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+19,34.058843537,36.14178004499999,2.082936507999989,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+20,36.14178004499999,38.22471655299998,2.082936507999989,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+21,38.22471655299998,39.26618480699997,1.0414682539999944,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+22,39.26618480699997,40.30765306099997,1.0414682539999944,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+23,40.30765306099997,41.34912131499996,1.0414682539999944,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+24,41.34912131499996,42.39058956899996,1.0414682539999944,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+25,42.390589569,44.50533446675003,2.114744897750029,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+26,44.50533446675003,46.62007936450006,2.114744897750029,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+27,46.62007936450006,48.734824262250086,2.114744897750029,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+28,48.734824262250086,49.7921967111251,1.0573724488750145,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+29,49.7921967111251,50.849569160000115,1.0573724488750145,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+30,50.84956916,52.9416950105,2.092125850499997,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+31,52.9416950105,55.033820860999995,2.092125850499997,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+32,55.033820860999995,57.12594671149999,2.092125850499997,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+33,57.12594671149999,59.21807256199999,2.092125850499997,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+34,59.218072562,61.314699546000014,2.096626984000011,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+35,61.314699546000014,63.411326530000025,2.096626984000011,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+36,63.411326530000025,65.507953514,2.0966269839999683,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+37,65.507953514,66.55626700599997,1.048313491999977,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+38,66.55626700599997,67.60458049799995,1.048313491999977,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+39,67.604580498,69.70831745960002,2.1037369616000205,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+40,69.70831745960002,71.81205442120005,2.1037369616000205,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+41,71.81205442120005,73.91579138280007,2.1037369616000205,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+42,73.91579138280007,76.01952834440009,2.1037369616000205,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+43,76.01952834440009,77.8602981858001,1.840769841400018,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+44,77.8602981858001,78.1232653060001,0.26296712020000257,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+45,78.123265306,80.21032879799996,2.08706349199997,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+46,80.21032879799996,82.29739228999993,2.08706349199997,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+47,82.29739228999993,84.3844557819999,2.08706349199997,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+48,84.3844557819999,86.21063633749988,1.826180555499974,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+49,86.21063633749988,86.47151927399987,0.2608829364999963,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+50,86.471519274,88.57512471625,2.10360544225,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+51,88.57512471625,90.6787301585,2.10360544225,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+52,90.6787301585,92.78233560075,2.10360544225,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+53,92.78233560075,94.885941043,2.10360544225,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+54,94.885941043,96.97937641700003,2.0934353740000233,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+55,96.97937641700003,99.07281179100005,2.0934353740000233,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+56,99.07281179100005,101.16624716500007,2.0934353740000233,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+57,101.16624716500007,103.2596825390001,2.0934353740000233,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+58,103.259682539,105.35910997675002,2.0994274377500233,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+59,105.35910997675002,107.45853741450004,2.0994274377500233,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+60,107.45853741450004,109.55796485225007,2.0994274377500233,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+61,109.55796485225007,111.65739229000009,2.0994274377500233,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+62,111.65739229,113.74185374125004,2.0844614512500357,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+63,113.74185374125004,115.82631519250008,2.0844614512500357,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+64,115.82631519250008,116.8685459181251,1.0422307256250178,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+65,116.8685459181251,117.91077664375011,1.0422307256250178,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+66,117.91077664375011,118.95300736937513,1.0422307256250178,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+67,118.95300736937513,119.99523809500015,1.0422307256250178,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+68,119.995238095,122.09380952350001,2.0985714285000086,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+69,122.09380952350001,124.19238095200002,2.0985714285000086,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+70,124.19238095200002,126.29095238050003,2.0985714285000086,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+71,126.29095238050003,127.34023809475003,1.0492857142500043,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+72,127.34023809475003,128.38952380900008,1.049285714250047,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+73,128.389523809,130.4968140585,2.1072902495000108,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+74,130.4968140585,132.60410430800002,2.1072902495000108,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+75,132.60410430800002,134.71139455750003,2.1072902495000108,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+76,134.71139455750003,136.81868480700004,2.1072902495000108,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+77,136.818684807,138.90821995425,2.0895351472499897,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+78,138.90821995425,140.9977551015,2.0895351472499897,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+79,140.9977551015,143.08729024874998,2.0895351472499897,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+80,143.08729024874998,144.13205782237497,1.0447675736249948,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+81,144.13205782237497,145.17682539599997,1.0447675736249948,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+82,145.176825396,147.27671201739994,2.0998866213999463,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+83,147.27671201739994,149.3765986387999,2.0998866213999463,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+84,149.3765986387999,151.47648526019984,2.0998866213999463,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+85,151.47648526019984,153.57637188159978,2.0998866213999463,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+86,153.57637188159978,155.41377267532474,1.837400793724953,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+87,155.41377267532474,155.67625850299973,0.2624858276749933,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+88,155.676258503,157.7632199542501,2.0869614512500902,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+89,157.7632199542501,159.8501814055002,2.0869614512500902,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+90,159.8501814055002,161.93714285675028,2.0869614512500902,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+91,161.93714285675028,162.98062358237533,1.0434807256250451,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+92,162.98062358237533,164.02410430800037,1.0434807256250451,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+93,164.024104308,166.13063492025003,2.106530612250026,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+94,166.13063492025003,168.23716553250006,2.106530612250026,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+95,168.23716553250006,170.34369614475008,2.106530612250026,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+96,170.34369614475008,172.18691043046886,1.8432142857187728,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+97,172.18691043046886,172.4502267570001,0.26331632653125325,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+98,172.450226757,174.5541326527499,2.1039058957499037,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+99,174.5541326527499,176.6580385484998,2.1039058957499037,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+100,176.6580385484998,178.7619444442497,2.1039058957499037,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+101,178.7619444442497,179.81389739212466,1.0519529478749519,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+102,179.81389739212466,180.8658503399996,1.0519529478749519,B:7/3,"(0, 3, 6, 8)","[3, 6, 9, 11]",ok,3.0,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+103,180.86585034,182.95738321980008,2.09153287980007,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+104,182.95738321980008,185.04891609960015,2.09153287980007,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+105,185.04891609960015,187.14044897940022,2.09153287980007,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+106,187.14044897940022,189.2319818592003,2.09153287980007,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+107,189.2319818592003,191.32351473900036,2.09153287980007,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+108,191.323514739,193.42655788026573,2.1030431412657435,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+109,193.42655788026573,195.52960102153148,2.1030431412657435,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+110,195.52960102153148,197.63264416279722,2.1030431412657435,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+111,197.63264416279722,198.6841657334301,1.0515215706328718,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+112,198.6841657334301,199.73568730406296,1.0515215706328718,B:maj/3,"(0, 3, 8)","[3, 6, 11]",ok,3.63333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+113,199.73568730406296,201.8387304453287,2.1030431412657435,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+114,201.8387304453287,203.94177358659445,2.1030431412657435,E:min/b7,"(2, 5, 9)","[4, 7, 11]",ok,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+115,203.94177358659445,206.0448167278602,2.1030431412657435,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+116,206.0448167278602,207.88497947646772,1.8401627486075256,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+117,207.88497947646772,208.14785986912594,0.26288039265821794,D:sus4,"(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+118,208.14785986912594,211.828185366341,3.680325497215051,N,,,no_chord,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+119,211.828185366341,212.0910657589992,0.26288039265821794,N,,,no_chord,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31
+120,212.091065759,216.241632653,4.150566894000008,N,,,no_chord,,131,0131,Pop music,I Wouldn't Have Missed It For The World,Ronnie Milsap,1981-10-31

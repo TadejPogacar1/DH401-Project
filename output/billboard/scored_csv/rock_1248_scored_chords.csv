@@ -1,0 +1,129 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.348299319,0.348299319,N,,,no_chord,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+2,0.348299319,2.3903231284999986,2.0420238094999985,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+3,2.3903231284999986,4.432346937999998,2.042023809499999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+4,4.432346937999998,6.474370747499999,2.0420238095000016,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+5,6.474370747499999,7.49538265225,1.0210119047500008,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+6,7.49538265225,8.516394556999998,1.0210119047499981,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+7,8.516394557,9.526094103500002,1.009699546500002,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+8,9.526094103500002,10.535793650000004,1.009699546500002,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+9,10.535793650000004,11.545493196500006,1.009699546500002,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+10,11.545493196500006,12.302767856375008,0.7572746598750015,D:1/1,,[2],single_note,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+11,12.302767856375008,12.555192743000008,0.2524248866250005,D:1/1,,[2],single_note,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+12,12.555192743,13.579812924499997,1.0246201814999978,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+13,13.579812924499997,14.604433105999995,1.0246201814999978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+14,14.604433105999995,15.629053287499993,1.0246201814999978,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+15,15.629053287499993,16.65367346899999,1.0246201814999978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+16,16.65367346899999,17.678293650499988,1.0246201814999978,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+17,17.678293650499988,18.702913831999986,1.0246201814999978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+18,18.702913831999986,19.215223922749985,0.5123100907499989,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+19,19.215223922749985,19.727534013499984,0.5123100907499989,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+20,19.727534013499984,20.239844104249983,0.5123100907499989,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+21,20.239844104249983,20.75215419499998,0.5123100907499989,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+22,20.752154195,21.778781179125,1.0266269841250022,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+23,21.778781179125,22.805408163250004,1.0266269841250022,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+24,22.805408163250004,23.832035147375006,1.0266269841250022,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+25,23.832035147375006,24.858662131500008,1.0266269841250022,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+26,24.858662131500008,25.88528911562501,1.0266269841250022,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+27,25.88528911562501,26.911916099750012,1.0266269841250022,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+28,26.911916099750012,28.965170068000017,2.0532539682500044,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+29,28.965170068,29.986343537375,1.0211734693750003,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+30,29.986343537375,31.00751700675,1.0211734693750003,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+31,31.00751700675,32.028690476125,1.0211734693750003,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+32,32.028690476125,33.049863945499986,1.021173469374986,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+33,33.049863945499986,34.07103741487497,1.021173469374986,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+34,34.07103741487497,34.581624149562465,0.510586734687493,F#:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+35,34.581624149562465,35.09221088424996,0.510586734687493,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+36,35.09221088424996,37.13455782299993,2.042346938749972,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+37,37.134557823,39.17518140575002,2.0406235827500154,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+38,39.17518140575002,41.21580498850003,2.0406235827500154,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+39,41.21580498850003,42.23611677987504,1.0203117913750077,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+40,42.23611677987504,43.25642857125005,1.0203117913750077,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+41,43.25642857125005,44.276740362625056,1.0203117913750077,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+42,44.276740362625056,45.29705215400006,1.0203117913750077,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+43,45.297052154,46.321215986125,1.024163832124998,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+44,46.321215986125,47.345379818249995,1.024163832124998,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+45,47.345379818249995,48.36954365037499,1.024163832124998,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+46,48.36954365037499,49.39370748249999,1.024163832124998,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+47,49.39370748249999,50.41787131462499,1.024163832124998,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+48,50.41787131462499,51.44203514674999,1.024163832124998,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+49,51.44203514674999,51.954117062812486,0.512081916062499,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+50,51.954117062812486,52.466198978874985,0.512081916062499,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+51,52.466198978874985,52.978280894937484,0.512081916062499,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+52,52.978280894937484,53.49036281099998,0.512081916062499,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+53,53.490362811,54.509152493624995,1.0187896826249982,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+54,54.509152493624995,55.527942176249994,1.0187896826249982,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+55,55.527942176249994,56.54673185887499,1.0187896826249982,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+56,56.54673185887499,57.56552154149999,1.0187896826249982,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+57,57.56552154149999,58.58431122412499,1.0187896826249982,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+58,58.58431122412499,59.60310090674999,1.0187896826249982,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+59,59.60310090674999,61.64068027199998,2.0375793652499965,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+60,61.640680272,62.66506802699999,1.0243877549999922,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+61,62.66506802699999,63.68945578199998,1.0243877549999922,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+62,63.68945578199998,64.71384353699996,1.024387754999978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+63,64.71384353699996,65.73823129199992,1.0243877549999638,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+64,65.73823129199992,66.76261904699989,1.0243877549999638,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+65,66.76261904699989,67.27481292449987,0.5121938774999819,F#:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+66,67.27481292449987,67.78700680199985,0.5121938774999819,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+67,67.78700680199985,69.83578231199978,2.0487755099999276,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+68,69.835782312,71.86958049800002,2.0337981860000127,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+69,71.86958049800002,73.90337868400003,2.0337981860000127,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+70,73.90337868400003,74.92027777700004,1.0168990930000064,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+71,74.92027777700004,75.93717687000004,1.0168990930000064,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+72,75.93717687000004,77.97097505600006,2.0337981860000127,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+73,77.970975056,78.994523808875,1.0235487528750014,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+74,78.994523808875,80.01807256175,1.0235487528750014,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+75,80.01807256175,81.041621314625,1.0235487528750014,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+76,81.041621314625,82.0651700675,1.0235487528750014,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+77,82.0651700675,83.08871882037501,1.0235487528750014,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+78,83.08871882037501,84.11226757325001,1.0235487528750014,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+79,84.11226757325001,86.15936507900001,2.0470975057500027,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+80,86.159365079,87.181618480375,1.0222534013749964,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+81,87.181618480375,88.20387188174999,1.0222534013749964,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+82,88.20387188174999,89.22612528312499,1.0222534013749964,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+83,89.22612528312499,90.24837868449998,1.0222534013749964,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+84,90.24837868449998,92.29288548724998,2.044506802749993,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+85,92.29288548724998,94.33739228999997,2.044506802749993,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+86,94.33739229,95.35706916075,1.0196768707500041,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+87,95.35706916075,96.3767460315,1.0196768707500041,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+88,96.3767460315,97.39642290225001,1.0196768707500041,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+89,97.39642290225001,98.41609977300001,1.0196768707500041,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+90,98.41609977300001,99.43577664375002,1.0196768707500041,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+91,99.43577664375002,100.45545351450002,1.0196768707500041,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+92,100.45545351450002,100.96529194987502,0.5098384353750021,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+93,100.96529194987502,101.47513038525003,0.5098384353750021,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+94,101.47513038525003,101.98496882062503,0.5098384353750021,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+95,101.98496882062503,102.49480725600003,0.5098384353750021,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+96,102.494807256,103.51672335575,1.0219160997500012,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+97,103.51672335575,104.5386394555,1.0219160997500012,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+98,104.5386394555,105.56055555525,1.0219160997500012,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+99,105.56055555525,106.582471655,1.0219160997500012,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+100,106.582471655,107.60438775475001,1.0219160997500012,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+101,107.60438775475001,108.62630385450001,1.0219160997500012,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+102,108.62630385450001,110.67013605400001,2.0438321995000024,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+103,110.670136054,111.68896825350002,1.0188321995000251,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+104,111.68896825350002,112.70780045300005,1.0188321995000251,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+105,112.70780045300005,113.72663265250007,1.0188321995000251,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+106,113.72663265250007,114.7454648520001,1.0188321995000251,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+107,114.7454648520001,115.76429705150012,1.0188321995000251,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+108,115.76429705150012,116.27371315125013,0.5094160997500126,F#:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+109,116.27371315125013,116.78312925100015,0.5094160997500126,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+110,116.78312925100015,118.8207936500002,2.0376643990000503,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+111,118.82079365,120.84687641650005,2.0260827665000534,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+112,120.84687641650005,122.8729591830001,2.0260827665000534,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+113,122.8729591830001,123.88600056625013,1.0130413832500267,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+114,123.88600056625013,124.89904194950016,1.0130413832500267,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+115,124.89904194950016,126.6718643701877,1.7728224206875467,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+116,126.6718643701877,126.92512471600021,0.25326034581250667,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+117,126.925124716,128.91257936450003,1.9874546485000337,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+118,128.91257936450003,130.90003401300007,1.9874546485000337,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+119,130.90003401300007,132.8874886615001,1.9874546485000337,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+120,132.8874886615001,133.88121598575012,0.9937273242500169,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+121,133.88121598575012,134.62651147893763,0.7452954931875126,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+122,134.62651147893763,134.87494331000013,0.24843183106250422,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+123,134.87494331,136.84241118619053,1.9674678761905398,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+124,136.84241118619053,138.56394557785725,1.7215343916667223,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+125,138.56394557785725,138.80987906238107,0.24593348452381747,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+126,138.80987906238107,139.79361300047634,0.9837339380952699,N,,,no_chord,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+127,139.79361300047634,140.03954648500016,0.24593348452381747,N,,,no_chord,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30
+128,140.039546485,142.471836734,2.4322902490000047,N,,,no_chord,,1248,1248,Rock,That's Old Fashioned (That's The Way Love Should Be),The Everly Brothers,1962-06-30

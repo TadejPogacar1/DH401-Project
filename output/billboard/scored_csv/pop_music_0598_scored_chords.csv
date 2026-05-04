@@ -1,0 +1,35 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.208979591,0.208979591,N,,,no_chord,,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+2,0.208979591,4.822431971999998,4.613452380999997,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+3,4.822431971999998,9.435884352999995,4.613452380999997,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+4,9.435884352999995,14.049336733999997,4.613452381000002,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+5,14.049336733999997,18.662789115,4.613452381000002,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+6,18.662789115,22.938605441500005,4.275816326500006,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+7,22.938605441500005,27.214421768000012,4.275816326500006,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+8,27.214421768000012,31.490238094500018,4.275816326500006,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+9,31.490238094500018,35.76605442100005,4.275816326500031,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+10,35.766054421,40.095187074249985,4.329132653249985,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+11,40.095187074249985,44.42431972749997,4.329132653249985,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+12,44.42431972749997,48.753452380749955,4.329132653249985,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+13,48.753452380749955,53.08258503399994,4.329132653249985,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+14,53.082585034,57.421882086000004,4.339297052000006,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+15,57.421882086000004,61.76117913800001,4.339297052000006,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+16,61.76117913800001,66.10047618999997,4.3392970519999565,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+17,66.10047618999997,68.27012471599991,2.1696485259999463,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+18,68.27012471599991,70.43977324199986,2.1696485259999463,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+19,70.439773242,74.73273242574999,4.292959183749986,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+20,74.73273242574999,79.02569160949997,4.292959183749986,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+21,79.02569160949997,83.31865079324996,4.292959183749986,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+22,83.31865079324996,87.61160997699994,4.292959183749986,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+23,87.611609977,91.97642479183338,4.36481481483338,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+24,91.97642479183338,96.34123960666676,4.36481481483338,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+25,96.34123960666676,100.70605442150014,4.36481481483338,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+26,100.70605442150014,105.07086923633352,4.36481481483338,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+27,105.07086923633352,109.4356840511669,4.36481481483338,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+28,109.4356840511669,113.80049886600028,4.36481481483338,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+29,113.800498866,118.15545351449998,4.354954648499984,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+30,118.15545351449998,122.51040816299997,4.354954648499984,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+31,122.510408163,126.38717687049999,3.8767687074999913,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+32,126.38717687049999,129.77934948956243,3.3921726190624497,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+33,129.77934948956243,130.26394557799992,0.4845960884374847,B:min,"(0, 3, 7)","[2, 6, 11]",ok,3.4,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25
+34,130.263945578,134.164897959,3.900952380999996,N,,,no_chord,,598,0598,Pop music,Wish Someone Would Care,Irma Thomas,1964-04-25

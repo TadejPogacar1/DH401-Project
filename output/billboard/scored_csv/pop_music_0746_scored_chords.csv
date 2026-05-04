@@ -1,0 +1,192 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.441179138,0.441179138,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+2,0.441179138,1.3963208612499998,0.9551417232499997,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+3,1.3963208612499998,2.3514625845,0.9551417232500004,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+4,2.3514625845,3.3066043077500016,0.9551417232500015,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+5,3.3066043077500016,4.261746031000003,0.9551417232500015,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+6,4.261746031,5.217256235249997,0.9555102042499968,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+7,5.217256235249997,6.172766439499994,0.9555102042499968,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+8,6.172766439499994,7.128276643749991,0.9555102042499968,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+9,7.128276643749991,8.083786847999988,0.9555102042499977,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+10,8.083786848,9.039331065500006,0.9555442175000053,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+11,9.039331065500006,9.994875283000011,0.9555442175000053,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+12,9.994875283000011,10.950419500500017,0.9555442175000053,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+13,10.950419500500017,11.905963718000022,0.9555442175000053,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+14,11.905963718,12.87116213075,0.9651984127499986,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+15,12.87116213075,13.836360543499998,0.9651984127499986,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+16,13.836360543499998,14.801558956249997,0.9651984127499986,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+17,14.801558956249997,15.766757368999995,0.9651984127499986,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+18,15.766757369,16.750022675250015,0.983265306250015,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+19,16.750022675250015,17.733287981500034,0.9832653062500185,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+20,17.733287981500034,18.716553287750052,0.9832653062500185,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+21,18.716553287750052,19.69981859400007,0.9832653062500185,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+22,19.699818594,20.679217686749986,0.9793990927499863,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+23,20.679217686749986,21.658616779499972,0.9793990927499863,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+24,21.658616779499972,22.63801587224996,0.9793990927499863,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+25,22.63801587224996,23.617414964999945,0.9793990927499863,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+26,23.617414965,24.59365079275,0.9762358277500027,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+27,24.59365079275,25.569886620500004,0.9762358277500027,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+28,25.569886620500004,26.546122448250006,0.9762358277500027,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+29,26.546122448250006,27.52235827600001,0.9762358277500027,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+30,27.522358276,28.498526076500006,0.9761678005000078,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+31,28.498526076500006,29.474693877000014,0.9761678005000078,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+32,29.474693877000014,30.450861677500022,0.9761678005000078,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+33,30.450861677500022,31.42702947800003,0.9761678005000078,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+34,31.427029478,32.40972222174998,0.9826927437499791,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+35,32.40972222174998,32.90106859362496,0.4913463718749824,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+36,32.90106859362496,33.392414965499945,0.4913463718749824,F:min/b3,"(0, 4, 9)","[0, 5, 8]",ok,3.03333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+37,33.392414965499945,34.37510770924991,0.9826927437499648,C:maj6/5,"(0, 2, 5, 9)","[0, 4, 7, 9]",ok,2.76666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+38,34.37510770924991,35.357800452999875,0.9826927437499648,C:dim,"(0, 3, 6)","[0, 3, 6]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+39,35.357800453,36.33274943250002,0.9749489795000201,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+40,36.33274943249997,37.30769841200005,0.974948979500077,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+41,37.307698411999944,38.28264739150008,0.9749489795001338,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+42,38.282647391499914,39.257596371000105,0.9749489795001907,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+43,39.257596371,40.22835033924999,0.9707539682499942,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+44,40.22835033924999,41.19910430749999,0.9707539682499942,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+45,41.19910430749999,42.16985827574998,0.9707539682499942,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+46,42.16985827574998,43.140612243999975,0.9707539682499942,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+47,43.140612244,44.11747732349999,0.9768650794999871,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+48,44.11747732349999,45.09434240299998,0.9768650794999871,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+49,45.09434240299998,46.071207482499965,0.9768650794999871,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+50,46.071207482499965,47.04807256199995,0.9768650794999871,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+51,47.048072562,48.02882653024999,0.9807539682499851,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+52,48.02882653024999,49.00958049849997,0.9807539682499851,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+53,49.00958049849997,49.99033446674996,0.9807539682499851,F:min6,"(0, 3, 7, 9)","[0, 2, 5, 8]",ok,2.46666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+54,49.99033446674996,50.97108843499994,0.9807539682499851,F:min6,"(0, 3, 7, 9)","[0, 2, 5, 8]",ok,2.46666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+55,50.971088435,51.91067460275001,0.9395861677500079,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+56,51.91067460275001,52.850260770500014,0.9395861677500079,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+57,52.850260770500014,53.78984693825002,0.9395861677500079,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+58,53.78984693825002,54.61198483503128,0.8221378967812569,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+59,54.61198483503128,54.72943310600003,0.11744827096875099,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+60,54.729433106,55.69765306075,0.9682199547499977,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+61,55.69765306075,56.6658730155,0.9682199547499977,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+62,56.6658730155,57.634092970249995,0.9682199547499977,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+63,57.634092970249995,58.60231292499999,0.9682199547499977,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+64,58.602312925,59.56145691575002,0.9591439907500217,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+65,59.56145691575002,60.52060090650004,0.9591439907500217,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+66,60.52060090650004,61.479744897250065,0.9591439907500217,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+67,61.479744897250065,62.438888888000086,0.9591439907500217,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+68,62.438888888,63.39541950024999,0.9565306122499919,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+69,63.39541950024999,64.35195011249996,0.9565306122499706,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+70,64.35195011249996,65.3084807247499,0.9565306122499351,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+71,65.3084807247499,66.26501133699983,0.9565306122499351,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+72,66.265011337,67.24324829849999,0.978236961499988,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+73,67.24324829849999,68.22148525999998,0.978236961499988,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+74,68.22148525999998,69.19972222149997,0.978236961499988,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+75,69.19972222149997,70.17795918299996,0.978236961499988,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+76,70.177959183,71.14113945525004,0.9631802722500424,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+77,71.14113945525004,72.10431972750008,0.9631802722500424,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+78,72.10431972750008,73.06749999975013,0.9631802722500424,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+79,73.06749999975013,74.03068027200017,0.9631802722500424,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+80,74.030680272,75.00291950100002,0.9722392290000244,D:min7/5,"(0, 3, 5, 8)","[0, 2, 5, 9]",ok,2.9,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+81,75.00291950100002,75.48903911550003,0.4861196145000122,D:min7/5,"(0, 3, 5, 8)","[0, 2, 5, 9]",ok,2.9,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+82,75.48903911550003,75.97515873000005,0.4861196145000122,F:min6/b3,"(0, 4, 6, 9)","[0, 2, 5, 8]",ok,2.56666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+83,75.97515873000005,76.94739795900007,0.9722392290000244,E:min7/b3,"(0, 4, 7, 9)","[2, 4, 7, 11]",ok,2.96666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+84,76.94739795900007,77.43351757350008,0.4861196145000122,E:min7/b3,"(0, 4, 7, 9)","[2, 4, 7, 11]",ok,2.96666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+85,77.43351757350008,77.9196371880001,0.4861196145000122,F#:dim,"(0, 3, 6)","[0, 6, 9]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+86,77.919637188,78.88623582750003,0.9665986395000346,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+87,78.88623582750003,79.85283446700006,0.9665986395000346,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+88,79.85283446700006,80.8194331065001,0.9665986395000346,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+89,80.8194331065001,81.78603174600013,0.9665986395000346,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+90,81.786031746,82.76429138299996,0.978259636999951,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+91,82.76429138299996,83.74255101999991,0.978259636999951,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+92,83.74255101999991,84.72081065699986,0.978259636999951,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+93,84.72081065699986,85.69907029399981,0.978259636999951,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+94,85.699070294,86.66016439850003,0.9610941045000345,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+95,86.66016439850003,87.62125850300006,0.9610941045000345,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+96,87.62125850300006,88.5823526075001,0.9610941045000345,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+97,88.5823526075001,89.54344671200013,0.9610941045000345,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+98,89.543446712,90.53281746025006,0.9893707482500531,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+99,90.53281746025006,91.52218820850011,0.9893707482500531,G:sus4(b7),"(0, 5, 7)","[0, 2, 7]",ok,3.13333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+100,91.52218820850011,92.51155895675016,0.9893707482500531,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+101,92.51155895675016,93.50092970500022,0.9893707482500531,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+102,93.500929705,94.46713718799995,0.9662074829999483,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+103,94.46713718799995,95.4333446709999,0.9662074829999483,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+104,95.4333446709999,96.39955215399985,0.9662074829999483,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+105,96.39955215399985,97.3657596369998,0.9662074829999483,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+106,97.365759637,98.34205782275001,0.9762981857500108,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+107,98.34205782275001,99.31835600850002,0.9762981857500108,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+108,99.31835600850002,100.29465419425003,0.9762981857500108,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+109,100.29465419425003,101.27095238000004,0.9762981857500108,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+110,101.27095238,102.23050453424999,0.959552154249991,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+111,102.23050453424999,103.19005668849998,0.959552154249991,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+112,103.19005668849998,104.14960884274997,0.959552154249991,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+113,104.14960884274997,105.10916099699996,0.959552154249991,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+114,105.109160997,106.06807823049996,0.9589172334999603,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+115,106.06807823049996,107.02699546399992,0.9589172334999603,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+116,107.02699546399992,107.98591269749988,0.9589172334999603,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+117,107.98591269749988,108.94482993099984,0.9589172334999603,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+118,108.944829931,109.92488095150001,0.9800510205000137,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+119,109.92488095150001,110.90493197200003,0.9800510205000137,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+120,110.90493197200003,111.88498299250004,0.9800510205000137,F:min6,"(0, 3, 7, 9)","[0, 2, 5, 8]",ok,2.46666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+121,111.88498299250004,112.86503401300006,0.9800510205000137,F:min6,"(0, 3, 7, 9)","[0, 2, 5, 8]",ok,2.46666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+122,112.865034013,113.78981859350004,0.9247845805000452,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+123,113.78981859350004,114.71460317400009,0.9247845805000452,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+124,114.71460317400009,115.63938775450013,0.9247845805000452,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+125,115.63938775450013,116.44857426243767,0.8091865079375395,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+126,116.44857426243767,116.56417233500018,0.11559807256250565,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+127,116.564172335,117.50568594049994,0.9415136054999493,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+128,117.50568594049994,118.4471995459999,0.9415136054999493,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+129,118.4471995459999,119.38871315149984,0.9415136054999493,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+130,119.38871315149984,120.33022675699979,0.9415136054999493,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+131,120.330226757,121.27499433075003,0.9447675737500276,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+132,121.27499433075003,122.21976190450006,0.9447675737500276,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+133,122.21976190450006,123.16452947825009,0.9447675737500276,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+134,123.16452947825009,124.10929705200012,0.9447675737500276,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+135,124.109297052,125.08721088400002,0.9779138320000129,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+136,125.08721088400002,126.06512471600003,0.9779138320000129,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+137,126.06512471600003,127.04303854800004,0.9779138320000129,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+138,127.04303854800004,128.02095238000004,0.9779138319999987,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+139,128.02095238,128.98921201724997,0.9682596372499574,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+140,128.98921201724997,129.95747165449993,0.9682596372499574,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+141,129.95747165449993,130.92573129174988,0.9682596372499574,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+142,130.92573129174988,131.89399092899984,0.9682596372499574,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+143,131.893990929,132.85910997675003,0.9651190477500222,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+144,132.85910997675003,133.82422902450006,0.9651190477500222,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+145,133.82422902450006,134.78934807225008,0.9651190477500222,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+146,134.78934807225008,135.7544671200001,0.9651190477500222,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+147,135.75446712,136.7645351472501,1.0100680272500995,F:maj6/3,"(0, 3, 5, 8)","[0, 2, 5, 9]",ok,2.9,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+148,136.7645351472501,137.26956916087514,0.5050340136250497,F:maj6/3,"(0, 3, 5, 8)","[0, 2, 5, 9]",ok,2.9,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+149,137.26956916087514,137.77460317450019,0.5050340136250497,F:min6/b3,"(0, 4, 6, 9)","[0, 2, 5, 8]",ok,2.56666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+150,137.77460317450019,138.78467120175029,1.0100680272500995,E:min7/b3,"(0, 4, 7, 9)","[2, 4, 7, 11]",ok,2.96666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+151,138.78467120175029,139.28970521537534,0.5050340136250497,E:min7/b3,"(0, 4, 7, 9)","[2, 4, 7, 11]",ok,2.96666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+152,139.28970521537534,139.79473922900038,0.5050340136250497,F#:dim,"(0, 3, 6)","[0, 6, 9]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+153,139.794739229,140.7690136052499,0.9742743762499231,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+154,140.7690136052499,141.74328798149983,0.9742743762499231,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+155,141.74328798149983,142.71756235774976,0.9742743762499231,D:dim,"(0, 3, 6)","[2, 5, 8]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+156,142.71756235774976,143.69183673399968,0.9742743762499231,D:dim,"(0, 3, 6)","[2, 5, 8]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+157,143.691836734,144.67918934174992,0.9873526077499264,D:dim,"(0, 3, 6)","[2, 5, 8]",ok,2.36666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+158,144.67918934174992,145.66654194949984,0.9873526077499264,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+159,145.66654194949984,146.65389455724977,0.9873526077499264,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+160,146.65389455724977,147.6412471649997,0.9873526077499264,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+161,147.641247165,148.59471655274993,0.9534693877499194,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+162,148.59471655274993,149.54818594049985,0.9534693877499194,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+163,149.54818594049985,150.50165532824977,0.9534693877499194,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+164,150.50165532824977,151.4551247159997,0.9534693877499194,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+165,151.455124716,152.4182482987501,0.9631235827500859,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+166,152.4182482987501,153.38137188150017,0.9631235827500859,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+167,153.38137188150017,154.34449546425026,0.9631235827500859,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+168,154.34449546425026,155.30761904700034,0.9631235827500859,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+169,155.307619047,156.26314058900005,0.9555215420000422,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+170,156.26314058900005,157.2186621310001,0.9555215420000422,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+171,157.2186621310001,158.17418367300013,0.9555215420000422,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+172,158.17418367300013,159.12970521500017,0.9555215420000422,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+173,159.129705215,160.1038832194999,0.9741780044998904,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+174,160.1038832194999,161.07806122399978,0.9741780044998904,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+175,161.07806122399978,162.05223922849967,0.9741780044998904,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+176,162.05223922849967,163.02641723299956,0.9741780044998904,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+177,163.026417233,164.0097335595,0.9833163265000167,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+178,164.0097335595,164.99304988600002,0.9833163265000167,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+179,164.99304988600002,165.97636621250004,0.9833163265000167,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+180,165.97636621250004,166.95968253900006,0.9833163265000167,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+181,166.959682539,167.91527777725,0.9555952382499981,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+182,167.91527777725,168.8708730155,0.9555952382499981,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+183,168.8708730155,169.82646825375,0.9555952382499981,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+184,169.82646825375,170.66261408721874,0.8361458334687484,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+185,170.66261408721874,170.782063492,0.11944940478124977,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+186,170.782063492,171.74536911037043,0.9633056183704412,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+187,171.74536911037043,172.58826152644457,0.842892416074136,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+188,172.58826152644457,172.70867472874087,0.12041320229630514,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+189,172.70867472874087,173.91280675170393,1.2041320229630514,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+190,173.91280675170393,174.03321995400023,0.12041320229630514,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15
+191,174.033219954,176.616281179,2.5830612249999945,N,,,no_chord,,746,0746,Pop music,That Old Black Magic,Louis Prima & Keely Smith,1958-12-15

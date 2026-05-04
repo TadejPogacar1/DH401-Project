@@ -1,0 +1,114 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.441179138,0.441179138,N,,,no_chord,,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+2,0.441179138,2.100337301187499,1.659158163187499,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+3,2.100337301187499,2.6533900222499986,0.5530527210624996,D:maj/5,"(0, 5, 9)","[2, 6, 9]",ok,3.63333333333333,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+4,2.6533900222499986,4.865600906499997,2.212210884249999,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+5,4.865600906499997,6.524759069687496,1.6591581631874988,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+6,6.524759069687496,7.077811790749996,0.5530527210624996,D:maj/5,"(0, 5, 9)","[2, 6, 9]",ok,3.63333333333333,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+7,7.077811790749996,9.013496314468744,1.9356845237187486,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+8,9.013496314468744,9.290022674999994,0.2765263605312498,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+9,9.290022675,11.441377550250007,2.151354875250007,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+10,11.441377550250007,13.592732425500014,2.151354875250007,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+11,13.592732425500014,15.74408730075002,2.151354875250007,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+12,15.74408730075002,17.895442176000028,2.151354875250007,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+13,17.895442176,20.06253401274999,2.1670918367499894,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+14,20.06253401274999,22.22962584949998,2.1670918367499894,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+15,22.22962584949998,24.396717686249968,2.1670918367499894,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+16,24.396717686249968,26.563809522999957,2.1670918367499894,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+17,26.563809523,28.7142857135,2.150476190500001,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+18,28.7142857135,30.864761904,2.150476190500001,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+19,30.864761904,33.01523809449998,2.150476190499976,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+20,33.01523809449998,35.16571428499992,2.150476190499944,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+21,35.165714285,37.308044216999996,2.1423299319999956,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+22,37.308044216999996,39.45037414899999,2.1423299319999956,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+23,39.45037414899999,41.59270408099999,2.1423299319999956,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+24,41.59270408099999,43.73503401299998,2.1423299319999956,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+25,43.735034013,44.82617535850001,1.0911413455000059,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+26,44.82617535850001,45.917316704000015,1.0911413455000059,C#:min,"(0, 3, 7)","[1, 4, 8]",ok,3.4,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+27,45.917316704000015,47.00845804950002,1.0911413455000059,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+28,47.00845804950002,48.09959939500003,1.0911413455000059,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+29,48.09959939500003,49.19074074050003,1.0911413455000059,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+30,49.19074074050003,50.00909674962504,0.8183560091250044,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+31,50.00909674962504,50.28188208600004,0.27278533637500146,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+32,50.281882086,51.89946711975001,1.6175850337500037,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+33,51.89946711975001,52.43866213100001,0.5391950112500012,D:maj/5,"(0, 5, 9)","[2, 6, 9]",ok,3.63333333333333,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+34,52.43866213100001,54.32584467037501,1.8871825393750044,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+35,54.32584467037501,54.59544217600001,0.2695975056250006,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+36,54.595442176,56.73070294699999,2.1352607709999916,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+37,56.73070294699999,58.86596371799998,2.1352607709999916,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+38,58.86596371799998,61.00122448899997,2.1352607709999916,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+39,61.00122448899997,63.136485259999965,2.1352607709999916,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+40,63.13648526,65.30219387674998,2.1657086167499813,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+41,65.30219387674998,67.46790249349993,2.165708616749953,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+42,67.46790249349993,69.63361111024989,2.165708616749953,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+43,69.63361111024989,71.79931972699984,2.165708616749953,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+44,71.799319727,73.93653061149995,2.1372108844999502,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+45,73.93653061149995,76.0737414959999,2.1372108844999502,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+46,76.0737414959999,78.21095238049985,2.1372108844999502,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+47,78.21095238049985,80.3481632649998,2.1372108844999502,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+48,80.348163265,82.50724489750003,2.1590816325000333,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+49,82.50724489750003,84.66632653000006,2.1590816325000333,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+50,84.66632653000006,86.8254081625001,2.1590816325000333,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+51,86.8254081625001,88.98448979500013,2.1590816325000333,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+52,88.984489795,90.06029478366668,1.0758049886666754,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+53,90.06029478366668,91.13609977233335,1.0758049886666754,C#:min,"(0, 3, 7)","[1, 4, 8]",ok,3.4,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+54,91.13609977233335,92.21190476100003,1.0758049886666754,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+55,92.21190476100003,93.2877097496667,1.0758049886666754,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+56,93.2877097496667,94.36351473833338,1.0758049886666754,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+57,94.36351473833338,95.17036847983339,0.8068537415000065,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+58,95.17036847983339,95.43931972700005,0.26895124716666885,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+59,95.439319727,97.08033163175003,1.6410119047500302,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+60,97.08033163175003,97.62733560000004,0.5470039682500101,D:maj/5,"(0, 5, 9)","[2, 6, 9]",ok,3.63333333333333,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+61,97.62733560000004,99.54184948887507,1.9145138888750353,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+62,99.54184948887507,99.81535147300008,0.27350198412500504,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+63,99.815351473,101.96421768625002,2.1488662132500167,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+64,101.96421768625002,104.11308389950004,2.1488662132500167,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+65,104.11308389950004,106.26195011275006,2.1488662132500167,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+66,106.26195011275006,108.41081632600007,2.1488662132500167,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+67,108.410816326,110.53050793600002,2.119691610000018,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+68,110.53050793600002,112.65019954600004,2.119691610000018,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+69,112.65019954600004,114.76989115600006,2.119691610000018,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+70,114.76989115600006,116.88958276600007,2.119691610000018,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+71,116.88958276600007,118.74431292475009,1.8547301587500158,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+72,118.74431292475009,119.00927437600009,0.26496145125000226,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+73,119.009274376,121.13349206300005,2.124217687000055,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+74,121.13349206300005,123.2577097500001,2.124217687000055,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+75,123.2577097500001,125.38192743700016,2.124217687000055,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+76,125.38192743700016,127.2406179131252,1.858690476125048,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+77,127.2406179131252,127.50614512400021,0.26552721087500686,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+78,127.506145124,129.64861111049996,2.142465986499957,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+79,129.64861111049996,131.79107709699989,2.1424659864999285,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+80,131.79107709699989,133.9335430834998,2.1424659864999285,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+81,133.9335430834998,136.07600906999974,2.1424659864999285,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+82,136.07600907,138.19800453474994,2.1219954647499435,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+83,138.19800453474994,140.31999999949988,2.1219954647499435,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+84,140.31999999949988,142.44199546424983,2.1219954647499435,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+85,142.44199546424983,144.56399092899977,2.1219954647499435,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+86,144.563990929,146.7088038542501,2.1448129252501076,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+87,146.7088038542501,148.85361677950021,2.1448129252501076,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+88,148.85361677950021,150.99842970475032,2.1448129252501076,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+89,150.99842970475032,153.14324263000043,2.1448129252501076,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+90,153.14324263,155.27651927400004,2.133276644000034,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+91,155.27651927400004,157.40979591800007,2.133276644000034,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+92,157.40979591800007,159.5430725620001,2.133276644000034,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+93,159.5430725620001,161.67634920600014,2.133276644000034,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+94,161.676349206,162.75795918324997,1.0816099772499683,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+95,162.75795918324997,163.83956916049993,1.0816099772499683,C#:min,"(0, 3, 7)","[1, 4, 8]",ok,3.4,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+96,163.83956916049993,164.9211791377499,1.0816099772499683,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+97,164.9211791377499,166.00278911499987,1.0816099772499683,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+98,166.00278911499987,167.08439909224984,1.0816099772499683,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+99,167.08439909224984,168.1660090694998,1.0816099772499683,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+100,168.1660090694998,170.32922902399974,2.1632199544999366,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+101,170.329229024,171.41049130683334,1.081262282833336,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+102,171.41049130683334,172.49175358966667,1.081262282833336,C#:min,"(0, 3, 7)","[1, 4, 8]",ok,3.4,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+103,172.49175358966667,173.5730158725,1.081262282833336,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+104,173.5730158725,174.65427815533334,1.081262282833336,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+105,174.65427815533334,175.73554043816668,1.081262282833336,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+106,175.73554043816668,176.81680272100002,1.081262282833336,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+107,176.816802721,178.9746598635,2.1578571425000064,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+108,178.9746598635,181.132517006,2.1578571425000064,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+109,181.132517006,182.99996976500003,1.867452759000031,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+110,182.99996976500003,183.26674873057146,0.266778965571433,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+111,183.26674873057146,186.46809631742866,3.201347586857196,N,,,no_chord,,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+112,186.46809631742866,186.7348752830001,0.266778965571433,N,,,no_chord,,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05
+113,186.734875283,188.786938775,2.052063492000002,N,,,no_chord,,785,0785,Pop music,(You're My) Soul And Inspiration,The Righteous Brothers,1966-03-05

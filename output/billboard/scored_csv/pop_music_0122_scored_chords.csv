@@ -1,0 +1,175 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.417959183,0.417959183,N,,,no_chord,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+2,0.417959183,1.4397074823500002,1.0217482993500002,N,,,no_chord,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+3,1.4397074823500002,1.7802902488000003,0.3405827664500001,N,,,no_chord,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+4,1.7802902488000003,4.504952380400003,2.7246621316000033,N,,,no_chord,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+5,4.504952380400003,7.229614512000009,2.724662131600006,E:sus4,"(0, 5, 7)","[4, 9, 11]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+6,7.229614512,7.897220804500001,0.6676062925000004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+7,7.897220804500001,9.900039681999992,2.0028188774999913,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+8,9.900039681999992,12.57046485199998,2.6704251699999872,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+9,12.57046485199998,13.905677436999973,1.3352125849999936,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+10,13.905677436999973,15.240890021999967,1.3352125849999936,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+11,15.240890021999967,17.911315191999954,2.6704251699999872,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+12,17.911315192,18.5807851466875,0.6694699546875,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+13,18.5807851466875,20.58919501075,2.0084098640625,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+14,20.58919501075,23.2670748295,2.67787981875,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+15,23.2670748295,24.606014738875,1.338939909375,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+16,24.606014738875,25.94495464825,1.338939909375,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+17,25.94495464825,28.28809948965625,2.34314484140625,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+18,28.28809948965625,28.622834467,0.33473497734375,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+19,28.622834467,29.2912528343125,0.6684183673124977,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+20,29.2912528343125,31.29650793624999,2.005255101937493,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+21,31.29650793624999,33.97018140549994,2.6736734692499518,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+22,33.97018140549994,35.30701814012491,1.336836734624967,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+23,35.30701814012491,36.64385487474988,1.336836734624967,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+24,36.64385487474988,39.31752834399981,2.673673469249934,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+25,39.317528344,39.98761196081251,0.6700836168125051,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+26,39.98761196081251,41.99786281125002,2.010250850437515,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+27,41.99786281125002,44.67819727850004,2.6803344672500202,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+28,44.67819727850004,46.01836451212505,1.3401672336250101,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+29,46.01836451212505,47.358531745750064,1.3401672336250101,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+30,47.358531745750064,48.698698979375074,1.3401672336250101,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+31,48.698698979375074,49.36878259618758,0.6700836168125051,F:maj/2,"(2, 5, 10)","[0, 5, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+32,49.36878259618758,50.038866213000084,0.6700836168125051,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+33,50.038866213,52.04221655306248,2.0033503400624824,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+34,52.04221655306248,52.709999999749975,0.6677834466874941,D:maj/6,"(3, 7, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+35,52.709999999749975,54.04556689312496,1.3355668933749882,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+36,54.04556689312496,55.38113378649995,1.3355668933749882,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+37,55.38113378649995,56.71670067987494,1.3355668933749882,G:maj7,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+38,56.71670067987494,58.05226757324993,1.3355668933749882,G:maj9,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+39,58.05226757324993,59.387834466624916,1.3355668933749882,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+40,59.387834466624916,60.723401359999905,1.3355668933749882,"G:sus4(b7,9)","(0, 5, 7)","[0, 2, 7]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+41,60.72340136,62.04379818550001,1.320396825500012,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+42,62.04379818550001,63.36419501100002,1.320396825500012,G:maj(9)/3,"(0, 3, 8)","[2, 7, 11]",ok,3.63333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+43,63.36419501100002,64.68459183650005,1.3203968255000262,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+44,64.68459183650005,66.00498866200009,1.3203968255000404,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+45,66.004988662,66.6744657028125,0.6694770408124953,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+46,66.6744657028125,68.68289682524998,2.008431122437486,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+47,68.68289682524998,71.36080498849996,2.677908163249981,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+48,71.36080498849996,72.69975907012495,1.3389540816249905,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+49,72.69975907012495,74.03871315174995,1.3389540816249905,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+50,74.03871315174995,76.71662131499993,2.677908163249981,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+51,76.716621315,77.3844812923125,0.6678599773125029,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+52,77.3844812923125,79.38806122425001,2.0035799319375087,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+53,79.38806122425001,82.05950113350002,2.6714399092500116,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+54,82.05950113350002,83.39522108812503,1.3357199546250058,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+55,83.39522108812503,84.73094104275003,1.3357199546250058,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+56,84.73094104275003,87.40238095200004,2.6714399092500116,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+57,87.402380952,88.07286139418751,0.670480442187511,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+58,88.07286139418751,90.08430272075005,2.011441326562533,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+59,90.08430272075005,92.76622448950009,2.681921768750044,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+60,92.76622448950009,94.10718537387511,1.340960884375022,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+61,94.10718537387511,95.44814625825013,1.340960884375022,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+62,95.44814625825013,98.13006802700018,2.681921768750044,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+63,98.130068027,98.79786139431249,0.6677933673124983,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+64,98.79786139431249,100.80124149624999,2.003380101937495,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+65,100.80124149624999,103.47241496549998,2.671173469249993,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+66,103.47241496549998,104.80800170012498,1.3355867346249966,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+67,104.80800170012498,106.14358843474997,1.3355867346249966,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+68,106.14358843474997,107.47917516937497,1.3355867346249966,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+69,107.47917516937497,108.14696853668747,0.6677933673124983,F:maj/2,"(2, 5, 10)","[0, 5, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+70,108.14696853668747,108.81476190399997,0.6677933673124983,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+71,108.814761904,110.82376700612502,2.0090051021250304,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+72,110.82376700612502,111.49343537350003,0.6696683673750101,D:maj/6,"(3, 7, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+73,111.49343537350003,112.83277210825005,1.3393367347500202,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+74,112.83277210825005,114.17210884300007,1.3393367347500202,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+75,114.17210884300007,115.5114455777501,1.3393367347500202,G:maj7,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+76,115.5114455777501,116.85078231250012,1.3393367347500202,G:maj9,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+77,116.85078231250012,118.19011904725014,1.3393367347500202,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+78,118.19011904725014,119.52945578200016,1.3393367347500202,"G:sus4(b7,9)","(0, 5, 7)","[0, 2, 7]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+79,119.529455782,120.85495464824999,1.325498866249987,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+80,120.85495464825003,122.18045351449996,1.32549886624993,G:maj(9)/3,"(0, 3, 8)","[2, 7, 11]",ok,3.63333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+81,122.18045351450006,123.50595238074993,1.3254988662498732,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+82,123.50595238075009,124.8314512469999,1.3254988662498164,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+83,124.831451247,125.49757227875001,0.6661210317500093,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+84,125.49757227875001,127.49593537400004,1.9983630952500278,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+85,127.49593537400004,130.16041950099998,2.6644841269999375,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+86,130.16041950099998,131.49266156449994,1.3322420634999617,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+87,131.49266156449994,132.8249036279999,1.3322420634999617,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+88,132.8249036279999,135.48938775499983,2.6644841269999233,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+89,135.489387755,136.16106859399997,0.6716808389999755,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+90,136.16106859399997,138.1761111109999,2.0150425169999266,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+91,138.1761111109999,140.8628344669998,2.686723355999902,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+92,140.8628344669998,142.20619614499975,1.343361677999951,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+93,142.20619614499975,143.5495578229997,1.343361677999951,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+94,143.5495578229997,146.2362811789996,2.686723355999902,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+95,146.236281179,147.57473922887505,1.3384580498750438,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+96,147.57473922887505,148.9131972787501,1.3384580498750438,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+97,148.9131972787501,151.59011337850018,2.6769160997500876,E:sus4,"(0, 5, 7)","[4, 9, 11]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+98,151.59011337850018,152.92857142837522,1.3384580498750438,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+99,152.92857142837522,154.26702947825027,1.3384580498750438,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+100,154.26702947825027,156.94394557800035,2.6769160997500876,E:sus4,"(0, 5, 7)","[4, 9, 11]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+101,156.943945578,158.28666666637503,1.342721088375015,C:min7,"(0, 3, 7, 10)","[0, 3, 7, 10]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+102,158.28666666637503,159.62938775475004,1.342721088375015,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+103,159.62938775475004,162.31482993150007,2.68544217675003,Bb:maj7,"(0, 4, 7, 11)","[2, 5, 9, 10]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+104,162.31482993150007,165.0002721082501,2.68544217675003,A:sus4,"(0, 5, 7)","[2, 4, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+105,165.0002721082501,167.35003401290638,2.349761904656276,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+106,167.35003401290638,167.68571428500013,0.33568027209375373,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+107,167.685714285,170.3569387747501,2.6712244897501023,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+108,170.3569387747501,173.0281632645002,2.6712244897501023,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+109,173.0281632645002,174.36377550937524,1.3356122448750511,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+110,174.36377550937524,175.6993877542503,1.3356122448750511,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+111,175.6993877542503,177.03499999912535,1.3356122448750511,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+112,177.03499999912535,178.3706122440004,1.3356122448750511,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+113,178.370612244,181.02793083825,2.6573185942500004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+114,181.02793083825,183.6852494325,2.6573185942500004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+115,183.6852494325,185.013908729625,1.3286592971250002,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+116,185.013908729625,186.34256802675,1.3286592971250002,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+117,186.34256802675,187.671227323875,1.3286592971250002,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+118,187.671227323875,188.999886621,1.3286592971250002,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+119,188.999886621,191.00504393381252,2.005157312812514,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+120,191.00504393381252,191.67342970475002,0.6683857709375047,D:maj/6,"(3, 7, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+121,191.67342970475002,193.01020124662503,1.3367715418750095,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+122,193.01020124662503,194.34697278850004,1.3367715418750095,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+123,194.34697278850004,195.68374433037505,1.3367715418750095,G:maj7,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+124,195.68374433037505,197.02051587225006,1.3367715418750095,G:maj9,"(0, 4, 7, 11)","[2, 6, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+125,197.02051587225006,198.35728741412507,1.3367715418750095,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+126,198.35728741412507,199.69405895600008,1.3367715418750095,"G:sus4(b7,9)","(0, 5, 7)","[0, 2, 7]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+127,199.694058956,201.02590135974998,1.331842403749988,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+128,201.02590135974998,202.35774376349997,1.331842403749988,G:maj(9)/3,"(0, 3, 8)","[2, 7, 11]",ok,3.63333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+129,202.35774376349997,203.68958616724996,1.331842403749988,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+130,203.68958616724996,205.02142857099994,1.331842403749988,"D:sus4(b7,9)","(0, 5, 7)","[2, 7, 9]",ok,3.13333333333333,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+131,205.021428571,205.69336876375002,0.6719401927500144,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+132,205.69336876375002,207.70918934200006,2.015820578250043,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+133,207.70918934200006,210.39695011300012,2.6877607710000575,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+134,210.39695011300012,211.74083049850015,1.3438803855000288,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+135,211.74083049850015,213.08471088400017,1.3438803855000288,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+136,213.08471088400017,215.77247165500023,2.6877607710000575,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+137,215.772471655,216.4435756799375,0.671104024937506,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+138,216.4435756799375,218.45688775475003,2.013312074812518,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+139,218.45688775475003,221.14130385450005,2.684416099750024,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+140,221.14130385450005,222.48351190437506,1.342208049875012,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+141,222.48351190437506,223.82571995425008,1.342208049875012,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+142,223.82571995425008,226.5101360540001,2.684416099750024,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+143,226.510136054,227.17504676825,0.664910714250027,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+144,227.17504676825,229.1697789110001,1.994732142750081,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+145,229.1697789110001,231.8294217680002,2.659642857000108,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+146,231.8294217680002,233.15924319650026,1.329821428500054,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+147,233.15924319650026,234.4890646250003,1.329821428500054,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+148,234.4890646250003,237.14870748200042,2.659642857000108,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+149,237.148707482,237.815552720125,0.6668452381250063,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+150,237.815552720125,239.81608843450002,2.000535714375019,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+151,239.81608843450002,242.48346938700004,2.667380952500025,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+152,242.48346938700004,243.81715986325005,1.3336904762500126,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+153,243.81715986325005,245.15085033950007,1.3336904762500126,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+154,245.15085033950007,247.8182312920001,2.667380952500025,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+155,247.818231292,248.48735402443748,0.6691227324374722,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+156,248.48735402443748,250.4947222217499,2.0073681973124167,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+157,250.4947222217499,253.17121315149978,2.676490929749889,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+158,253.17121315149978,254.50945861637473,1.3382454648749444,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+159,254.50945861637473,255.84770408124967,1.3382454648749444,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+160,255.84770408124967,258.52419501099956,2.676490929749889,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+161,258.524195011,259.19324546449997,0.6690504534999491,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+162,259.19324546449997,261.2003968249998,2.007151360499847,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+163,261.2003968249998,263.8765986389996,2.6762018139997963,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+164,263.8765986389996,265.2146995459995,1.3381009069998981,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+165,265.2146995459995,266.5528004529994,1.3381009069998981,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+166,266.5528004529994,269.2290022669992,2.6762018139997963,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+167,269.229002267,269.5675410991875,0.3385388321875098,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+168,269.5675410991875,270.58315759575004,1.0156164965625294,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+169,270.58315759575004,271.9373129245001,1.3541553287500392,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+170,271.9373129245001,272.6143905888751,0.6770776643750196,C:maj7,"(0, 4, 7, 11)","[0, 4, 7, 11]",ok,3.3,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+171,272.6143905888751,273.2914682532501,0.6770776643750196,C:maj/2,"(2, 5, 10)","[0, 4, 7]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+172,273.2914682532501,274.4763541659064,1.1848859126562843,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+173,274.4763541659064,274.64562358200016,0.1692694160937549,D:maj/2,"(2, 5, 10)","[2, 6, 9]",ok,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21
+174,274.645623582,276.845714285,2.2000907030000008,N,,,no_chord,,122,0122,Pop music,Have You Ever Loved Somebody,Freddie Jackson,1987-02-21

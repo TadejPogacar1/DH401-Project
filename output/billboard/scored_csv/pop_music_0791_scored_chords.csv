@@ -1,0 +1,173 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.499319727,0.499319727,N,,,no_chord,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+2,0.499319727,1.046301467105263,0.546981740105263,N,,,no_chord,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+3,1.046301467105263,1.3197923371578946,0.2734908700526315,N,,,no_chord,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+4,1.3197923371578946,3.5077192975789466,2.187926960421052,F:1/1,,[5],single_note,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+5,3.5077192975789466,5.422155387947367,1.91443609036842,F:1/1,,[5],single_note,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+6,5.422155387947367,5.695646257999998,0.2734908700526315,F:1/1,,[5],single_note,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+7,5.695646258,7.880045351000003,2.1843990930000032,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+8,7.880045351000003,8.972244897500001,1.092199546499998,Bb:maj(9),"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+9,8.972244897500001,9.51834467075,0.546099773249999,C:sus4,"(0, 5, 7)","[0, 5, 7]",ok,3.13333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+10,9.51834467075,10.064444444,0.546099773249999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+11,10.064444444,12.248843536999996,2.184399092999996,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+12,12.248843536999996,13.341043083499994,1.092199546499998,Bb:maj(9),"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+13,13.341043083499994,13.887142856749993,0.546099773249999,C:sus4,"(0, 5, 7)","[0, 5, 7]",ok,3.13333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+14,13.887142856749993,14.433242629999992,0.546099773249999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+15,14.43324263,16.589132652749996,2.155890022749995,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+16,16.589132652749996,17.66707766412499,1.077945011374993,Bb:maj(9),"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+17,17.66707766412499,18.206050169812485,0.5389725056874966,C:sus4,"(0, 5, 7)","[0, 5, 7]",ok,3.13333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+18,18.206050169812485,18.745022675499982,0.5389725056874966,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+19,18.745022675499982,20.900912698249968,2.155890022749986,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+20,20.900912698249968,21.97885770962496,1.077945011374993,Bb:maj(9),"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+21,21.97885770962496,22.517830215312458,0.5389725056874966,C:sus4,"(0, 5, 7)","[0, 5, 7]",ok,3.13333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+22,22.517830215312458,22.787316468156206,0.2694862528437483,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+23,22.787316468156206,23.056802720999954,0.2694862528437483,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+24,23.056802721,25.206972788999995,2.150170067999994,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+25,25.206972788999995,27.35714285699999,2.150170067999994,F:maj(9),"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+26,27.357142857,29.54143990916667,2.18429705216667,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+27,29.54143990916667,31.72573696133334,2.18429705216667,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+28,31.72573696133334,33.91003401349999,2.1842970521666487,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+29,33.91003401349999,36.09433106566663,2.1842970521666416,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+30,36.09433106566663,38.27862811783327,2.1842970521666416,A:min9(b13),"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+31,38.27862811783327,39.37077664391659,1.0921485260833208,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+32,39.37077664391659,39.91685090695825,0.5460742630416604,D:min/5,"(0, 5, 8)","[2, 5, 9]",ok,2.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+33,39.91685090695825,40.46292516999991,0.5460742630416604,C:maj/6,"(3, 7, 10)","[0, 4, 7]",ok,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+34,40.46292517,42.63053287966664,2.1676077096666404,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+35,42.63053287966664,44.79814058933328,2.1676077096666404,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+36,44.79814058933328,46.96574829899992,2.1676077096666404,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+37,46.96574829899992,49.13335600866656,2.1676077096666404,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+38,49.13335600866656,51.3009637183332,2.1676077096666404,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+39,51.3009637183332,52.92666950058318,1.6257057822499803,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+40,52.92666950058318,53.46857142799984,0.5419019274166601,C:maj/3,"(0, 3, 8)","[0, 4, 7]",ok,3.63333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+41,53.468571428,55.62100340074998,2.15243197274998,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+42,55.62100340074998,57.77343537349996,2.15243197274998,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+43,57.77343537349996,59.92586734624994,2.15243197274998,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+44,59.92586734624994,61.00208333262493,1.07621598637499,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+45,61.00208333262493,62.07829931899992,1.07621598637499,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+46,62.078299319,64.25706916025001,2.178769841250009,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+47,64.25706916025001,65.34645408087499,1.0893849206249797,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+48,65.34645408087499,66.43583900149997,1.0893849206249797,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+49,66.43583900149997,68.61460884274993,2.1787698412499594,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+50,68.61460884274993,69.70399376337491,1.0893849206249797,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+51,69.70399376337491,70.79337868399989,1.0893849206249797,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+52,70.793378684,72.96467686999995,2.1712981859999445,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+53,72.96467686999995,74.05032596299992,1.0856490929999723,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+54,74.05032596299992,75.1359750559999,1.0856490929999723,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+55,75.1359750559999,77.30727324199984,2.1712981859999445,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+56,77.30727324199984,78.39292233499981,1.0856490929999723,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+57,78.39292233499981,79.20715915474979,0.8142368197499792,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+58,79.20715915474979,79.47857142799978,0.27141227324999306,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+59,79.478571428,81.67282312849999,2.19425170049999,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+60,81.67282312849999,83.31851190387498,1.6456887753749925,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+61,83.31851190387498,83.59279336643748,0.27428146256249875,C:7/3,"(0, 3, 6, 8)","[0, 4, 7, 10]",ok,3.0,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+62,83.59279336643748,83.86707482899998,0.27428146256249875,C:7/3,"(0, 3, 6, 8)","[0, 4, 7, 10]",ok,3.0,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+63,83.867074829,86.00956916024997,2.1424943312499636,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+64,86.00956916024997,88.15206349149993,2.1424943312499636,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+65,88.15206349149993,90.2945578227499,2.1424943312499636,A:min9(b13),"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+66,90.2945578227499,91.36580498837488,1.0712471656249818,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+67,91.36580498837488,91.90142857118737,0.5356235828124909,D:min/5,"(0, 5, 8)","[2, 5, 9]",ok,2.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+68,91.90142857118737,92.43705215399986,0.5356235828124909,C:maj/6,"(3, 7, 10)","[0, 4, 7]",ok,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+69,92.437052154,94.61414210100001,2.177089947000013,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+70,94.61414210100001,96.79123204800003,2.177089947000013,A:min9,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+71,96.79123204800003,98.96832199500004,2.177089947000013,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+72,98.96832199500004,101.14541194200005,2.177089947000013,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+73,101.14541194200005,103.32250188900007,2.177089947000013,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+74,103.32250188900007,104.95531934925008,1.6328174602500098,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+75,104.95531934925008,105.49959183600008,0.5442724867500033,C:maj/3,"(0, 3, 8)","[0, 4, 7]",ok,3.63333333333333,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+76,105.499591836,107.67518707425002,2.1755952382500254,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+77,107.67518707425002,109.85078231250004,2.1755952382500254,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+78,109.85078231250004,112.02637755075007,2.1755952382500254,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+79,112.02637755075007,113.11417516987508,1.0877976191250127,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+80,113.11417516987508,114.2019727890001,1.0877976191250127,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+81,114.201972789,116.35748866200001,2.155515873000013,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+82,116.35748866200001,117.43524659850002,1.0777579365000065,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+83,117.43524659850002,118.51300453500002,1.0777579365000065,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+84,118.51300453500002,120.66852040800003,2.155515873000013,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+85,120.66852040800003,121.74627834450004,1.0777579365000065,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+86,121.74627834450004,122.82403628100005,1.0777579365000065,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+87,122.824036281,124.98210884325003,2.1580725622500267,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+88,124.98210884325003,126.06114512437505,1.0790362811250134,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+89,126.06114512437505,127.14018140550006,1.0790362811250134,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+90,127.14018140550006,129.2982539677502,2.1580725622501546,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+91,129.2982539677502,130.37729024887534,1.079036281125127,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+92,130.37729024887534,131.45632653000047,1.079036281125127,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+93,131.45632653,133.64928571374998,2.192959183749963,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+94,133.64928571374998,134.74576530562496,1.0964795918749815,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+95,134.74576530562496,135.84224489749994,1.0964795918749815,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+96,135.84224489749994,138.0352040812499,2.192959183749963,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+97,138.0352040812499,139.13168367312488,1.0964795918749815,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+98,139.13168367312488,140.22816326499986,1.0964795918749815,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+99,140.228163265,142.40209183650003,2.173928571500028,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+100,142.40209183650003,143.48905612225005,1.086964285750014,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+101,143.48905612225005,144.57602040800006,1.086964285750014,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+102,144.57602040800006,146.7499489795001,2.173928571500028,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+103,146.7499489795001,147.8369132652501,1.086964285750014,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+104,147.8369132652501,148.92387755100012,1.086964285750014,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+105,148.923877551,151.0869160997499,2.1630385487499098,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+106,151.0869160997499,153.24995464849982,2.1630385487499098,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+107,153.24995464849982,155.41299319724973,2.1630385487499098,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+108,155.41299319724973,157.57603174599964,2.1630385487499098,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+109,157.576031746,159.74736394550007,2.171332199500057,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+110,159.74736394550007,161.91869614500013,2.171332199500057,D:min11,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+111,161.91869614500013,164.09002834450018,2.171332199500057,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+112,164.09002834450018,165.1756944442502,1.0856660997500285,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+113,165.1756944442502,165.98994401906273,0.8142495748125214,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+114,165.98994401906273,166.26136054400024,0.2714165249375071,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+115,166.261360544,168.43543650775007,2.174075963750056,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+116,168.43543650775007,169.5224744896251,1.087037981875028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+117,169.5224744896251,170.60951247150012,1.087037981875028,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+118,170.60951247150012,172.78358843525018,2.174075963750056,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+119,172.78358843525018,173.8706264171252,1.087037981875028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+120,173.8706264171252,174.95766439900024,1.087037981875028,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+121,174.957664399,177.12557823100008,2.1679138320000675,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+122,177.12557823100008,178.2095351470001,1.0839569160000337,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+123,178.2095351470001,179.29349206300014,1.0839569160000337,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+124,179.29349206300014,181.4614058950002,2.1679138320000675,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+125,181.4614058950002,182.54536281100025,1.0839569160000337,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+126,182.54536281100025,183.35833049800027,0.8129676870000253,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+127,183.35833049800027,183.62931972700028,0.27098922900000844,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+128,183.629319727,185.80368480649992,2.174365079499921,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+129,185.80368480649992,186.89086734624988,1.0871825397499606,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+130,186.89086734624988,187.97804988599984,1.0871825397499606,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+131,187.97804988599984,190.15241496549976,2.174365079499921,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+132,190.15241496549976,191.23959750524972,1.0871825397499606,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+133,191.23959750524972,192.32678004499968,1.0871825397499606,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+134,192.326780045,194.50285714249995,2.176077097499956,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+135,194.50285714249995,195.59089569124993,1.088038548749978,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+136,195.59089569124993,196.6789342399999,1.088038548749978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+137,196.6789342399999,198.85501133749986,2.176077097499956,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+138,198.85501133749986,199.94304988624984,1.088038548749978,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+139,199.94304988624984,201.03108843499982,1.088038548749978,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+140,201.031088435,203.20162698375006,2.1705385487500735,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+141,203.20162698375006,204.2868962581251,1.0852692743750367,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+142,204.2868962581251,205.37216553250013,1.0852692743750367,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+143,205.37216553250013,207.5427040812502,2.1705385487500735,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+144,207.5427040812502,208.62797335562524,1.0852692743750367,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+145,208.62797335562524,209.71324263000028,1.0852692743750367,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+146,209.71324263,211.8818083895001,2.1685657595000976,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+147,211.8818083895001,212.96609126925014,1.0842828797500488,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+148,212.96609126925014,214.0503741490002,1.0842828797500488,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+149,214.0503741490002,216.2189399085003,2.1685657595000976,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+150,216.2189399085003,217.30322278825034,1.0842828797500488,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+151,217.30322278825034,218.3875056680004,1.0842828797500488,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+152,218.387505668,220.5750396817501,2.18753401375011,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+153,220.5750396817501,221.66880668862515,1.093767006875055,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+154,221.66880668862515,222.7625736955002,1.093767006875055,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+155,222.7625736955002,224.95010770925032,2.18753401375011,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+156,224.95010770925032,226.04387471612537,1.093767006875055,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+157,226.04387471612537,226.86419997128166,0.8203252551562912,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+158,226.86419997128166,227.13764172300043,0.2734417517187637,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+159,227.137641723,229.27005668899994,2.132414965999942,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+160,229.27005668899994,230.33626417199991,1.066207482999971,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+161,230.33626417199991,231.40247165499989,1.066207482999971,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+162,231.40247165499989,233.53488662099983,2.132414965999942,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+163,233.53488662099983,234.6010941039998,1.066207482999971,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+164,234.6010941039998,235.66730158699977,1.066207482999971,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+165,235.667301587,237.8468594100001,2.1795578230000956,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+166,237.8468594100001,238.93663832150014,1.0897789115000478,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+167,238.93663832150014,240.0264172330002,1.0897789115000478,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+168,240.0264172330002,242.20597505600028,2.1795578230000956,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+169,242.20597505600028,243.29575396750033,1.0897789115000478,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+170,243.29575396750033,244.11308815112537,0.8173341836250358,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+171,244.11308815112537,244.38553287900038,0.27244472787501195,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05
+172,244.385532879,248.424489795,4.038956915999989,N,,,no_chord,,791,0791,Pop music,"Hungry Eyes (From ""Dirty Dancing"")",Eric Carmen,1988-03-05

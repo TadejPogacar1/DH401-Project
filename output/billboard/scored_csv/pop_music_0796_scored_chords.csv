@@ -1,0 +1,124 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.208979591,0.208979591,N,,,no_chord,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+2,0.208979591,0.4377644382941176,0.2287848472941176,N,,,no_chord,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+3,0.4377644382941176,0.6665492855882352,0.22878484729411763,N,,,no_chord,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+4,0.6665492855882352,2.496828063941176,1.830278778352941,C:1/1,,[0],single_note,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+5,2.496828063941176,4.327106842294116,1.8302787783529397,C:1/1,,[0],single_note,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+6,4.327106842294116,6.15738562064705,1.830278778352934,C:1/1,,[0],single_note,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+7,6.15738562064705,7.758879551705867,1.6014939310588172,C:1/1,,[0],single_note,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+8,7.758879551705867,7.987664398999984,0.22878484729411674,C:1/1,,[0],single_note,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+9,7.987664399,9.837137188000003,1.8494727890000036,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+10,9.837137188000003,11.686609977000007,1.8494727890000036,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+11,11.686609977000007,13.53608276600001,1.8494727890000036,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+12,13.53608276600001,15.385555555000014,1.8494727890000036,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+13,15.385555555,17.235651926999996,1.8500963719999959,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+14,17.235651926999996,19.08574829899999,1.8500963719999959,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+15,19.08574829899999,20.935844670999987,1.8500963719999959,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+16,20.935844670999987,22.785941042999983,1.8500963719999959,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+17,22.785941043,24.63685374125,1.8509126982499993,G:min7,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+18,24.63685374125,26.4877664395,1.8509126982499993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+19,26.4877664395,28.33867913775,1.8509126982499993,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+20,28.33867913775,30.189591835999998,1.8509126982499993,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+21,30.189591836,32.02305555500001,1.8334637190000116,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+22,32.02305555500001,33.85651927400008,1.8334637190000649,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+23,33.85651927400008,35.68998299300014,1.8334637190000649,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+24,35.68998299300014,37.52344671200021,1.8334637190000649,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+25,37.523446712,39.40017573674998,1.8767290247499773,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+26,39.40017573674998,41.27690476149996,1.8767290247499773,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+27,41.27690476149996,43.153633786249934,1.8767290247499773,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+28,43.153633786249934,45.03036281099991,1.8767290247499773,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+29,45.030362811,46.866547618249996,1.8361848072499924,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+30,46.866547618249996,48.70273242549999,1.8361848072499924,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+31,48.70273242549999,50.53891723274998,1.8361848072499924,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+32,50.53891723274998,52.37510203999997,1.8361848072499924,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+33,52.37510204,54.21225056625002,1.8371485262500187,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+34,54.21225056625002,56.04939909250004,1.8371485262500187,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+35,56.04939909250004,57.88654761875006,1.8371485262500187,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+36,57.88654761875006,59.723696145000076,1.8371485262500187,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+37,59.723696145,61.58158730149999,1.8578911564999885,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+38,61.58158730149999,63.20724206343748,1.62565476193749,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+39,63.20724206343748,63.439478457999975,0.23223639456249856,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+40,63.439478458,65.29200113349995,1.852522675499948,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+41,65.29200113349995,67.14452380899988,1.8525226754999267,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+42,67.14452380899988,68.9970464844998,1.8525226754999267,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+43,68.9970464844998,70.61800382556224,1.6209573410624358,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+44,70.61800382556224,70.84956915999973,0.23156533443749083,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+45,70.84956916,72.69573696049999,1.846167800499984,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+46,72.69573696049999,74.54190476099997,1.846167800499984,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+47,74.54190476099997,76.38807256149995,1.846167800499984,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+48,76.38807256149995,78.23424036199994,1.846167800499984,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+49,78.234240362,80.096479591,1.8622392290000107,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+50,80.096479591,81.95871882000002,1.8622392290000107,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+51,81.95871882000002,83.82095804900003,1.8622392290000107,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+52,83.82095804900003,85.68319727800004,1.8622392290000107,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+53,85.683197278,87.51863378600004,1.8354365080000434,G:min7,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+54,87.51863378600004,89.35407029400008,1.8354365080000434,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+55,89.35407029400008,91.18950680200012,1.8354365080000434,A:min7,"(0, 3, 7, 10)","[0, 4, 7, 9]",ok,3.06666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+56,91.18950680200012,93.02494331000017,1.8354365080000434,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+57,93.02494331,94.87966553224996,1.8547222222499613,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+58,94.87966553224996,96.73438775449992,1.8547222222499613,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+59,96.73438775449992,98.58910997674988,1.8547222222499613,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+60,98.58910997674988,100.44383219899984,1.8547222222499613,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+61,100.443832199,102.27854308324996,1.834710884249958,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+62,102.27854308325006,104.1132539674999,1.8347108842498443,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+63,104.11325396750011,105.94796485174984,1.8347108842497306,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+64,105.94796485175017,107.78267573599979,1.834710884249617,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+65,107.782675736,109.61525510125001,1.8325793652500124,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+66,109.61525510125001,111.44783446650003,1.8325793652500124,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+67,111.44783446650003,113.28041383175004,1.8325793652500124,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+68,113.28041383175004,115.11299319700005,1.8325793652500124,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+69,115.112993197,116.94994331025005,1.8369501132500545,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+70,116.94994331025005,118.7868934235001,1.8369501132500545,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+71,118.7868934235001,120.62384353675016,1.8369501132500545,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+72,120.62384353675016,122.46079365000021,1.8369501132500545,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+73,122.46079365,124.30210884300001,1.841315193000014,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+74,124.30210884300001,125.91325963687503,1.6111507938750123,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+75,125.91325963687503,126.14342403600003,0.23016439912500175,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+76,126.143424036,127.98370181374997,1.840277777749975,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+77,127.98370181374997,129.82397959150006,1.8402777777500887,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+78,129.82397959150006,131.66425736925015,1.8402777777500887,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+79,131.66425736925015,133.50453514700024,1.8402777777500887,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+80,133.504535147,135.35709183624994,1.8525566892499228,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+81,135.35709183624994,137.20964852549986,1.8525566892499228,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+82,137.20964852549986,139.06220521474978,1.8525566892499228,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+83,139.06220521474978,140.9147619039997,1.8525566892499228,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+84,140.914761904,142.74085600824992,1.8260941042499326,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+85,142.74085600824992,144.56695011249985,1.8260941042499326,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+86,144.56695011249985,146.3930442167498,1.8260941042499326,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+87,146.3930442167498,148.21913832099972,1.8260941042499326,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+88,148.219138321,150.04845804899998,1.829319727999973,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+89,150.04845804899998,151.87777777699995,1.829319727999973,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+90,151.87777777699995,153.70709750499992,1.829319727999973,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+91,153.70709750499992,155.5364172329999,1.829319727999973,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+92,155.536417233,157.344693877,1.8082766439999887,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+93,157.344693877,158.9269359405,1.58224206349999,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+94,158.9269359405,159.152970521,0.22603458049999858,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+95,159.152970521,160.97579365025007,1.8228231292500823,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+96,160.97579365025007,162.79861677950015,1.8228231292500823,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+97,162.79861677950015,164.62143990875023,1.8228231292500823,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+98,164.62143990875023,166.44426303800032,1.8228231292500823,D:min,"(0, 3, 7)","[2, 5, 9]",ok,3.4,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+99,166.444263038,168.26777777724996,1.8235147392499584,F:maj7,"(0, 4, 7, 11)","[0, 4, 5, 9]",ok,3.3,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+100,168.26777777724996,170.09129251649992,1.8235147392499584,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+101,170.09129251649992,171.91480725574988,1.8235147392499584,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+102,171.91480725574988,173.73832199499984,1.8235147392499584,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+103,173.738321995,175.5763605437501,1.8380385487500916,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+104,175.5763605437501,177.4143990925002,1.8380385487500916,Bb:min6,"(0, 3, 7, 9)","[1, 5, 7, 10]",ok,2.46666666666667,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+105,177.4143990925002,179.25243764125028,1.8380385487500916,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+106,179.25243764125028,181.09047619000037,1.8380385487500916,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+107,181.09047619,182.90605442150002,1.8155782315000124,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+108,182.90605442150002,184.49468537406253,1.5886309525625109,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+109,184.49468537406253,184.72163265300003,0.22694727893750155,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+110,184.721632653,186.55301020400006,1.8313775510000596,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+111,186.55301020400006,188.38438775500012,1.8313775510000596,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+112,188.38438775500012,190.21576530600018,1.8313775510000596,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+113,190.21576530600018,192.04714285700024,1.8313775510000596,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+114,192.047142857,193.87655328774994,1.829410430749931,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+115,193.87655328774994,195.70596371849987,1.829410430749931,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+116,195.70596371849987,197.5353741492498,1.829410430749931,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+117,197.5353741492498,199.36478457999974,1.829410430749931,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+118,199.36478458,200.06762471600007,0.7028401360000771,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+119,200.06762471600007,200.77046485200015,0.7028401360000771,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+120,200.77046485200015,201.47330498800022,0.7028401360000771,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+121,201.47330498800022,202.0882901070003,0.6149851190000675,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+122,202.0882901070003,202.1761451240003,0.08785501700000964,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23
+123,202.176145124,203.964081632,1.7879365080000014,N,,,no_chord,,796,0796,Pop music,"You're The First, The Last, My Everything",Barry White,1974-11-23

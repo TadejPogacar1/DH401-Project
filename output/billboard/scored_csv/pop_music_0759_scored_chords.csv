@@ -1,0 +1,221 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,id,id_str,group,title,artist,chart_date
+1,0.0,0.557278911,0.557278911,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+2,0.557278911,1.0092302178421055,0.4519513068421055,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+3,1.0092302178421055,1.0996204792105266,0.0903902613684211,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+4,1.0996204792105266,1.8227425701578954,0.7231220909473688,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+5,1.8227425701578954,2.5458646611052655,0.7231220909473701,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+6,2.5458646611052655,3.268986752052636,0.7231220909473706,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+7,3.268986752052636,3.9921088430000067,0.7231220909473706,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+8,3.992108843,4.723803854249997,0.7316950112499971,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+9,4.723803854249997,5.455498865499994,0.7316950112499967,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+10,5.455498865499994,6.1871938767499906,0.7316950112499967,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+11,6.1871938767499906,6.918888887999987,0.7316950112499967,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+12,6.918888888,7.658735826749998,0.7398469387499986,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+13,7.658735826749998,8.3985827655,0.7398469387500022,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+14,8.3985827655,9.138429704250006,0.7398469387500057,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+15,9.138429704250006,9.878276643000012,0.7398469387500057,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+16,9.878276643,10.611394557000004,0.7331179140000046,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+17,10.611394557000004,11.344512471000009,0.7331179140000046,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+18,11.344512471000009,12.077630385000013,0.7331179140000046,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+19,12.077630385000013,12.810748299000018,0.7331179140000046,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+20,12.810748299,13.560578230999997,0.7498299319999973,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+21,13.560578230999997,14.310408162999995,0.7498299319999973,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+22,14.310408162999995,15.060238094999992,0.7498299319999973,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+23,15.060238094999992,15.81006802699999,0.7498299319999973,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+24,15.810068027,16.552358276250004,0.7422902492500043,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+25,16.552358276250004,17.29464852550001,0.7422902492500043,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+26,17.29464852550001,18.036938774750013,0.7422902492500043,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+27,18.036938774750013,18.779229024000017,0.7422902492500043,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+28,18.779229024,19.532987527499994,0.753758503499995,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+29,19.532987527499994,20.28674603099999,0.753758503499995,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+30,20.28674603099999,21.040504534499984,0.753758503499995,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+31,21.040504534499984,21.79426303799998,0.753758503499995,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+32,21.794263038,22.539251700249995,0.7449886622499946,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+33,22.539251700249995,23.28424036249999,0.7449886622499946,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+34,23.28424036249999,24.029229024749984,0.7449886622499946,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+35,24.029229024749984,24.77421768699998,0.7449886622499946,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+36,24.774217687,25.517857142750014,0.7436394557500137,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+37,25.517857142750014,26.261496598500027,0.7436394557500137,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+38,26.261496598500027,27.00513605425004,0.7436394557500137,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+39,27.00513605425004,27.748775510000055,0.7436394557500137,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+40,27.74877551,28.49698979575001,0.7482142857500094,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+41,28.49698979575001,29.24520408150002,0.7482142857500094,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+42,29.24520408150002,29.99341836725003,0.7482142857500094,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+43,29.99341836725003,30.74163265300004,0.7482142857500094,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+44,30.741632653,31.486678004250013,0.7450453512500133,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+45,31.486678004250013,32.23172335550004,0.7450453512500239,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+46,32.23172335550004,32.97676870675008,0.7450453512500417,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+47,32.97676870675008,33.72181405800012,0.7450453512500417,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+48,33.721814058,34.48452380874999,0.7627097507499911,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+49,34.48452380874999,35.24723355949998,0.7627097507499911,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+50,35.24723355949998,36.00994331024997,0.7627097507499911,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+51,36.00994331024997,36.677314342156215,0.6673710319062423,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+52,36.677314342156215,36.772653060999964,0.09533871884374889,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+53,36.772653061,37.530385487250015,0.7577324262500156,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+54,37.530385487250015,38.28811791350003,0.7577324262500156,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+55,38.28811791350003,39.04585033975005,0.7577324262500156,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+56,39.04585033975005,39.80358276600006,0.7577324262500156,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+57,39.803582766,40.55896258449999,0.7553798184999891,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+58,40.55896258449999,41.314342402999976,0.7553798184999891,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+59,41.314342402999976,42.069722221499966,0.7553798184999891,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+60,42.069722221499966,42.825102039999955,0.7553798184999891,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+61,42.82510204,43.57092403550002,0.7458219955000231,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+62,43.57092403550002,44.316746031000044,0.7458219955000231,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+63,44.316746031000044,45.06256802650007,0.7458219955000231,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+64,45.06256802650007,45.80839002200009,0.7458219955000231,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+65,45.808390022,46.560629250999995,0.7522392289999971,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+66,46.560629250999995,47.31286847999999,0.7522392289999971,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+67,47.31286847999999,48.06510770899999,0.7522392289999971,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+68,48.06510770899999,48.817346937999986,0.7522392289999971,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+69,48.817346938,49.569183672749986,0.7518367347499861,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+70,49.569183672749986,50.32102040749997,0.7518367347499861,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+71,50.32102040749997,51.07285714224996,0.7518367347499861,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+72,51.07285714224996,51.824693876999945,0.7518367347499861,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+73,51.824693877,52.58071428524998,0.7560204082499808,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+74,52.58071428524998,53.33673469349996,0.7560204082499808,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+75,53.33673469349996,54.092755101749944,0.7560204082499808,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+76,54.092755101749944,54.848775509999925,0.7560204082499808,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+77,54.84877551,55.59868480699999,0.7499092969999879,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+78,55.59868480699999,56.34859410399998,0.7499092969999879,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+79,56.34859410399998,57.09850340099997,0.7499092969999879,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+80,57.09850340099997,57.848412697999954,0.7499092969999879,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+81,57.848412698,58.60230725575001,0.7538945577500158,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+82,58.60230725575001,59.35620181350003,0.7538945577500158,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+83,59.35620181350003,60.110096371250044,0.7538945577500158,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+84,60.110096371250044,60.76975410928131,0.6596577380312638,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+85,60.76975410928131,60.86399092900006,0.09423681971875197,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+86,60.863990929,61.61964285650003,0.7556519275000255,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+87,61.61964285650003,62.375294784000054,0.7556519275000255,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+88,62.375294784000054,63.13094671150008,0.7556519275000255,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+89,63.13094671150008,63.886598639000105,0.7556519275000255,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+90,63.886598639,64.64340702899996,0.7568083899999607,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+91,64.64340702899996,65.4002154189999,0.7568083899999465,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+92,65.4002154189999,66.15702380899985,0.7568083899999465,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+93,66.15702380899985,66.9138321989998,0.7568083899999465,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+94,66.913832199,67.66887188149995,0.7550396824999552,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+95,67.66887188149995,68.42391156399991,0.7550396824999552,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+96,68.42391156399991,69.17895124649986,0.7550396824999552,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+97,69.17895124649986,69.93399092899982,0.7550396824999552,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+98,69.933990929,70.67479591775003,0.7408049887500283,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+99,70.67479591775003,71.41560090650006,0.7408049887500283,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+100,71.41560090650006,72.15640589525009,0.7408049887500283,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+101,72.15640589525009,72.89721088400012,0.7408049887500283,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+102,72.897210884,73.65319727850004,0.7559863945000416,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+103,73.65319727850004,74.40918367300009,0.7559863945000416,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+104,74.40918367300009,75.16517006750013,0.7559863945000416,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+105,75.16517006750013,75.92115646200017,0.7559863945000416,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+106,75.921156462,76.68001133725,0.7588548752499946,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+107,76.68001133725,77.43886621249999,0.7588548752499946,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+108,77.43886621249999,78.19772108774998,0.7588548752499946,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+109,78.19772108774998,78.95657596299998,0.7588548752499946,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+110,78.956575963,79.69698979524995,0.7404138322499421,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+111,79.69698979524995,80.43740362749989,0.7404138322499421,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+112,80.43740362749989,81.17781745974983,0.7404138322499421,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+113,81.17781745974983,81.91823129199977,0.7404138322499421,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+114,81.918231292,82.66863945524997,0.750408163249972,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+115,82.66863945524997,83.41904761849995,0.750408163249972,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+116,83.41904761849995,84.16945578174992,0.750408163249972,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+117,84.16945578174992,84.91986394499989,0.750408163249972,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+118,84.919863945,85.6886167795,0.7687528344999919,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+119,85.6886167795,86.45736961399999,0.7687528344999919,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+120,86.45736961399999,87.22612244849998,0.7687528344999919,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+121,87.22612244849998,87.99487528299997,0.7687528344999919,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+122,87.994875283,88.74477891099997,0.74990362799997,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+123,88.74477891099997,89.49468253899994,0.74990362799997,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+124,89.49468253899994,90.24458616699991,0.74990362799997,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+125,90.24458616699991,90.99448979499988,0.74990362799997,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+126,90.994489795,91.74765306050001,0.7531632655000067,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+127,91.74765306050001,92.50081632600002,0.7531632655000067,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+128,92.50081632600002,93.25397959150003,0.7531632655000067,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+129,93.25397959150003,94.00714285700003,0.7531632655000067,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+130,94.007142857,94.75375283425005,0.7466099772500456,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+131,94.75375283425005,95.5003628115001,0.7466099772500456,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+132,95.5003628115001,96.24697278875014,0.7466099772500456,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+133,96.24697278875014,96.99358276600019,0.7466099772500456,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+134,96.993582766,97.74492063449995,0.7513378684999452,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+135,97.74492063449995,98.4962585029999,0.7513378684999452,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+136,98.4962585029999,99.24759637149984,0.7513378684999452,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+137,99.24759637149984,99.99893423999978,0.7513378684999452,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+138,99.99893424,100.75271541900004,0.7537811790000433,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+139,100.75271541900004,101.50649659800008,0.7537811790000433,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+140,101.50649659800008,102.26027777700013,0.7537811790000433,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+141,102.26027777700013,103.01405895600017,0.7537811790000433,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+142,103.014058956,103.74480725549996,0.7307482994999646,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+143,103.74480725549996,104.47555555499993,0.7307482994999646,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+144,104.47555555499993,105.2063038544999,0.7307482994999646,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+145,105.2063038544999,105.93705215399986,0.7307482994999646,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+146,105.937052154,106.68933106549996,0.7522789114999568,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+147,106.68933106549996,107.44160997699991,0.7522789114999568,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+148,107.44160997699991,108.19388888849987,0.7522789114999568,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+149,108.19388888849987,108.85213293606233,0.6582440475624622,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+150,108.85213293606233,108.94616779999983,0.0940348639374946,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+151,108.9461678,109.72785147349997,0.7816836734999697,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+152,109.72785147349997,110.50953514699994,0.7816836734999697,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+153,110.50953514699994,111.2912188204999,0.7816836734999697,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+154,111.2912188204999,112.07290249399988,0.7816836734999697,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+155,112.072902494,112.81455782274998,0.741655328749971,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+156,112.81455782274998,113.55621315149995,0.741655328749971,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+157,113.55621315149995,114.29786848024992,0.741655328749971,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+158,114.29786848024992,115.03952380899989,0.741655328749971,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+159,115.039523809,115.81558389974998,0.7760600907499793,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+160,115.81558389974998,116.59164399049996,0.7760600907499793,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+161,116.59164399049996,117.36770408124994,0.7760600907499793,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+162,117.36770408124994,118.14376417199992,0.7760600907499793,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+163,118.143764172,118.90133786800001,0.7575736960000086,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+164,118.90133786800001,119.65891156400002,0.7575736960000086,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+165,119.65891156400002,120.41648526000003,0.7575736960000086,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+166,120.41648526000003,121.17405895600004,0.7575736960000086,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+167,121.174058956,121.93677437549995,0.7627154194999548,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+168,121.93677437549995,122.6994897949999,0.7627154194999548,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+169,122.6994897949999,123.46220521449986,0.7627154194999548,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+170,123.46220521449986,124.22492063399982,0.7627154194999548,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+171,124.224920634,124.99840135975,0.7734807257500051,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+172,124.99840135975,125.77188208550001,0.7734807257500051,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+173,125.77188208550001,126.54536281125002,0.7734807257500051,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+174,126.54536281125002,127.31884353700002,0.7734807257500051,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+175,127.318843537,128.07641723300003,0.7575736960000228,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+176,128.07641723300003,128.83399092900027,0.7575736960002359,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+177,128.83399092900027,129.5915646250005,0.7575736960002359,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+178,129.5915646250005,130.34913832100074,0.7575736960002359,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+179,130.349138321,131.10301587225007,0.7538775512500706,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+180,131.10301587225007,131.85689342350014,0.7538775512500706,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+181,131.85689342350014,132.6107709747502,0.7538775512500706,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+182,132.6107709747502,133.27041383209402,0.6596428573438118,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+183,133.27041383209402,133.36464852600028,0.09423469390625883,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+184,133.364648526,134.12226190450008,0.757613378500082,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+185,134.12226190450008,134.87987528300016,0.757613378500082,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+186,134.87987528300016,135.63748866150024,0.757613378500082,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+187,135.63748866150024,136.39510204000032,0.757613378500082,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+188,136.39510204,137.15126417150012,0.7561621315001048,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+189,137.15126417150012,137.90742630300022,0.7561621315001048,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+190,137.90742630300022,138.66358843450033,0.7561621315001048,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+191,138.66358843450033,139.41975056600043,0.7561621315001048,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+192,139.419750566,140.17988662049999,0.7601360544999807,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+193,140.17988662049999,140.94002267499997,0.7601360544999807,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+194,140.94002267499997,141.70015872949995,0.7601360544999807,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+195,141.70015872949995,142.46029478399993,0.7601360544999807,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+196,142.460294784,143.21541383175,0.7551190477499858,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+197,143.21541383175,143.97053287949998,0.7551190477499858,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+198,143.97053287949998,144.72565192724997,0.7551190477499858,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+199,144.72565192724997,145.48077097499996,0.7551190477499858,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+200,145.480770975,146.24520975049992,0.7644387754999116,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+201,146.24520975049992,147.00964852599984,0.7644387754999116,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+202,147.00964852599984,147.77408730149975,0.7644387754999116,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+203,147.77408730149975,148.53852607699966,0.7644387754999116,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+204,148.538526077,149.28566893399997,0.7471428569999716,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+205,149.28566893399997,150.03281179099994,0.7471428569999716,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+206,150.03281179099994,150.77995464799992,0.7471428569999716,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+207,150.77995464799992,151.5270975049999,0.7471428569999716,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+208,151.527097505,152.26776643924993,0.7406689342499249,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+209,152.26776643924993,153.00843537349985,0.7406689342499249,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+210,153.00843537349985,153.74910430774977,0.7406689342499249,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+211,153.74910430774977,154.4897732419997,0.7406689342499249,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+212,154.489773242,155.26578798125007,0.7760147392500585,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+213,155.26578798125007,156.04180272050013,0.7760147392500585,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+214,156.04180272050013,156.8178174597502,0.7760147392500585,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+215,156.8178174597502,157.59383219900025,0.7760147392500585,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+216,157.593832199,158.25649398146146,0.6626617824614698,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+217,158.25649398146146,158.35115995038453,0.09466596892306711,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+218,158.35115995038453,158.7298238260768,0.37866387569226845,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+219,158.7298238260768,158.82448979499986,0.09466596892306711,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
+220,158.824489795,161.724081632,2.8995918370000027,N,,,no_chord,,759,0759,Pop music,Foggy Mountain Breakdown,Flatt & Scruggs,1968-03-30
