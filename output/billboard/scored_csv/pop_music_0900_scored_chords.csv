@@ -1,0 +1,70 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.371519274,0.371519274,N,,,no_chord,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+2,0.371519274,0.7180464505151516,0.3465271765151516,N,,,no_chord,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+3,0.7180464505151516,3.490263862636363,2.7722174121212113,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+4,3.4902638626363656,6.262481274757577,2.7722174121212113,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+5,6.26248127475758,9.034698686878794,2.772217412121214,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+6,9.034698686878798,11.806916099000016,2.7722174121212184,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+7,11.806916099,14.584387754499994,2.777471655499994,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+8,14.584387754499994,17.014675453062488,2.430287698562493,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+9,17.014675453062488,17.361859409999987,0.34718395693749926,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+10,17.36185941,20.08075396774999,2.718894557749991,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+11,20.08075396774999,22.799648525499983,2.718894557749991,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+12,22.799648525499983,25.518543083249973,2.718894557749991,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+13,25.518543083249973,28.237437640999964,2.718894557749991,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+14,28.237437641,30.937052153500005,2.6996145125000055,Eb:1/1,,[3],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+15,30.937052153500005,33.636666666000025,2.6996145125000197,Eb:1/1,,[3],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+16,33.636666666000025,36.33628117850006,2.699614512500034,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+17,36.33628117850006,39.03589569100009,2.699614512500034,Bb:1/1,,[10],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+18,39.035895691,41.77107142800002,2.73517573700002,F:1/1,,[5],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+19,41.77107142800002,44.50624716500004,2.73517573700002,Eb:1/1,,[3],single_note,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+20,44.50624716500004,47.24142290200006,2.73517573700002,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+21,47.24142290200006,49.97659863900008,2.73517573700002,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+22,49.976598639,52.65459183624998,2.6779931972499753,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+23,52.65459183624998,55.33258503349995,2.6779931972499753,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+24,55.33258503349995,58.01057823074993,2.6779931972499753,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+25,58.01057823074993,60.688571427999904,2.6779931972499753,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+26,60.688571428,63.38761337824998,2.6990419502499776,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+27,63.38761337824998,66.08665532849992,2.699041950249935,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+28,66.08665532849992,68.78569727874984,2.6990419502499208,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+29,68.78569727874984,71.48473922899976,2.6990419502499208,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+30,71.484739229,74.22476190466664,2.740022675666637,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+31,74.22476190466664,76.96478458033327,2.740022675666637,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+32,76.96478458033327,79.70480725599991,2.740022675666637,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+33,79.70480725599991,82.44482993166655,2.740022675666637,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+34,82.44482993166655,85.18485260733318,2.740022675666637,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+35,85.18485260733318,87.92487528299982,2.740022675666637,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+36,87.924875283,90.58042516950002,2.655549886500012,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+37,90.58042516950002,93.23597505600003,2.655549886500012,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+38,93.23597505600003,95.89152494250004,2.655549886500012,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+39,95.89152494250004,98.54707482900005,2.655549886500012,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+40,98.547074829,101.18070294700004,2.633628118000047,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+41,101.18070294700004,103.81433106500009,2.633628118000047,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+42,103.81433106500009,106.44795918300014,2.633628118000047,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+43,106.44795918300014,109.08158730100018,2.633628118000047,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+44,109.081587301,111.74205215375001,2.6604648527500103,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+45,111.74205215375001,114.40251700650002,2.6604648527500103,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+46,114.40251700650002,117.06298185925003,2.6604648527500103,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+47,117.06298185925003,119.72344671200004,2.6604648527500103,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+48,119.723446712,122.39456349200003,2.671116780000034,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+49,122.39456349200003,125.06568027200007,2.671116780000034,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+50,125.06568027200007,127.7367970520001,2.671116780000034,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+51,127.7367970520001,130.40791383200002,2.6711167799999203,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+52,130.407913832,133.10569160974993,2.697777777749934,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+53,133.10569160974993,135.80346938749986,2.697777777749934,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+54,135.80346938749986,138.5012471652498,2.697777777749934,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+55,138.5012471652498,141.19902494299973,2.697777777749934,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+56,141.199024943,143.8790532875,2.6800283444999877,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+57,143.8790532875,146.559081632,2.6800283444999877,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+58,146.559081632,149.23910997649998,2.6800283444999877,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+59,149.23910997649998,151.91913832099996,2.6800283444999877,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+60,151.919138321,154.58026077,2.661122449000004,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+61,154.58026077,157.241383219,2.661122449000004,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+62,157.241383219,159.902505668,2.661122449000004,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+63,159.902505668,162.563628117,2.661122449000004,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+64,162.563628117,164.22916666574997,1.6655385487499643,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+65,164.22916666574997,165.89470521449994,1.6655385487499643,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+66,165.89470521449994,167.5602437632499,1.6655385487499643,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+67,167.5602437632499,169.01758999340612,1.4573462301562188,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+68,169.01758999340612,169.22578231199986,0.20819231859374554,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24
+69,169.225782312,173.606575963,4.380793651000005,N,,,no_chord,,,900,0900,Pop music,I Wish It Would Rain,The Temptations,1968-02-24

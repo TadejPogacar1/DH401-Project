@@ -1,0 +1,68 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.371519274,0.371519274,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+2,0.371519274,4.1298049882,3.7582857142,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+3,4.1298049882,7.8880907023999995,3.7582857141999995,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+4,7.8880907023999995,11.646376416599999,3.7582857141999995,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+5,11.646376416599999,15.404662130799998,3.7582857141999995,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+6,15.404662130799998,16.34423355935,0.9395714285499999,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+7,16.34423355935,19.16294784500001,2.8187142856500103,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+8,19.162947845,20.961683672749995,1.7987358277499936,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+9,20.961683672749995,22.76041950049999,1.7987358277499936,Ab:maj7/7,"(0, 1, 5, 8)","[0, 3, 7, 8]",ok,2.13333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+10,22.76041950049999,24.559155328249982,1.7987358277499936,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+11,24.559155328249982,26.357891155999976,1.7987358277499936,A:dim,"(0, 3, 6)","[0, 3, 9]",ok,2.36666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+12,26.357891155999976,28.15662698374997,1.7987358277499936,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+13,28.15662698374997,29.055994897624966,0.8993679138749968,Bb:minmaj7/7,"(0, 1, 4, 8)","[1, 5, 9, 10]",ok,1.73333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+14,29.055994897624966,29.955362811499963,0.8993679138749968,Bb:min7/b7,"(0, 2, 5, 9)","[1, 5, 8, 10]",ok,2.76666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+15,29.955362811499963,33.552834466999926,3.5974716554999624,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+16,33.552834467,37.236366213000025,3.6835317460000283,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+17,37.236366213000025,40.91989795900005,3.6835317460000283,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+18,40.91989795900005,42.76166383200007,1.8417658730000142,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+19,42.76166383200007,44.60342970500008,1.8417658730000142,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+20,44.60342970500008,48.28696145100011,3.6835317460000283,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+21,48.286961451,50.10680838975001,1.819846938750004,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+22,50.10680838975001,51.92665532850001,1.819846938750004,Ab:maj7/7,"(0, 1, 5, 8)","[0, 3, 7, 8]",ok,2.13333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+23,51.92665532850001,53.746502267250015,1.819846938750004,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+24,53.746502267250015,55.56634920600002,1.819846938750004,A:dim,"(0, 3, 6)","[0, 3, 9]",ok,2.36666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+25,55.56634920600002,57.38619614475002,1.819846938750004,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+26,57.38619614475002,58.296119614125026,0.909923469375002,Bb:minmaj7/7,"(0, 1, 4, 8)","[1, 5, 9, 10]",ok,1.73333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+27,58.296119614125026,59.20604308350003,0.909923469375002,Bb:min7/b7,"(0, 2, 5, 9)","[1, 5, 8, 10]",ok,2.76666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+28,59.20604308350003,62.845736961000036,3.639693877500008,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+29,62.845736961,66.48232993149993,3.636592970499933,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+30,66.48232993149993,70.11892290199985,3.636592970499919,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+31,70.11892290199985,73.75551587249977,3.636592970499919,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+32,73.75551587249977,77.39210884299969,3.636592970499919,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+33,77.392108843,81.03928571374995,3.647176870749945,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+34,81.03928571374995,82.86287414912492,1.8235884353749725,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+35,82.86287414912492,84.68646258449989,1.8235884353749725,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+36,84.68646258449989,86.51005101987487,1.8235884353749725,Bb:min7,"(0, 3, 7, 10)","[1, 5, 8, 10]",ok,3.06666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+37,86.51005101987487,88.33363945524984,1.8235884353749725,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+38,88.33363945524984,91.98081632599978,3.647176870749945,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+39,91.980816326,95.63432199499996,3.653505668999969,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+40,95.63432199499996,99.28782766399993,3.653505668999969,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+41,99.28782766399993,102.9413333329999,3.653505668999969,Bb:7,"(0, 4, 7, 10)","[2, 5, 8, 10]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+42,102.9413333329999,106.59483900199987,3.653505668999969,Eb:7,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+43,106.59483900199987,107.50821541924986,0.9133764172499923,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+44,107.50821541924986,110.24834467099984,2.740129251749977,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+45,110.248344671,112.07401360525002,1.825668934250018,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+46,112.07401360525002,113.89968253950003,1.825668934250018,Ab:maj7/7,"(0, 1, 5, 8)","[0, 3, 7, 8]",ok,2.13333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+47,113.89968253950003,115.72535147375005,1.825668934250018,F:min,"(0, 3, 7)","[0, 5, 8]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+48,115.72535147375005,117.55102040800007,1.825668934250018,A:dim,"(0, 3, 6)","[0, 3, 9]",ok,2.36666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+49,117.55102040800007,119.37668934225009,1.825668934250018,Bb:min,"(0, 3, 7)","[1, 5, 10]",ok,3.4,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+50,119.37668934225009,120.2895238093751,0.912834467125009,Bb:minmaj7/7,"(0, 1, 4, 8)","[1, 5, 9, 10]",ok,1.73333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+51,120.2895238093751,121.2023582765001,0.912834467125009,Bb:min7/b7,"(0, 2, 5, 9)","[1, 5, 8, 10]",ok,2.76666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+52,121.2023582765001,124.85369614500014,3.651337868500036,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+53,124.853696145,128.50658163250006,3.6528854875000576,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+54,128.50658163250006,132.1594671200001,3.6528854875000434,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+55,132.1594671200001,135.81235260750015,3.6528854875000434,Gb:13,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+56,135.81235260750015,139.4652380950002,3.6528854875000434,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+57,139.465238095,141.9593197276666,2.494081632666621,Bb:min7,"(0, 3, 7, 10)","[1, 5, 8, 10]",ok,3.06666666666667,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+58,141.9593197276666,144.45340136033323,2.494081632666621,Eb:9,"(0, 4, 7, 10)","[1, 3, 7, 10]",ok,2.53333333333333,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+59,144.45340136033323,146.94748299299985,2.494081632666621,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+60,146.947482993,148.23909297025,1.2916099772500047,Ab:maj7,"(0, 4, 7, 11)","[0, 3, 7, 8]",ok,3.3,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+61,148.23909297025,149.5307029475,1.2916099772500047,Gb:maj9,"(0, 4, 7, 11)","[1, 5, 6, 10]",ok,3.3,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+62,149.5307029475,152.113922902,2.5832199545000094,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+63,152.113922902,154.3759334838334,2.2620105818333798,Ab:maj7,"(0, 4, 7, 11)","[0, 3, 7, 8]",ok,3.3,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+64,154.3759334838334,154.69907785266673,0.32314436883333997,Ab:maj7,"(0, 4, 7, 11)","[0, 3, 7, 8]",ok,3.3,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+65,154.69907785266673,157.6073771721668,2.9082993195000597,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+66,157.6073771721668,157.93052154100013,0.32314436883333997,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06
+67,157.930521541,159.798888888,1.868367347000003,N,,,no_chord,,,927,0927,Pop music,"Out Of Sight, Out Of Mind",Little Anthony & The Imperials,1969-09-06

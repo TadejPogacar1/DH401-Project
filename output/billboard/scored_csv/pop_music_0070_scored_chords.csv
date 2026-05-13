@@ -1,0 +1,79 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.464399092,0.464399092,N,,,no_chord,,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+2,0.464399092,2.9427777770000016,2.478378685000002,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+3,2.9427777770000008,5.421156462000004,2.4783786850000036,G:min9,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+4,5.4211564620000035,7.899535147000007,2.4783786850000036,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+5,7.899535147000006,10.377913832000017,2.4783786850000107,G:min9,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+6,10.377913832,12.86052154175,2.482607709749999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+7,12.86052154175,15.343129251499999,2.482607709749999,G:min9,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+8,15.343129251499999,17.825736961249998,2.482607709749999,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+9,17.825736961249998,19.067040816124997,1.2413038548749995,Ab:maj(9),"(0, 2, 4, 7)","[0, 3, 8, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+10,19.067040816124997,19.687692743562497,0.6206519274374998,G:min7,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+11,19.687692743562497,20.308344670999997,0.6206519274374998,F:min7(11),"(0, 3, 5, 7, 10)","[0, 3, 5, 8, 10]",ok,2.53333333333333,"min_4pc_subset_from_5pc; subset=[3, 5, 8, 10]; score_key=(0, 3, 5, 10)",70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+12,20.308344671,21.516116779749993,1.2077721087499924,Eb:maj(9),"(0, 2, 4, 7)","[3, 5, 7, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+13,21.516116779749993,22.723888888499985,1.2077721087499924,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+14,22.723888888499985,25.13943310599997,2.415544217499985,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+15,25.139433106,26.364659863374996,1.2252267573749975,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+16,26.364659863374996,27.589886620749994,1.2252267573749975,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+17,27.589886620749994,30.04034013549999,2.450453514749995,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+18,30.04034013549999,32.490793650249984,2.450453514749995,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+19,32.490793650249984,34.94124716499998,2.450453514749995,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+20,34.941247165,37.4464569155,2.5052097505000006,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+21,37.4464569155,39.951666666,2.5052097505000006,G:min9,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+22,39.951666666,42.4568764165,2.5052097505000006,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+23,42.4568764165,43.70948129175,1.2526048752500003,Ab:maj(9),"(0, 2, 4, 7)","[0, 3, 8, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+24,43.70948129175,44.335783729375,0.6263024376250002,G:min7,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+25,44.335783729375,44.962086167,0.6263024376250002,F:min7(11),"(0, 3, 5, 7, 10)","[0, 3, 5, 8, 10]",ok,2.53333333333333,"min_4pc_subset_from_5pc; subset=[3, 5, 8, 10]; score_key=(0, 3, 5, 10)",70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+26,44.962086167,46.20454648449999,1.2424603174999902,Eb:maj(9),"(0, 2, 4, 7)","[3, 5, 7, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+27,46.20454648449999,47.44700680199998,1.2424603174999902,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+28,47.44700680199998,49.93192743699996,2.4849206349999804,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+29,49.931927437,51.178426870124994,1.2464994331249954,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+30,51.178426870124994,52.42492630324999,1.2464994331249954,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+31,52.42492630324999,54.91792516949998,2.492998866249991,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+32,54.91792516949998,57.41092403574997,2.492998866249991,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+33,57.41092403574997,59.90392290199996,2.492998866249991,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+34,59.903922902,62.40087301550002,2.49695011350002,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+35,62.40087301550002,64.89782312900007,2.4969501135000556,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+36,64.89782312900007,67.39477324250021,2.4969501135001337,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+37,67.39477324250021,69.89172335600034,2.4969501135001337,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+38,69.891723356,72.37549319725002,2.483769841250023,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+39,72.37549319725002,74.85926303850005,2.483769841250023,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+40,74.85926303850005,77.34303287975007,2.483769841250023,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+41,77.34303287975007,79.82680272100009,2.483769841250023,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+42,79.826802721,82.31794784550002,2.491145124500008,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+43,82.31794784550002,84.80909297000002,2.491145124500008,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+44,84.80909297000002,87.30023809450003,2.491145124500008,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+45,87.30023809450003,89.79138321900004,2.491145124500008,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+46,89.791383219,92.23175169974995,2.440368480749953,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+47,92.23175169974995,94.6721201804999,2.440368480749953,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+48,94.6721201804999,97.11248866124986,2.440368480749953,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+49,97.11248866124986,99.55285714199981,2.440368480749953,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+50,99.552857142,101.99539115574999,2.4425340137499916,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+51,101.99539115574999,104.43792516949998,2.4425340137499916,G:min9,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+52,104.43792516949998,106.88045918324997,2.4425340137499916,D:hdim7,"(0, 3, 6, 10)","[0, 2, 5, 8]",ok,2.6,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+53,106.88045918324997,108.10172619012496,1.2212670068749958,Ab:maj(9),"(0, 2, 4, 7)","[0, 3, 8, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+54,108.10172619012496,108.71235969356246,0.6106335034374979,G:min7,"(0, 3, 7, 10)","[2, 5, 7, 10]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+55,108.71235969356246,109.32299319699996,0.6106335034374979,F:min7(11),"(0, 3, 5, 7, 10)","[0, 3, 5, 8, 10]",ok,2.53333333333333,"min_4pc_subset_from_5pc; subset=[3, 5, 8, 10]; score_key=(0, 3, 5, 10)",70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+56,109.322993197,110.53670634874999,1.2137131517499853,Eb:maj(9),"(0, 2, 4, 7)","[3, 5, 7, 10]",ok,3.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+57,110.53670634875003,111.75041950049996,1.2137131517499284,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+58,111.75041950050006,114.1778458039999,2.4274263034998427,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+59,114.177845804,115.428324829,1.2504790250000042,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+60,115.428324829,116.67880385400001,1.2504790250000042,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+61,116.67880385400001,119.17976190400002,2.5009580500000084,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+62,119.17976190400002,121.68071995400003,2.5009580500000084,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+63,121.68071995400003,124.18167800400003,2.5009580500000084,G:7,"(0, 4, 7, 10)","[2, 5, 7, 11]",ok,2.53333333333333,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+64,124.181678004,126.66031179075004,2.478633786750038,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+65,126.66031179075004,129.13894557750012,2.4786337867500805,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+66,129.13894557750012,131.61757936425028,2.4786337867501516,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+67,131.61757936425028,134.09621315100043,2.4786337867501516,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+68,134.096213151,136.57874716474996,2.482534013749955,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+69,136.57874716474996,139.0612811784999,2.482534013749955,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+70,139.0612811784999,141.54381519224987,2.482534013749955,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+71,141.54381519224987,144.02634920599982,2.482534013749955,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+72,144.026349206,146.2800907026,2.253741496600014,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+73,146.2800907026,148.53383219920002,2.253741496600014,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+74,148.53383219920002,150.78757369580003,2.253741496600014,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+75,150.78757369580003,153.04131519240005,2.253741496600014,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+76,153.04131519240005,155.01333900192506,1.9720238095250124,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+77,155.01333900192506,155.29505668900006,0.2817176870750018,D:min7,"(0, 3, 7, 10)","[0, 2, 5, 9]",ok,3.06666666666667,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15
+78,155.295056689,158.275918367,2.9808616779999966,N,,,no_chord,,,70,0070,Pop music,Hot Fun In The Summertime,Sly & The Family Stone,1969-11-15

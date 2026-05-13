@@ -1,0 +1,131 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.65015873,0.65015873,N,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+2,0.65015873,0.9815562714736843,0.3313975414736843,N,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+3,0.9815562714736843,1.1472550422105265,0.16569877073684225,N,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+4,1.1472550422105265,2.4728452081052645,1.325590165894738,X,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+5,2.4728452081052645,3.7984353740000025,1.325590165894738,X,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+6,3.798435374,5.126263038399998,1.3278276643999978,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+7,5.126263038399998,6.454090702799995,1.3278276643999973,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+8,6.454090702799995,7.781918367199992,1.3278276643999973,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+9,7.781918367199992,9.109746031599995,1.3278276644000027,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+10,9.109746031599995,10.271595237949999,1.1618492063500039,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+11,10.271595237949999,10.437573696,0.16597845805000055,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+12,10.437573696,11.774603174250002,1.3370294782500025,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+13,11.774603174250002,13.111632652500004,1.3370294782500025,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+14,13.111632652500004,14.448662130750007,1.3370294782500025,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+15,14.448662130750007,15.78569160900001,1.3370294782500025,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+16,15.785691609,17.143236960499994,1.3575453514999936,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+17,17.143236960499994,18.500782311999988,1.3575453514999936,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+18,18.500782311999988,19.85832766349998,1.3575453514999936,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+19,19.85832766349998,21.215873014999975,1.3575453514999936,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+20,21.215873015,22.575873015000013,1.3600000000000136,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+21,22.575873015000013,23.935873015000027,1.3600000000000136,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+22,23.935873015000027,25.29587301500004,1.3600000000000136,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+23,25.29587301500004,25.975873015000047,0.6800000000000068,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+24,25.975873015000047,26.655873015000054,0.6800000000000068,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+25,26.655873015,28.009399092166664,1.3535260771666628,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+26,28.009399092166664,29.362925169333327,1.3535260771666628,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+27,29.362925169333327,30.71645124649999,1.3535260771666628,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+28,30.71645124649999,31.39321428508332,0.6767630385833314,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+29,31.39321428508332,32.06997732366665,0.6767630385833279,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+30,32.06997732366665,33.42350340083328,1.3535260771666344,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+31,33.42350340083328,34.77702947799992,1.3535260771666344,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+32,34.777029478,36.13904194975001,1.3620124717500062,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+33,36.13904194975001,37.501054421500015,1.3620124717500062,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+34,37.501054421500015,38.86306689325002,1.3620124717500062,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+35,38.86306689325002,40.22507936500003,1.3620124717500062,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+36,40.225079365,41.58414965974998,1.3590702947499835,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+37,41.58414965974998,42.943219954499966,1.3590702947499835,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+38,42.943219954499966,44.30229024924995,1.3590702947499835,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+39,44.30229024924995,45.66136054399993,1.3590702947499835,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+40,45.661360544,47.03381519250002,1.3724546485000246,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+41,47.03381519250002,48.40626984100005,1.3724546485000246,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+42,48.40626984100005,49.77872448950007,1.3724546485000246,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+43,49.77872448950007,50.46495181375008,0.6862273242500123,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+44,50.46495181375008,51.151179138000096,0.6862273242500123,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+45,51.151179138,52.49759637150001,1.3464172335000058,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+46,52.49759637150001,53.844013605000015,1.3464172335000058,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+47,53.844013605000015,55.19043083850002,1.3464172335000058,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+48,55.19043083850002,55.86363945525002,0.6732086167500029,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+49,55.86363945525002,56.536848072000026,0.6732086167500029,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+50,56.536848072000026,57.88326530550003,1.3464172335000058,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+51,57.88326530550003,59.22968253900004,1.3464172335000058,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+52,59.229682539,60.58547052099998,1.3557879819999812,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+53,60.58547052099998,61.941258502999965,1.3557879819999812,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+54,61.941258502999965,63.297046484999946,1.3557879819999812,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+55,63.297046484999946,64.6528344669999,1.3557879819999599,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+56,64.652834467,65.8915328796,1.2386984126000016,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+57,65.8915328796,67.13023129220001,1.2386984126000016,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+58,67.13023129220001,68.36892970480001,1.2386984126000016,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+59,68.36892970480001,69.60762811740001,1.2386984126000016,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+60,69.60762811740001,70.84632653000001,1.2386984126000016,N,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+61,70.84632653,72.22026077050003,1.3739342405000343,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+62,72.22026077050003,73.59419501100007,1.3739342405000343,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+63,73.59419501100007,74.9681292515001,1.3739342405000343,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+64,74.9681292515001,75.65509637175012,0.6869671202500172,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+65,75.65509637175012,76.34206349200014,0.6869671202500172,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+66,76.342063492,77.68882842016663,1.3467649281666354,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+67,77.68882842016663,79.03559334833326,1.3467649281666354,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+68,79.03559334833326,80.3823582764999,1.3467649281666354,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+69,80.3823582764999,81.05574074058322,0.6733824640833177,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+70,81.05574074058322,81.72912320466654,0.6733824640833177,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+71,81.72912320466654,83.07588813283317,1.3467649281666354,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+72,83.07588813283317,84.4226530609998,1.3467649281666354,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+73,84.422653061,85.75638321974998,1.3337301587499724,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+74,85.75638321974998,87.09011337849995,1.3337301587499724,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+75,87.09011337849995,88.42384353724992,1.3337301587499724,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+76,88.42384353724992,89.09070861662491,0.6668650793749862,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+77,89.09070861662491,89.7575736959999,0.6668650793749862,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+78,89.757573696,91.11633786824994,1.3587641722499484,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+79,91.11633786824994,92.47510204049989,1.3587641722499484,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+80,92.47510204049989,93.83386621274984,1.3587641722499484,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+81,93.83386621274984,94.51324829887481,0.6793820861249742,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+82,94.51324829887481,95.19263038499979,0.6793820861249742,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+83,95.192630385,96.53787981800005,1.345249433000049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+84,96.53787981800005,97.8831292510001,1.345249433000049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+85,97.8831292510001,99.22837868400015,1.345249433000049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+86,99.22837868400015,100.5736281170002,1.345249433000049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+87,100.573628117,101.91941609900005,1.3457879820000471,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+88,101.91941609900005,103.26520408100009,1.3457879820000471,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+89,103.26520408100009,104.61099206300014,1.3457879820000471,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+90,104.61099206300014,105.95678004500019,1.3457879820000471,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+91,105.956780045,107.31003401324999,1.3532539682499873,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+92,107.31003401324999,108.66328798149998,1.3532539682499873,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+93,108.66328798149998,110.01654194974996,1.3532539682499873,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+94,110.01654194974996,111.36979591799995,1.3532539682499873,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+95,111.369795918,112.73774943274995,1.3679535147499564,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+96,112.73774943274995,114.1057029474999,1.3679535147499564,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+97,114.1057029474999,115.47365646224986,1.3679535147499564,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+98,115.47365646224986,116.15763321962484,0.6839767573749782,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+99,116.15763321962484,116.84160997699982,0.6839767573749782,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+100,116.841609977,118.19042328000005,1.3488133030000427,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+101,118.19042328000005,119.53923658300009,1.3488133030000427,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+102,119.53923658300009,120.88804988600013,1.3488133030000427,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+103,120.88804988600013,121.56245653750015,0.6744066515000213,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+104,121.56245653750015,122.23686318900018,0.6744066515000213,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+105,122.23686318900018,123.58567649200022,1.3488133030000427,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+106,123.58567649200022,124.93448979500026,1.3488133030000427,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+107,124.934489795,126.28628117824998,1.3517913832499744,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+108,126.28628117824998,127.63807256149995,1.3517913832499744,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+109,127.63807256149995,128.98986394475008,1.3517913832501307,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+110,128.98986394475008,129.66575963637518,0.6758956916251009,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+111,129.66575963637518,130.3416553280003,0.6758956916251009,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+112,130.341655328,131.70775510124997,1.366099773249971,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+113,131.70775510124997,133.07385487449994,1.366099773249971,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+114,133.07385487449994,134.43995464774991,1.366099773249971,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+115,134.43995464774991,135.1230045343749,0.6830498866249854,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+116,135.1230045343749,135.80605442099989,0.6830498866249854,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+117,135.806054421,137.15785147325005,1.351797052250049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+118,137.15785147325005,138.5096485255001,1.351797052250049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+119,138.5096485255001,139.86144557775015,1.351797052250049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+120,139.86144557775015,141.2132426300002,1.351797052250049,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+121,141.21324263,142.5534693872501,1.3402267572500932,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+122,142.5534693872501,143.89369614450018,1.3402267572500932,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+123,143.89369614450018,145.23392290175028,1.3402267572500932,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+124,145.23392290175028,146.57414965900037,1.3402267572500932,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+125,146.574149659,147.8859126977501,1.3117630387500867,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+126,147.8859126977501,149.19767573650017,1.3117630387500867,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+127,149.19767573650017,150.50943877525026,1.3117630387500867,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+128,150.50943877525026,151.65723143415659,1.1477926589063259,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+129,151.65723143415659,151.82120181400035,0.16397037984376084,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24
+130,151.821201814,152.550748299,0.729546484999986,N,,,no_chord,,,873,0873,Pop music,The Battle Of New Orleans,Johnny Horton,1959-08-24

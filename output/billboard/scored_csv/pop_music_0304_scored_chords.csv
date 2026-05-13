@@ -1,0 +1,93 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.208979591,0.208979591,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+2,0.208979591,1.3497147622631576,1.1407351712631575,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+3,1.3497147622631576,1.9200823478947364,0.5703675856315789,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+4,1.9200823478947364,6.483023032947363,4.562940685052627,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+5,6.483023032947363,10.475596132368409,3.9925730994210458,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+6,10.475596132368409,11.045963717999987,0.570367585631578,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+7,11.045963718,15.660045350999997,4.614081632999998,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+8,15.660045350999997,20.27412698399998,4.614081632999984,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+9,20.274126984,24.946337868000008,4.672210884000009,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+10,24.946337868000008,29.618548752000017,4.672210884000009,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+11,29.618548752,34.21857142800002,4.60002267600002,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+12,34.21857142800002,38.818594104000056,4.600022676000037,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+13,38.818594104,43.42247165499998,4.603877550999982,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+14,43.42247165499998,48.02634920599996,4.603877550999982,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+15,48.026349206,52.64640589550002,4.620056689500018,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+16,52.64640589550002,57.266462585000035,4.620056689500018,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+17,57.266462585,61.91435374100001,4.647891156000014,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+18,61.91435374100001,66.56224489700003,4.647891156000014,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+19,66.562244897,71.21837868400004,4.656133787000044,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+20,71.21837868400004,75.87451247100009,4.656133787000044,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+21,75.874512471,80.550430839,4.675918367999998,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+22,80.550430839,85.19732426300004,4.646893424000041,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+23,85.19732426300004,89.84421768700008,4.646893424000041,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+24,89.844217687,94.43929705199994,4.595079364999947,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+25,94.43929705199994,99.03437641699989,4.595079364999947,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+26,99.034376417,103.68222222199998,4.6478458049999745,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+27,103.68222222199998,108.33006802699995,4.6478458049999745,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+28,108.330068027,112.94611111100001,4.616043084000012,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+29,112.94611111100001,117.56215419500002,4.616043084000012,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+30,117.562154195,122.21431972750003,4.652165532500021,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+31,122.21431972750003,126.86648526000005,4.652165532500021,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+32,126.86648526,131.52150793600003,4.65502267600003,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+33,131.52150793600003,136.17653061200008,4.655022676000044,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+34,136.176530612,140.7939342399999,4.61740362799992,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+35,140.7939342399999,145.41133786799983,4.61740362799992,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+36,145.411337868,150.03242630300005,4.621088435000047,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+37,150.032426303,154.68926303800006,4.65683673500007,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+38,154.68926303800006,159.34609977300013,4.65683673500007,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+39,159.346099773,163.95823129200005,4.612131519000059,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+40,163.95823129200005,168.5703628110001,4.612131519000059,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+41,168.570362811,173.2428117904999,4.6724489794999045,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+42,173.2428117904999,177.9152607699998,4.6724489794999045,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+43,177.91526077,185.826507936,7.91124716600001,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+44,185.826507936,190.5167006799999,4.690192743999887,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+45,190.5167006799999,195.2068934239998,4.690192743999887,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+46,195.206893424,199.78267573649998,4.575782312499996,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+47,199.78267573649998,204.35845804899998,4.575782312499996,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+48,204.358458049,209.01452002933334,4.656061980333334,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+49,209.01452002933334,213.67058200966667,4.656061980333334,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+50,213.67058200966667,218.32664399,4.656061980333334,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+51,218.32664399,222.9667800450001,4.6401360550000845,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+52,222.966780045,227.5986281174999,4.631848072499906,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+53,227.5986281174999,232.23047618999982,4.631848072499906,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+54,232.23047619,236.85058956850003,4.620113378500037,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+55,236.85058956850003,241.47070294700006,4.620113378500037,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+56,241.470702947,246.1347392285001,4.664036281500103,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+57,246.1347392285001,250.7987755100002,4.664036281500103,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+58,250.79877551,255.39870748249993,4.599931972499917,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+59,255.39870748249993,259.99863945499965,4.599931972499718,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+60,259.998639455,264.68727891100013,4.688639456000146,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+61,264.687278911,269.35892290200013,4.67164399100011,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+62,269.35892290200013,274.03056689300024,4.67164399100011,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+63,274.030566893,278.6184467114999,4.587879818499914,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+64,278.6184467114999,283.20632652999984,4.587879818499914,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+65,283.20632653,286.00034013559997,2.7940136055999574,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+66,286.00034013559997,290.1913605439999,4.191020408399936,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+67,290.191360544,294.81646258449985,4.625102040499826,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+68,294.81646258450024,299.4415646249996,4.625102040499371,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+69,299.441564625,304.0805782305002,4.639013605500168,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+70,304.0805782305002,308.1397151353128,4.059136904812647,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+71,308.1397151353128,308.71959183600035,0.579876700687521,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+72,308.719591836,313.4461451240001,4.726553288000105,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+73,313.446145124,318.0028231285001,4.5566780045001,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+74,318.0028231285001,322.5595011330002,4.5566780045001,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+75,322.559501133,327.1949092965,4.63540816349996,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+76,327.1949092965,331.83031745999995,4.63540816349996,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+77,331.83031746,336.47716553249984,4.646848072499836,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+78,336.47716553250024,341.1240136049996,4.646848072499381,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+79,341.124013605,345.7813492059999,4.657335600999886,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+80,345.7813492059999,350.4386848069998,4.657335600999886,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+81,350.438684807,355.02253968199983,4.583854874999815,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+82,355.022539682,359.6712585029999,4.648718820999875,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+83,359.6712585029999,364.31997732399975,4.648718820999875,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+84,364.319977324,368.95494331049997,4.634965986499992,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+85,368.95494331049997,373.01053854868746,4.055595238187493,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+86,373.01053854868746,373.58990929699996,0.579370748312499,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+87,373.589909297,378.2957214460527,4.70581214905269,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+88,378.2957214460527,382.4133070764738,4.117585630421104,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+89,382.4133070764738,383.0015335951054,0.5882265186315863,Eb:maj,"(0, 4, 7)","[3, 7, 10]",ok,3.8,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+90,383.0015335951054,384.1779866323686,1.1764530372631725,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+91,384.1779866323686,384.76621315100016,0.5882265186315863,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28
+92,384.766213151,388.15648526,3.3902721090000227,N,,,no_chord,,,304,0304,Pop music,The Humpty Dance,Digital Underground,1990-04-28

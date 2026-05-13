@@ -1,0 +1,135 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.232199546,0.232199546,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+2,0.232199546,1.5950642475,1.3628647015000002,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+3,1.5950642474999994,2.2764965982500005,0.6814323507500011,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+4,2.276496598249999,3.6393612997500018,1.3628647015000026,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+5,3.6393612997499987,4.320793650500002,0.6814323507500037,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+6,4.320793650499999,5.683658352000004,1.3628647015000048,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+7,5.683658352,6.365090702750004,0.6814323507500042,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+8,6.365090702750001,7.727955404250006,1.3628647015000048,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+9,7.727955404250002,8.068671579625006,0.34071617537500387,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+10,8.068671579625002,8.409387755000006,0.34071617537500387,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+11,8.409387755,9.716817837999999,1.3074300829999999,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+12,9.716817837999999,10.370532879499999,0.6537150414999999,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+13,10.370532879499999,11.677962962499999,1.3074300829999999,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+14,11.677962962499999,12.331678003999999,0.6537150414999999,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+15,12.331678003999999,13.639108086999999,1.3074300829999999,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+16,13.639108086999999,14.292823128499998,0.6537150414999999,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+17,14.292823128499998,15.600253211499998,1.3074300829999999,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+18,15.600253211499998,16.253968252999996,0.6537150414999982,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+19,16.253968253,17.593609220500003,1.339640967500003,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+20,17.593609220500003,18.263429704250004,0.6698204837500015,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+21,18.263429704250004,19.603070671750007,1.339640967500003,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+22,19.603070671750007,20.27289115550001,0.6698204837500015,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+23,20.27289115550001,22.282352606750013,2.0094614512500044,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+24,22.282352606750013,24.291814058000018,2.0094614512500044,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+25,24.291814058,25.614879061833335,1.3230650038333351,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+26,25.614879061833335,26.276411563750003,0.6615325019166676,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+27,26.276411563750003,27.599476567583338,1.3230650038333351,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+28,27.599476567583338,28.261009069500005,0.6615325019166676,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+29,28.261009069500005,29.58407407333334,1.3230650038333351,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+30,29.58407407333334,30.245606575250008,0.6615325019166676,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+31,30.245606575250008,31.568671579083343,1.3230650038333351,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+32,31.568671579083343,32.23020408100001,0.6615325019166676,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+33,32.230204081,33.55780045283332,1.327596371833323,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+34,33.55780045283332,34.22159863874998,0.6637981859166615,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+35,34.22159863874998,35.549195010583304,1.327596371833323,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+36,35.549195010583304,36.212993196499966,0.6637981859166615,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+37,36.212993196499966,38.20438775424995,1.9913945577499845,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+38,38.20438775424995,40.195782311999935,1.9913945577499845,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+39,40.195782312,42.18290816249999,1.987125850499993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+40,42.18290816249999,44.170034012999984,1.987125850499993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+41,44.170034012999984,46.15715986349998,1.987125850499993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+42,46.15715986349998,48.14428571399997,1.987125850499993,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+43,48.144285714,49.46754724083333,1.3232615268333348,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+44,49.46754724083333,50.12917800425,0.6616307634166674,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+45,50.12917800425,51.452439531083336,1.3232615268333348,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+46,51.452439531083336,52.1140702945,0.6616307634166674,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+47,52.1140702945,53.43733182133334,1.3232615268333348,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+48,53.43733182133334,54.098962584750005,0.6616307634166674,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+49,54.098962584750005,56.08385487500001,1.9848922902500021,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+50,56.083854875,58.079965986000005,1.9961111110000047,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+51,58.079965986000005,60.07607709700001,1.9961111110000047,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+52,60.076077097,61.40352985600001,1.3274527590000105,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+53,61.40352985600001,62.06725623550002,0.6637263795000052,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+54,62.06725623550002,63.39470899450003,1.3274527590000105,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+55,63.39470899450003,64.05843537400003,0.6637263794999981,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+56,64.058435374,65.40374527566667,1.345309901666667,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+57,65.40374527566667,66.0764002265,0.6726549508333335,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+58,66.0764002265,67.42171012816667,1.345309901666667,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+59,67.42171012816667,68.094365079,0.6726549508333335,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+60,68.094365079,69.43967498066667,1.345309901666667,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+61,69.43967498066667,70.1123299315,0.6726549508333335,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+62,70.1123299315,71.45763983316667,1.345309901666667,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+63,71.45763983316667,72.130294784,0.6726549508333335,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+64,72.130294784,73.46379062683332,1.3334958428333152,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+65,73.46379062683332,74.13053854824997,0.6667479214166576,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+66,74.13053854824997,75.46403439108329,1.3334958428333152,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+67,75.46403439108329,76.13078231249995,0.6667479214166576,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+68,76.13078231249995,78.13102607674992,2.000243764249973,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+69,78.13102607674992,80.13126984099989,2.000243764249973,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+70,80.131269841,81.47778533600001,1.3465154950000056,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+71,81.47778533600001,82.15104308350001,0.6732577475000028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+72,82.15104308350001,83.49755857850002,1.3465154950000056,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+73,83.49755857850002,84.17081632600002,0.6732577475000028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+74,84.17081632600002,85.51733182100003,1.3465154950000056,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+75,85.51733182100003,86.19058956850003,0.6732577475000028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+76,86.19058956850003,87.53710506350004,1.3465154950000056,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+77,87.53710506350004,88.21036281100004,0.6732577475000028,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+78,88.210362811,89.55052909983335,1.340166288833359,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+79,89.55052909983335,90.22061224425003,0.6700831444166795,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+80,90.22061224425003,91.5607785330834,1.340166288833359,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+81,91.5607785330834,92.23086167750007,0.6700831444166795,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+82,92.23086167750007,94.24111111075011,2.0102494332500385,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+83,94.24111111075011,96.25136054400015,2.0102494332500385,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+84,96.251360544,98.23519841249995,1.9838378684999611,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+85,98.23519841249995,100.21903628099992,1.9838378684999611,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+86,100.21903628099992,102.20287414949988,1.9838378684999611,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+87,102.20287414949988,104.18671201799984,1.9838378684999611,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+88,104.186712018,105.53477324249998,1.348061224499986,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+89,105.53477324249998,106.20880385474997,0.674030612249993,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+90,106.20880385474997,107.55686507924996,1.348061224499986,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+91,107.55686507924996,108.23089569149995,0.674030612249993,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+92,108.23089569149995,109.57895691599994,1.348061224499986,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+93,109.57895691599994,110.25298752824993,0.674030612249993,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+94,110.25298752824993,112.27507936499991,2.022091836749979,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+95,112.275079365,114.310238095,2.0351587300000062,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+96,114.310238095,116.34539682500001,2.0351587300000062,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+97,116.345396825,117.663922902,1.3185260770000014,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+98,117.663922902,118.3231859405,0.6592630385000007,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+99,118.3231859405,119.6417120175,1.3185260770000014,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+100,119.6417120175,120.300975056,0.6592630385000007,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+101,120.300975056,122.27945011275,1.9784750567499998,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+102,122.27945011275,124.2579251695,1.9784750567499998,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+103,124.2579251695,126.23640022625,1.9784750567499998,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+104,126.23640022625,128.214875283,1.9784750567499998,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+105,128.214875283,130.18947089900004,1.9745956160000446,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+106,130.18947089900004,132.1640665150001,1.9745956160000446,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+107,132.1640665150001,134.13866213100013,1.9745956160000446,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+108,134.13866213100013,136.11325774700018,1.9745956160000446,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+109,136.11325774700018,138.08785336300022,1.9745956160000446,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+110,138.08785336300022,140.06244897900027,1.9745956160000446,C:7,"(0, 4, 7, 10)","[0, 4, 7, 10]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+111,140.062448979,142.00445578175004,1.9420068027500292,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+112,142.00445578175004,143.94646258450007,1.9420068027500292,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+113,143.94646258450007,145.24113378633342,1.2946712018333528,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+114,145.24113378633342,145.8884693872501,0.6473356009166764,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+115,145.8884693872501,147.18314058908345,1.2946712018333528,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+116,147.18314058908345,147.83047619000013,0.6473356009166764,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+117,147.83047619,149.12599773199997,1.2955215419999604,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+118,149.12599773199997,149.77375850299995,0.6477607709999802,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+119,149.77375850299995,151.0692800449999,1.2955215419999604,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+120,151.0692800449999,151.7170408159999,0.6477607709999802,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+121,151.7170408159999,153.01256235799985,1.2955215419999604,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+122,153.01256235799985,153.66032312899983,0.6477607709999802,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+123,153.66032312899983,154.9558446709998,1.2955215419999604,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+124,154.9558446709998,155.60360544199978,0.6477607709999802,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+125,155.603605442,156.25264928166666,0.6490438396666605,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+126,156.25264928166666,156.5771712015,0.32452191983333023,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+127,156.5771712015,157.22621504116665,0.6490438396666605,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+128,157.22621504116665,157.55073696099998,0.32452191983333023,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+129,157.55073696099998,158.19978080066664,0.6490438396666605,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+130,158.19978080066664,158.52430272049997,0.32452191983333023,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+131,158.52430272049997,159.17334656016664,0.6490438396666605,F:7,"(0, 4, 7, 10)","[0, 3, 5, 9]",ok,2.53333333333333,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+132,159.17334656016664,159.3356075200833,0.16226095991666512,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+133,159.3356075200833,159.49786847999997,0.16226095991666512,Bb:maj,"(0, 4, 7)","[2, 5, 10]",ok,3.8,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13
+134,159.49786848,164.127346938,4.629478457999994,N,,,no_chord,,,403,0403,Pop music,I Never Loved A Man (The Way I Love You),Aretha Franklin,1967-05-13

@@ -1,0 +1,109 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.232199546,0.232199546,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+2,0.232199546,1.2402456533333333,1.0080461073333333,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+3,1.2402456533333333,1.5762610224444442,0.33601536911111096,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+4,1.5762610224444442,2.9203224988888876,1.3440614764444434,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+5,2.9203224988888876,4.264383975333331,1.3440614764444434,A:maj/7,"(1, 5, 8)","[1, 4, 9]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+6,4.264383975333331,5.608445451777776,1.3440614764444447,A:maj/b7,"(2, 6, 9)","[1, 4, 9]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+7,5.608445451777776,6.9525069282222205,1.3440614764444447,A:maj/6,"(3, 7, 10)","[1, 4, 9]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+8,6.9525069282222205,8.296568404666665,1.3440614764444447,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+9,8.296568404666665,9.64062988111111,1.3440614764444447,D:min6/2,"(1, 5, 7, 10)","[2, 5, 9, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+10,9.64062988111111,12.328752834,2.6881229528888895,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+11,12.328752834,15.028333332749995,2.699580498749995,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+12,15.028333332749995,17.7279138315,2.699580498750006,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+13,17.7279138315,20.42749433025001,2.6995804987500094,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+14,20.42749433025001,23.12707482900002,2.6995804987500094,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+15,23.127074829,25.77414965900001,2.647074830000008,E:sus4,"(0, 5, 7)","[4, 9, 11]",ok,3.13333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+16,25.77414965900001,28.421224489000018,2.647074830000008,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+17,28.421224489000018,31.068299319000026,2.647074830000008,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+18,31.068299319000026,33.715374149000034,2.647074830000008,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+19,33.715374149,36.35664399024999,2.6412698412499935,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+20,36.35664399024999,37.67727891087499,1.3206349206249968,E:sus4(b7),"(0, 5, 7, 10)","[2, 4, 9, 11]",ok,2.73333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+21,37.67727891087499,38.997913831499986,1.3206349206249968,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+22,38.997913831499986,41.63918367274998,2.6412698412499935,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+23,41.63918367274998,44.28045351399997,2.6412698412499935,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+24,44.280453514,45.59818594037499,1.317732426374988,F#:min,"(0, 3, 7)","[1, 6, 9]",ok,3.4,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+25,45.59818594037499,46.91591836674998,1.317732426374988,F#:min/7,"(1, 4, 8)","[1, 6, 9]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+26,46.91591836674998,48.233650793124966,1.317732426374988,F#:min/b7,"(2, 5, 9)","[1, 6, 9]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+27,48.233650793124966,49.551383219499954,1.317732426374988,B:9,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+28,49.551383219499954,52.18684807224993,2.635464852749976,"E:sus4(b7,9)","(0, 2, 5, 7, 10)","[2, 4, 6, 9, 11]",ok,2.36666666666667,"min_4pc_subset_from_5pc; subset=[2, 4, 6, 11]; score_key=(0, 2, 7, 10)",380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+29,52.18684807224993,54.822312924999906,2.635464852749976,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+30,54.822312925,57.42184807224998,2.5995351472499806,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+31,57.42184807224998,60.02138321949996,2.5995351472499806,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+32,60.02138321949996,62.62091836674994,2.5995351472499806,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+33,62.62091836674994,65.22045351399993,2.5995351472499877,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+34,65.220453514,67.80015306050002,2.5796995465000236,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+35,67.80015306050002,70.37985260700005,2.5796995465000236,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+36,70.37985260700005,72.95955215350007,2.5796995465000236,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+37,72.95955215350007,75.5392517000001,2.5796995465000236,A:7,"(0, 4, 7, 10)","[1, 4, 7, 9]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+38,75.5392517,78.11876417175003,2.5795124717500357,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+39,78.11876417175003,80.69827664350007,2.5795124717500357,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+40,80.69827664350007,83.2777891152501,2.5795124717500357,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+41,83.2777891152501,85.85730158700014,2.5795124717500357,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+42,85.857301587,88.42138888849996,2.564087301499967,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+43,88.42138888849996,90.98547618999993,2.564087301499967,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+44,90.98547618999993,93.5495634914999,2.564087301499967,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+45,93.5495634914999,96.11365079299986,2.564087301499967,D:maj7,"(0, 4, 7, 11)","[1, 2, 6, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+46,96.113650793,98.65935374099999,2.5457029479999846,B:min7,"(0, 3, 7, 10)","[2, 6, 9, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+47,98.65935374099999,100.88684382049998,2.2274900794999866,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+48,100.88684382049998,101.20505668899997,0.3182128684999981,E:7,"(0, 4, 7, 10)","[2, 4, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+49,101.205056689,103.73977324224995,2.5347165532499503,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+50,103.73977324224995,106.2744897954999,2.5347165532499503,B:min/b7,"(2, 5, 9)","[2, 6, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+51,106.2744897954999,108.80920634874985,2.5347165532499503,A:maj7,"(0, 4, 7, 11)","[1, 4, 8, 9]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+52,108.80920634874985,110.07656462537483,1.2673582766249751,F#:sus4(b7),"(0, 5, 7, 10)","[1, 4, 6, 11]",ok,2.73333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+53,110.07656462537483,111.02708333284356,0.9505187074687313,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+54,111.02708333284356,111.3439229019998,0.3168395691562438,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+55,111.343922902,113.91873582724995,2.574812925249944,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+56,113.91873582724995,116.49354875249989,2.574812925249944,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+57,116.49354875249989,119.06836167774983,2.574812925249944,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+58,119.06836167774983,121.64317460299978,2.574812925249944,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+59,121.643174603,124.16259070274995,2.5194160997499466,F#:sus4,"(0, 5, 7)","[1, 6, 11]",ok,3.13333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+60,124.16259070274995,126.6820068024999,2.5194160997499466,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+61,126.6820068024999,129.2014229022499,2.5194160997500035,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+62,129.2014229022499,131.72083900199996,2.5194160997500603,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+63,131.720839002,134.2451643987501,2.5243253967501005,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+64,134.2451643987501,135.50732709712514,1.2621626983750502,F#:sus4(b7),"(0, 5, 7, 10)","[1, 4, 6, 11]",ok,2.73333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+65,135.50732709712514,136.7694897955002,1.2621626983750502,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+66,136.7694897955002,139.2938151922503,2.5243253967501005,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+67,139.2938151922503,141.8181405890004,2.5243253967501005,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+68,141.818140589,143.09027777724998,1.2721371882499852,G#:min,"(0, 3, 7)","[3, 8, 11]",ok,3.4,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+69,143.09027777724998,144.36241496549997,1.2721371882499852,G#:min/7,"(1, 4, 8)","[3, 8, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+70,144.36241496549997,145.63455215374995,1.2721371882499852,G#:min/bb7,"(3, 6, 10)","[3, 8, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+71,145.63455215374995,146.90668934199994,1.2721371882499852,C#:9,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+72,146.90668934199994,149.4509637184999,2.5442743764999705,"F#:sus4(b7,9)","(0, 2, 5, 7, 10)","[1, 4, 6, 8, 11]",ok,2.36666666666667,"min_4pc_subset_from_5pc; subset=[1, 4, 6, 8]; score_key=(0, 2, 7, 10)",380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+73,149.4509637184999,151.99523809499988,2.5442743764999705,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+74,151.995238095,154.52685941025004,2.5316213152500495,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+75,154.52685941025004,157.0584807255001,2.5316213152500495,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+76,157.0584807255001,159.59010204075014,2.5316213152500495,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+77,159.59010204075014,162.1217233560002,2.5316213152500495,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+78,162.121723356,164.66864512449993,2.546921768499942,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+79,164.66864512449993,167.21556689299987,2.546921768499942,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+80,167.21556689299987,169.76248866149982,2.546921768499942,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+81,169.76248866149982,172.30941042999976,2.546921768499942,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+82,172.30941043,174.8526757362501,2.5432653062500776,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+83,174.8526757362501,177.39594104250017,2.5432653062500776,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+84,177.39594104250017,179.93920634875025,2.5432653062500776,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+85,179.93920634875025,182.48247165500032,2.5432653062500776,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+86,182.482471655,184.99089569125007,2.5084240362500623,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+87,184.99089569125007,187.49931972750014,2.5084240362500623,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+88,187.49931972750014,190.0077437637502,2.5084240362500623,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+89,190.0077437637502,192.51616780000026,2.5084240362500623,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+90,192.5161678,195.02959750525002,2.5134297052500187,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+91,195.02959750525002,197.54302721050004,2.5134297052500187,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+92,197.54302721050004,200.05645691575006,2.5134297052500187,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+93,200.05645691575006,202.56988662100008,2.5134297052500187,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+94,202.569886621,204.2071428567501,1.637256235750101,C#:min7,"(0, 3, 7, 10)","[1, 4, 8, 11]",ok,3.06666666666667,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+95,204.2071428567501,205.8443990925002,1.637256235750101,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+96,205.8443990925002,207.4816553282503,1.637256235750101,F#:7,"(0, 4, 7, 10)","[1, 4, 6, 10]",ok,2.53333333333333,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+97,207.4816553282503,208.91425453453164,1.4325992062813384,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+98,208.91425453453164,209.1189115640004,0.20465702946876263,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+99,209.118911564,210.44244897900003,1.3235374150000325,B:maj,"(0, 4, 7)","[3, 6, 11]",ok,3.8,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+100,210.44244897900003,211.76598639400007,1.3235374150000325,B:maj/7,"(1, 5, 8)","[3, 6, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+101,211.76598639400007,213.0895238090001,1.3235374150000325,B:maj/b7,"(2, 6, 9)","[3, 6, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+102,213.0895238090001,214.41306122400013,1.3235374150000325,B:maj/6,"(3, 7, 10)","[3, 6, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+103,214.41306122400013,215.73659863900016,1.3235374150000325,E:maj7,"(0, 4, 7, 11)","[3, 4, 8, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+104,215.73659863900016,217.0601360540002,1.3235374150000325,E:min6/2,"(1, 5, 7, 10)","[1, 4, 7, 11]",ok,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+105,217.0601360540002,219.70721088400026,2.647074830000065,B:maj7,"(0, 4, 7, 11)","[3, 6, 10, 11]",ok,3.3,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+106,219.70721088400026,222.02340136025032,2.316190476250057,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+107,222.02340136025032,222.35428571400033,0.33088435375000813,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08
+108,222.354285714,227.369795918,5.01551020399998,N,,,no_chord,,,380,0380,Pop music,Best Thing That Ever Happened To Me,Gladys Knight & The Pips,1974-06-08

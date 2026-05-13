@@ -1,0 +1,103 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.510839002,0.510839002,N,,,no_chord,,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+2,0.510839002,2.69282879775,2.18198979575,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+3,2.69282879775,4.874818593499999,2.181989795749999,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+4,4.874818593499999,7.056808389249998,2.181989795749999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+5,7.056808389249998,9.238798184999997,2.181989795749999,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+6,9.238798185,11.369722221500005,2.130924036500005,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+7,11.369722221500005,13.50064625800001,2.130924036500005,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+8,13.50064625800001,15.631570294500015,2.130924036500005,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+9,15.631570294500015,17.49612882643752,1.8645585319375044,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+10,17.49612882643752,17.76249433100002,0.26636550456250063,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+11,17.762494331,19.978270974999987,2.2157766439999875,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+12,19.978270974999987,22.194047618999974,2.2157766439999875,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+13,22.194047618999974,24.40982426299996,2.2157766439999875,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+14,24.40982426299996,26.62560090699995,2.2157766439999875,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+15,26.625600907,28.857868480499995,2.232267573499996,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+16,28.857868480499995,31.09013605399999,2.232267573499996,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+17,31.09013605399999,33.32240362749999,2.232267573499996,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+18,33.32240362749999,35.554671200999984,2.232267573499996,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+19,35.554671201,37.70923469325002,2.15456349225002,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+20,37.70923469325002,39.86379818550004,2.15456349225002,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+21,39.86379818550004,42.01836167775006,2.15456349225002,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+22,42.01836167775006,44.17292517000008,2.15456349225002,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+23,44.17292517,46.32939909275002,2.156473922750024,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+24,46.32939909275002,48.48587301550005,2.156473922750024,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+25,48.48587301550005,50.64234693825007,2.156473922750024,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+26,50.64234693825007,52.798820861000095,2.156473922750024,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+27,52.798820861,55.017006802000004,2.2181859410000015,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+28,55.017006802000004,57.235192743000006,2.2181859410000015,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+29,57.235192743000006,59.45337868400001,2.2181859410000015,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+30,59.45337868400001,61.67156462500001,2.2181859410000015,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+31,61.671564625,63.89701813975003,2.225453514750029,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+32,63.89701813975003,66.12247165450006,2.225453514750029,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+33,66.12247165450006,68.34792516925009,2.225453514750029,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+34,68.34792516925009,70.57337868400012,2.225453514750029,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+35,70.573378684,72.73073129175,2.157352607749999,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+36,72.73073129175,74.8880838995,2.157352607749999,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+37,74.8880838995,77.04543650725,2.157352607749999,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+38,77.04543650725,79.202789115,2.157352607749999,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+39,79.202789115,81.35721088375001,2.1544217687500122,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+40,81.35721088375001,83.51163265250003,2.1544217687500122,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+41,83.51163265250003,85.66605442125004,2.1544217687500122,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+42,85.66605442125004,87.82047619000005,2.1544217687500122,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+43,87.82047619,89.99110544175002,2.1706292517500287,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+44,89.99110544175002,92.16173469350005,2.1706292517500287,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+45,92.16173469350005,94.33236394525008,2.1706292517500287,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+46,94.33236394525008,96.50299319700011,2.1706292517500287,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+47,96.502993197,98.69882653024999,2.1958333332499933,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+48,98.69882653024999,100.89465986349998,2.1958333332499933,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+49,100.89465986349998,103.09049319674997,2.1958333332499933,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+50,103.09049319674997,105.01184736334372,1.9213541665937441,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+51,105.01184736334372,105.28632652999997,0.27447916665624916,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+52,105.28632653,107.55257936450005,2.266252834500051,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+53,107.55257936450005,109.8188321990001,2.266252834500051,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+54,109.8188321990001,112.08508503350015,2.266252834500051,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+55,112.08508503350015,114.3513378680002,2.266252834500051,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+56,114.351337868,116.55429138275,2.202953514749993,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+57,116.55429138275,118.75724489749999,2.202953514749993,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+58,118.75724489749999,120.96019841224998,2.202953514749993,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+59,120.96019841224998,122.88778273765622,1.9275843254062437,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+60,122.88778273765622,123.16315192699997,0.2753691893437491,E:min7,"(0, 3, 7, 10)","[2, 4, 7, 11]",ok,3.06666666666667,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+61,123.163151927,125.31767006750005,2.154518140500045,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+62,125.31767006750005,127.47218820800009,2.154518140500045,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+63,127.47218820800009,129.62670634850022,2.15451814050013,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+64,129.62670634850022,131.78122448900038,2.1545181405001586,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+65,131.781224489,133.91609977249993,2.134875283499923,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+66,133.91609977249993,136.05097505599986,2.134875283499923,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+67,136.05097505599986,138.18585033949978,2.134875283499923,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+68,138.18585033949978,140.3207256229997,2.134875283499923,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+69,140.320725623,142.46916099725007,2.1484353742500844,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+70,142.46916099725007,144.61759637150016,2.1484353742500844,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+71,144.61759637150016,146.76603174575024,2.1484353742500844,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+72,146.76603174575024,148.91446712000032,2.1484353742500844,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+73,148.91446712,151.04566326500012,2.1311961450001036,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+74,151.04566326500012,153.17685941000022,2.1311961450001036,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+75,153.17685941000022,155.30805555500032,2.1311961450001036,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+76,155.30805555500032,157.43925170000043,2.1311961450001036,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+77,157.4392517,159.55751133725005,2.1182596372500484,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+78,159.55751133725005,161.6757709745001,2.1182596372500484,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+79,161.6757709745001,163.79403061175014,2.1182596372500484,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+80,163.79403061175014,165.9122902490002,2.1182596372500484,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+81,165.912290249,168.06287981825008,2.150589569250087,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+82,168.06287981825008,170.21346938750017,2.150589569250087,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+83,170.21346938750017,172.36405895675026,2.150589569250087,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+84,172.36405895675026,174.51464852600034,2.150589569250087,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+85,174.514648526,176.64854308374996,2.1338945577499544,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+86,176.64854308374996,178.7824376414999,2.1338945577499544,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+87,178.7824376414999,180.91633219924987,2.1338945577499544,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+88,180.91633219924987,183.05022675699982,2.1338945577499544,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+89,183.050226757,185.15636054374997,2.1061337867499788,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+90,185.15636054374997,187.26249433049995,2.1061337867499788,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+91,187.26249433049995,189.36862811724993,2.1061337867499788,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+92,189.36862811724993,191.4747619039999,2.1061337867499788,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+93,191.474761904,193.6003684800001,2.1256065760001093,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+94,193.6003684800001,195.7259750560002,2.1256065760001093,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+95,195.7259750560002,197.85158163200032,2.1256065760001093,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+96,197.85158163200032,199.97718820800043,2.1256065760001093,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+97,199.977188208,201.64358276574998,1.6663945577499817,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+98,201.64358276574998,203.30997732349996,1.6663945577499817,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+99,203.30997732349996,204.97637188124995,1.6663945577499817,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+100,204.97637188124995,206.43446711928118,1.458095238031234,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+101,206.43446711928118,206.64276643899993,0.2082993197187477,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02
+102,206.642766439,207.841247165,1.1984807259999855,N,,,no_chord,,,345,0345,Rock,Doo Doo Doo Doo Doo (Heartbreaker),The Rolling Stones,1974-03-02

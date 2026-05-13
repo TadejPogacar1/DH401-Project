@@ -1,0 +1,95 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.208979591,0.208979591,N,,,no_chord,,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+2,0.208979591,2.1309523802500006,1.9219727892500005,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+3,2.1309523802500006,4.0529251695000035,1.921972789250003,Ab:7/5,"(0, 3, 5, 9)","[0, 3, 6, 8]",ok,2.93333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+4,4.0529251695000035,5.9748979587500095,1.921972789250006,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+5,5.9748979587500095,7.656624149343765,1.6817261905937553,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+6,7.656624149343765,7.8968707480000155,0.24024659865625075,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+7,7.896870748,9.708956915749997,1.8120861677499969,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+8,9.708956915749997,11.521043083499993,1.812086167749996,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+9,11.521043083499993,13.33312925124999,1.812086167749996,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+10,13.33312925124999,15.145215418999985,1.812086167749996,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+11,15.145215419,16.948735827249994,1.8035204082499945,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+12,16.948735827249994,18.75225623549999,1.8035204082499945,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+13,18.75225623549999,20.555776643749983,1.8035204082499945,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+14,20.555776643749983,22.359297051999977,1.8035204082499945,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+15,22.359297052,24.152658729999995,1.7933616779999966,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+16,24.152658729999995,25.946020407999992,1.7933616779999966,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+17,25.946020407999992,27.73938208599999,1.7933616779999966,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+18,27.73938208599999,29.532743763999985,1.7933616779999966,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+19,29.532743764,31.33798752800001,1.8052437640000107,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+20,31.33798752800001,33.143231292000024,1.8052437640000143,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+21,33.143231292000024,34.948475056000035,1.8052437640000107,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+22,34.948475056000035,36.753718820000046,1.8052437640000107,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+23,36.75371882,38.55337868399998,1.7996598639999775,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+24,38.55337868399998,40.35303854799996,1.7996598639999775,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+25,40.35303854799996,42.152698411999936,1.7996598639999775,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+26,42.152698411999936,43.95235827599991,1.7996598639999775,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+27,43.952358276,45.74571428499998,1.7933560089999787,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+28,45.74571428499998,47.539070293999956,1.7933560089999787,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+29,47.539070293999956,49.332426302999934,1.7933560089999787,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+30,49.332426302999934,51.12578231199991,1.7933560089999787,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+31,51.125782312,52.922579364249984,1.7967970522499854,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+32,52.922579364249984,54.71937641649997,1.7967970522499854,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+33,54.71937641649997,56.516173468749955,1.7967970522499854,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+34,56.516173468749955,58.31297052099994,1.7967970522499854,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+35,58.312970521,60.119591836250024,1.8066213152500268,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+36,60.119591836250024,61.92621315150005,1.8066213152500268,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+37,61.92621315150005,63.73283446675008,1.8066213152500268,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+38,63.73283446675008,65.5394557820001,1.8066213152500268,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+39,65.539455782,67.34831632625003,1.8088605442500238,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+40,67.34831632625003,69.15717687050005,1.8088605442500238,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+41,69.15717687050005,70.96603741475008,1.8088605442500238,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+42,70.96603741475008,72.7748979590001,1.8088605442500238,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+43,72.774897959,74.57479024925,1.7998922902499999,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+44,74.57479024925,76.3746825395,1.7998922902499999,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+45,76.3746825395,78.17457482975,1.7998922902499999,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+46,78.17457482975,79.97446712,1.7998922902499999,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+47,79.97446712,81.76689909275002,1.7924319727500233,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+48,81.76689909275002,83.55933106550005,1.7924319727500233,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+49,83.55933106550005,85.35176303825007,1.7924319727500233,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+50,85.35176303825007,87.1441950110001,1.7924319727500233,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+51,87.144195011,88.93450680225001,1.7903117912500193,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+52,88.93450680225001,90.72481859350003,1.7903117912500193,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+53,90.72481859350003,92.51513038475005,1.7903117912500193,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+54,92.51513038475005,94.30544217600007,1.7903117912500193,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+55,94.305442176,96.10691043000004,1.8014682540000422,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+56,96.10691043000004,97.90837868400008,1.8014682540000422,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+57,97.90837868400008,99.70984693800013,1.8014682540000422,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+58,99.70984693800013,101.51131519200017,1.8014682540000422,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+59,101.511315192,103.29572562299997,1.7844104309999693,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+60,103.29572562299997,105.08013605399994,1.7844104309999693,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+61,105.08013605399994,106.8645464849999,1.7844104309999693,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+62,106.8645464849999,108.64895691599988,1.7844104309999693,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+63,108.648956916,110.43182539675004,1.7828684807500395,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+64,110.43182539675004,112.21469387750008,1.7828684807500395,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+65,112.21469387750008,113.99756235825012,1.7828684807500395,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+66,113.99756235825012,115.78043083900016,1.7828684807500395,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+67,115.780430839,117.58699546474996,1.8065646257499566,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+68,117.58699546474996,119.39356009049992,1.8065646257499566,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+69,119.39356009049992,121.20012471624987,1.8065646257499566,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+70,121.20012471624987,123.00668934199983,1.8065646257499566,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+71,123.006689342,124.80910997699998,1.8024206349999758,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+72,124.80910997699998,126.61153061199995,1.8024206349999758,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+73,126.61153061199995,128.41395124699994,1.80242063499999,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+74,128.41395124699994,130.21637188200003,1.8024206350000895,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+75,130.216371882,132.0083503399999,1.7919784579999032,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+76,132.0083503399999,133.8003287979998,1.7919784579999032,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+77,133.8003287979998,135.5923072559997,1.7919784579999032,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+78,135.5923072559997,137.38428571399962,1.7919784579999032,Db:7,"(0, 4, 7, 10)","[1, 5, 8, 11]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+79,137.384285714,139.17253968225003,1.7882539682500465,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+80,139.17253968225003,140.96079365050008,1.7882539682500465,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+81,140.96079365050008,142.74904761875013,1.7882539682500465,Gb:maj,"(0, 4, 7)","[1, 6, 10]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+82,142.74904761875013,144.53730158700017,1.7882539682500465,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+83,144.537301587,146.34759070249993,1.810289115499927,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+84,146.34759070249993,148.15787981799986,1.810289115499927,Ab:7,"(0, 4, 7, 10)","[0, 3, 6, 8]",ok,2.53333333333333,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+85,148.15787981799986,149.96816893349978,1.810289115499927,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+86,149.96816893349978,151.7784580489997,1.810289115499927,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+87,151.778458049,153.59249281860008,1.8140347696000845,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+88,153.59249281860008,155.40652758820016,1.8140347696000845,Ab:maj,"(0, 4, 7)","[0, 3, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+89,155.40652758820016,157.22056235780025,1.8140347696000845,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+90,157.22056235780025,158.80784278120032,1.587280423400074,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+91,158.80784278120032,159.03459712740033,0.22675434620001056,Db:maj,"(0, 4, 7)","[1, 5, 8]",ok,3.8,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+92,159.03459712740033,161.75564928180046,2.7210521544001267,N,,,no_chord,,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+93,161.75564928180046,161.98240362800047,0.22675434620001056,N,,,no_chord,,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23
+94,161.982403628,165.093877551,3.1114739230000055,N,,,no_chord,,,1194,1194,Pop music,The Year That Clayton Delaney Died,Tom T. Hall,1971-10-23

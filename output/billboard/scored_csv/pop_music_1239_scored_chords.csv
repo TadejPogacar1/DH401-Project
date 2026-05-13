@@ -1,0 +1,98 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.232199546,0.232199546,N,,,no_chord,,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+2,0.232199546,1.998492063,1.7662925170000001,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+3,1.998492063,3.76478458,1.7662925170000001,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+4,3.76478458,5.531077096999997,1.766292516999997,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+5,5.531077096999997,7.297369613999994,1.7662925169999966,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+6,7.297369614,9.027358276250006,1.7299886622500056,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+7,9.027358276250006,10.757346938500014,1.7299886622500082,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+8,10.757346938500014,12.487335600750022,1.7299886622500082,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+9,12.487335600750022,14.21732426300003,1.7299886622500082,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+10,14.217324263,15.9656349205,1.7483106574999994,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+11,15.9656349205,17.713945577999986,1.748310657499987,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+12,17.713945577999986,19.46225623549997,1.7483106574999852,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+13,19.46225623549997,21.210566892999957,1.7483106574999852,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+14,21.210566893,22.96357709699999,1.7530102039999917,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+15,22.96357709699999,24.716587300999983,1.7530102039999917,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+16,24.716587300999983,26.469597504999975,1.7530102039999917,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+17,26.469597504999975,28.222607708999966,1.7530102039999917,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+18,28.222607709,29.958140588999992,1.7355328799999938,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+19,29.958140588999992,31.693673468999986,1.7355328799999938,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+20,31.693673468999986,33.429206349000026,1.73553288000004,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+21,33.429206349000026,35.16473922900008,1.7355328800000507,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+22,35.164739229,36.909608843499974,1.7448696144999758,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+23,36.909608843499974,38.65447845799995,1.7448696144999758,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+24,38.65447845799995,40.399348072499926,1.7448696144999758,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+25,40.399348072499926,42.1442176869999,1.7448696144999758,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+26,42.144217687,43.88954081624998,1.7453231292499822,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+27,43.88954081624998,45.634863945499966,1.7453231292499822,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+28,45.634863945499966,47.38018707474995,1.7453231292499822,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+29,47.38018707474995,49.12551020399993,1.7453231292499822,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+30,49.125510204,50.85151360525001,1.7260034012500114,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+31,50.85151360525001,52.577517006500024,1.7260034012500114,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+32,52.577517006500024,54.303520407750035,1.7260034012500114,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+33,54.303520407750035,56.02952380900005,1.7260034012500114,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+34,56.029523809,57.793106575500005,1.763582766500008,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+35,57.793106575500005,59.55668934200001,1.763582766500008,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+36,59.55668934200001,61.32027210850002,1.763582766500008,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+37,61.32027210850002,63.08385487500003,1.763582766500008,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+38,63.083854875,64.83853174575002,1.7546768707500178,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+39,64.83853174575002,66.59320861650004,1.7546768707500178,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+40,66.59320861650004,68.34788548725005,1.7546768707500178,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+41,68.34788548725005,70.10256235800007,1.7546768707500178,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+42,70.102562358,71.85798752799997,1.7554251699999668,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+43,71.85798752799997,73.61341269799993,1.7554251699999668,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+44,73.61341269799993,75.3688378679999,1.7554251699999668,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+45,75.3688378679999,77.12426303799987,1.7554251699999668,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+46,77.124263038,78.89484126925005,1.770578231250056,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+47,78.89484126925005,80.66541950050011,1.770578231250056,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+48,80.66541950050011,82.43599773175016,1.770578231250056,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+49,82.43599773175016,84.20657596300022,1.770578231250056,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+50,84.206575963,85.96767006725,1.7610941042499917,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+51,85.96767006725,87.72876417149999,1.7610941042499917,D:7,"(0, 4, 7, 10)","[0, 2, 6, 9]",ok,2.53333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+52,87.72876417149999,89.48985827574998,1.7610941042499917,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+53,89.48985827574998,91.25095237999997,1.7610941042499917,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+54,91.25095238,92.99517573600002,1.7442233560000204,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+55,92.99517573600002,94.73939909200004,1.7442233560000204,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+56,94.73939909200004,96.48362244800006,1.7442233560000204,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+57,96.48362244800006,98.22784580400008,1.7442233560000204,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+58,98.227845804,99.975538548,1.7476927440000054,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+59,99.975538548,101.72323129200001,1.7476927440000054,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+60,101.72323129200001,103.47092403600001,1.7476927440000054,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+61,103.47092403600001,105.21861678000002,1.7476927440000054,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+62,105.21861678,106.973701814,1.7550850339999897,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+63,106.973701814,108.72878684799998,1.7550850339999897,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+64,108.72878684799998,110.48387188199997,1.7550850339999897,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+65,110.48387188199997,112.23895691599996,1.7550850339999897,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+66,112.238956916,114.00227891124996,1.763321995249953,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+67,114.00227891124996,115.76560090649991,1.763321995249953,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+68,115.76560090649991,117.52892290174987,1.763321995249953,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+69,117.52892290174987,119.07182964759357,1.542906745843709,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+70,119.07182964759357,119.29224489699982,0.22041524940624413,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+71,119.292244897,121.01959750475005,1.7273526077500492,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+72,121.01959750475005,122.7469501125001,1.7273526077500492,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+73,122.7469501125001,124.47430272025015,1.7273526077500492,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+74,124.47430272025015,126.2016553280002,1.7273526077500492,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+75,126.201655328,127.96669501049995,1.7650396824999461,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+76,127.96669501049995,129.73173469299968,1.765039682499733,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+77,129.73173469299968,131.4967743754994,1.7650396824997188,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+78,131.4967743754994,133.04118409768665,1.544409722187254,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+79,133.04118409768665,133.26181405799912,0.22062996031246485,G:7/5,"(0, 3, 5, 9)","[2, 5, 7, 11]",ok,2.93333333333333,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+80,133.261814058,135.0214909287499,1.7596768707498995,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+81,135.0214909287499,136.7811677994998,1.7596768707498995,E:maj,"(0, 4, 7)","[4, 8, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+82,136.7811677994998,138.5408446702497,1.7596768707498995,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+83,138.5408446702497,140.3005215409996,1.7596768707498995,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+84,140.300521541,142.0772165524999,1.7766950114998963,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+85,142.0772165524999,143.8539115639998,1.7766950114998963,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+86,143.8539115639998,145.63060657549968,1.7766950114998963,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+87,145.63060657549968,147.40730158699958,1.7766950114998963,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+88,147.407301587,149.15109410399998,1.7437925169999744,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+89,149.15109410399998,150.89488662099996,1.7437925169999744,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+90,150.89488662099996,152.63867913799993,1.7437925169999744,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+91,152.63867913799993,154.3824716549999,1.7437925169999744,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+92,154.382471655,156.02123015825006,1.6387585032500738,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+93,156.02123015825006,157.65998866150014,1.6387585032500738,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+94,157.65998866150014,159.2987471647502,1.6387585032500738,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+95,159.2987471647502,160.73266085509403,1.4339136903438146,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+96,160.73266085509403,160.93750566800028,0.20484481290625922,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09
+97,160.937505668,163.57877551,2.641269842000014,N,,,no_chord,,,1239,1239,Pop music,Will You Love Me Tomorrow,The Shirelles,1961-01-09

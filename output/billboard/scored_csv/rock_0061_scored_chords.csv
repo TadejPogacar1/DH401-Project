@@ -1,0 +1,101 @@
+﻿line_number,start_sec,end_sec,duration_sec,chord,score_key,pitch_classes,parse_status,consonance,fallback_info,id,id_str,group,title,artist,chart_date
+1,0.0,0.05079365,0.05079365,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+2,0.05079365,0.253968253,0.20317460299999998,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+3,0.253968253,1.9305273929354843,1.6765591399354842,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+4,1.9305273929354834,2.209953916258065,0.27942652332258167,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+5,2.2099539162580637,5.563072196129035,3.353118279870971,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+6,5.563072196129025,8.636763952677423,3.0736917565483983,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+7,8.636763952677406,8.916190476000004,0.27942652332259854,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+8,8.916190476,12.270419500749998,3.3542290247499977,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+9,12.270419500749998,15.624648525499996,3.3542290247499977,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+10,15.624648525499996,18.978877550249994,3.3542290247499977,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+11,18.978877550249994,22.33310657499999,3.3542290247499977,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+12,22.333106575,25.64207482900002,3.308968254000021,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+13,25.64207482900002,28.95104308300004,3.308968254000021,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+14,28.95104308300004,32.260011337000066,3.3089682540000247,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+15,32.260011337000066,35.56897959100013,3.308968254000064,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+16,35.568979591,38.81597505599997,3.2469954649999693,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+17,38.81597505599997,42.06297052099994,3.2469954649999693,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+18,42.06297052099994,45.30996598599991,3.2469954649999693,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+19,45.30996598599991,48.55696145099988,3.2469954649999693,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+20,48.556961451,51.81596938750004,3.2590079365000406,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+21,51.81596938750004,55.07497732400008,3.2590079365000406,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+22,55.07497732400008,56.7044812922501,1.6295039682500203,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+23,56.7044812922501,58.33398526050012,1.6295039682500203,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+24,58.33398526050012,61.321409202291825,2.987423941791704,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+25,61.321409202291825,61.59299319700016,0.2715839947083367,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+26,61.592993197,64.80110544175004,3.2081122447500405,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+27,64.80110544175004,68.00921768650015,3.2081122447501116,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+28,68.00921768650015,71.21732993125026,3.2081122447501116,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+29,71.21732993125026,74.42544217600037,3.2081122447501116,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+30,74.425442176,77.64046485174994,3.2150226757499354,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+31,77.64046485174994,80.85548752749988,3.2150226757499354,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+32,80.85548752749988,84.07051020324981,3.2150226757499354,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+33,84.07051020324981,87.28553287899975,3.2150226757499354,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+34,87.285532879,90.41405895625006,3.128526077250058,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+35,90.41405895625006,93.54258503350012,3.128526077250058,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+36,93.54258503350012,96.67111111075018,3.128526077250058,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+37,96.67111111075018,99.79963718800023,3.128526077250058,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+38,99.799637188,102.95446711999999,3.154829931999984,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+39,102.95446711999999,106.10929705199997,3.154829931999984,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+40,106.10929705199997,107.68671201799997,1.577414965999992,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+41,107.68671201799997,109.26412698399996,1.577414965999992,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+42,109.26412698399996,110.84154194999995,1.577414965999992,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+43,110.84154194999995,112.41895691599994,1.577414965999992,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+44,112.418956916,114.01370181375002,1.5947448977500187,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+45,114.01370181375002,115.60844671150004,1.5947448977500187,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+46,115.60844671150004,117.20319160925006,1.5947448977500187,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+47,117.20319160925006,118.79793650700007,1.5947448977500187,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+48,118.797936507,121.96018140500004,3.16224489800004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+49,121.96018140500004,125.12242630300008,3.16224489800004,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+50,125.12242630300008,128.28467120100012,3.16224489800004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+51,128.28467120100012,131.44691609900016,3.16224489800004,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+52,131.446916099,134.57951814000003,3.132602041000041,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+53,134.57951814000003,137.71212018100007,3.132602041000041,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+54,137.71212018100007,140.84472222200012,3.132602041000041,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+55,140.84472222200012,143.97732426300016,3.132602041000041,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+56,143.977324263,147.0822789115,3.1049546484999837,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+57,147.0822789115,150.18723355999998,3.1049546484999837,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+58,150.18723355999998,153.29218820849997,3.1049546484999837,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+59,153.29218820849997,156.39714285699995,3.1049546484999837,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+60,156.397142857,159.53623015850002,3.1390873015000125,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+61,159.53623015850002,162.67531746000003,3.1390873015000125,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+62,162.67531746000003,164.24486111075004,1.5695436507500062,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+63,164.24486111075004,165.81440476150004,1.5695436507500062,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+64,165.81440476150004,167.38394841225005,1.5695436507500062,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+65,167.38394841225005,168.95349206300006,1.5695436507500062,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+66,168.953492063,170.5281122445,1.574620181499995,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+67,170.5281122445,172.102732426,1.574620181499995,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+68,172.102732426,173.67735260749998,1.574620181499995,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+69,173.67735260749998,174.9895360920833,1.3121834845833291,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+70,174.9895360920833,175.25197278899998,0.2624366969166658,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+71,175.251972789,178.41109977299985,3.1591269839998404,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+72,178.41109977299985,181.5702267569997,3.1591269839998404,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+73,181.5702267569997,184.72935374099953,3.1591269839998404,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+74,184.72935374099953,187.88848072499937,3.1591269839998404,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+75,187.888480725,191.06968820799986,3.1812074829998664,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+76,191.06968820799986,194.25089569099973,3.1812074829998664,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+77,194.25089569099973,197.4321031739996,3.1812074829998664,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+78,197.4321031739996,200.61331065699946,3.1812074829998664,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+79,200.613310657,203.77623015825014,3.162919501250144,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+80,203.77623015825014,206.9391496595003,3.162919501250144,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+81,206.9391496595003,210.10206916075043,3.162919501250144,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+82,210.10206916075043,213.26498866200058,3.162919501250144,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+83,213.264988662,216.417998866,3.1530102039999974,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+84,216.417998866,219.57100907,3.1530102039999974,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+85,219.57100907,221.147514172,1.5765051019999987,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+86,221.147514172,222.724019274,1.5765051019999987,A:min,"(0, 3, 7)","[0, 4, 9]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+87,222.724019274,224.300524376,1.5765051019999987,B:7,"(0, 4, 7, 10)","[3, 6, 9, 11]",ok,2.53333333333333,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+88,224.300524376,225.61427862766666,1.3137542516666656,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+89,225.61427862766666,225.877029478,0.2627508503333331,C:maj,"(0, 4, 7)","[0, 4, 7]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+90,225.877029478,227.8859297047499,2.0089002267499154,F:maj,"(0, 4, 7)","[0, 5, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+91,227.8859297047499,229.89482993149983,2.0089002267499154,D:maj,"(0, 4, 7)","[2, 6, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+92,229.89482993149983,231.2340967493331,1.339266817833277,G:maj,"(0, 4, 7)","[2, 7, 11]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+93,231.2340967493331,233.91263038499966,2.678533635666554,A:maj,"(0, 4, 7)","[1, 4, 9]",ok,3.8,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+94,233.912630385,236.89116213099993,2.9785317459999305,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+95,236.89116213099993,239.86969387699986,2.9785317459999305,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+96,239.86969387699986,242.8482256229998,2.9785317459999305,E:min,"(0, 3, 7)","[4, 7, 11]",ok,3.4,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+97,242.8482256229998,245.5785463901664,2.730320767166603,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+98,245.5785463901664,245.82675736899972,0.24821097883332754,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+99,245.826757369,252.988662131,7.161904762000006,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
+100,252.988662131,254.275918367,1.2872562359999904,N,,,no_chord,,,61,0061,Rock,I Put A Spell On You,Creedence Clearwater Revival,1968-11-16
