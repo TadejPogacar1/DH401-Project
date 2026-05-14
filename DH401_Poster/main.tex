@@ -1,0 +1,312 @@
+% !TEX program = pdflatex
+% A0 portrait poster for DH401.
+
+\documentclass[final]{beamer}
+\usepackage[orientation=portrait,size=a0,scale=1.0]{beamerposter}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage[scaled=1.0]{helvet}
+\usepackage{microtype}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+
+\definecolor{EPFLRed}{RGB}{255,0,0}
+\definecolor{BodyText}{RGB}{20,20,20}
+\definecolor{MutedText}{RGB}{88,88,88}
+\definecolor{RuleGray}{RGB}{45,45,45}
+\definecolor{SoftRed}{RGB}{255,238,238}
+\definecolor{SoftGray}{RGB}{246,247,249}
+
+\newcommand{\BodyFont}{\fontsize{19}{23}\selectfont}
+\newcommand{\CaptionFont}{\fontsize{13}{17}\selectfont}
+\newcommand{\BodyTextSetup}{%
+  \BodyFont
+  \setlength{\parindent}{0pt}%
+  \setlength{\parskip}{0.14cm}%
+}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamercolor{headline}{bg=EPFLRed,fg=white}
+\setbeamercolor{normal text}{fg=BodyText,bg=white}
+\setbeamerfont{normal text}{size=\BodyFont}
+
+\newlength{\HeaderHeight}
+\newlength{\SideMargin}
+\newlength{\ColumnGap}
+\newlength{\ContentWidth}
+\newlength{\ColumnWidth}
+\setlength{\HeaderHeight}{9.35cm}
+\setlength{\SideMargin}{2.65cm}
+\setlength{\ColumnGap}{2.6cm}
+\setlength{\ContentWidth}{\dimexpr\paperwidth-2\SideMargin\relax}
+\setlength{\ColumnWidth}{\dimexpr(\ContentWidth-\ColumnGap)/2\relax}
+
+\newcommand{\PosterTitle}{Digital Musicology:\\Measuring Consonance Across Classical and Popular Music}
+\newcommand{\PosterSubtitle}{Yifan Zhou, Yibo Yin}
+\newcommand{\PosterAffiliation}{DH-401 Digital Musicology, EPFL}
+
+\setbeamertemplate{headline}{%
+  \leavevmode
+  \begin{beamercolorbox}[wd=\paperwidth,ht=\HeaderHeight,dp=0cm]{headline}
+    \vbox to \HeaderHeight{%
+      \vfil
+      \hbox to \paperwidth{%
+        \hspace*{12.0cm}%
+        \begin{minipage}{50cm}
+          \centering
+          {\bfseries\fontsize{44}{52}\selectfont \PosterTitle\par}
+          \vspace{0.45cm}
+          {\fontsize{26}{32}\selectfont \PosterSubtitle\par}
+          \vspace{0.12cm}
+          {\fontsize{19}{24}\selectfont \PosterAffiliation\par}
+        \end{minipage}%
+        \hfill
+        \raisebox{-1.75cm}{\includegraphics[width=15.2cm]{epfl-logo-white.png}}%
+        \hspace*{3.2cm}%
+      }%
+      \vfil
+    }%
+  \end{beamercolorbox}%
+}
+
+\newcommand{\postersection}[1]{%
+  \par\vspace{0.54cm}
+  {\centering\bfseries\fontsize{25}{30}\selectfont #1\par}
+  \vspace{0.05cm}
+  \noindent\textcolor{RuleGray}{\rule{\linewidth}{0.55pt}}\par
+  \vspace{0.14cm}
+}
+
+\newcommand{\subhead}[1]{%
+  \vspace{0.08cm}
+  {\bfseries\BodyFont #1\par}
+  \vspace{0.08cm}
+}
+
+\newcommand{\captionline}[1]{%
+  \par\vspace{0.04cm}
+  {\centering\CaptionFont\textcolor{MutedText}{#1}\par}
+  \vspace{0.12cm}
+}
+
+\newcommand{\widefig}[3]{%
+  \begin{center}
+    \includegraphics[width=#1\linewidth,height=#2,keepaspectratio]{#3}
+  \end{center}
+}
+
+\newcommand{\sidebyfigs}[5]{%
+  \begin{center}
+    \begin{minipage}[t]{0.485\linewidth}
+      \centering
+      \includegraphics[width=\linewidth,height=#1,keepaspectratio]{#2}
+      \captionline{#3}
+    \end{minipage}\hfill
+    \begin{minipage}[t]{0.485\linewidth}
+      \centering
+      \includegraphics[width=\linewidth,height=#1,keepaspectratio]{#4}
+      \captionline{#5}
+    \end{minipage}
+  \end{center}
+}
+
+\newcommand{\figtextrow}[5]{%
+  \par\vspace{0.06cm}
+  \noindent
+  \begin{minipage}[t]{#1\linewidth}
+    \vspace{0pt}
+    \centering
+    \includegraphics[width=\linewidth,keepaspectratio]{#3}
+    \captionline{#4}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#2\linewidth}
+    \vspace{0pt}
+    \raggedright
+    #5
+  \end{minipage}
+  \par\vspace{0.10cm}
+}
+
+\newcommand{\metric}[3]{%
+  \begin{minipage}[t]{0.31\linewidth}
+    \centering
+    {\bfseries\BodyFont #2\par}
+    \vspace{0.03cm}
+    {\BodyFont #1\par}
+    \vspace{0.03cm}
+    {\CaptionFont\textcolor{MutedText}{#3}\par}
+  \end{minipage}
+}
+
+\newcommand{\refitem}[2]{%
+  \par\noindent{\textbf{[#1]}\ #2\par}
+  \vspace{0.05cm}
+}
+
+\begin{document}
+\begin{frame}[t]
+\vspace*{0.58cm}
+\noindent\hspace*{\SideMargin}%
+\begin{minipage}[t]{\ColumnWidth}
+\justifying
+\BodyTextSetup
+
+\postersection{Abstract}
+This project asks whether chordal consonance can be used as a measurable feature for comparing Classical, Pop, and Rock music. We combine perceptual ratings for dyads, triads, and tetrads with symbolic harmony annotations, aggregate event scores by duration, and examine five views: overall corpus differences, historical trends, decade-level convergence, within-song structure, and binary classification.
+
+The main result is consistent across the analyses: consonance contains a clear stylistic signal. Rock has the highest mean consonance, Pop is intermediate, and Classical is lowest. Classical also shows a strong long-term downward trend, while Billboard Pop and Rock show only weak time trends.
+
+\postersection{Background \& Data}
+Consonance and dissonance usually describe the perceived stability of intervals or chords. Instead of judging a single moment, we score every annotated harmony event and summarize an entire piece or song. This makes it possible to compare large corpora with the same numerical scale.
+
+\vspace{0.18cm}
+\begin{center}
+{\BodyFont
+\begin{tabular}{lccc}
+\toprule
+Corpus & Items & Time variable & Source \\
+\midrule
+Classical & 536 & Composition year & DCML corpora \\
+Pop & 458 & Chart year & McGill Billboard \\
+Rock & 430 & Chart year & McGill Billboard \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+The Classical corpus uses composition year as the time variable. The Billboard corpus uses chart year and is split into Pop and Rock groups for genre-level comparison.
+
+\postersection{Scoring Method}
+Each chord or harmony event is converted into a bass-relative pitch-class set and matched to a perceptual consonance score. The final score for a piece or song is a duration-weighted mean, so longer events contribute more than short passing events.
+
+{\BodyFont
+\[
+  \mathrm{Consonance}_{piece} =
+  \frac{\sum_i d_i\,s_i}{\sum_i d_i}
+\]
+}
+
+\sidebyfigs{8.7cm}
+  {figures/method_k279_progression.png}
+  {Classical example: event-level consonance through time.}
+  {figures/popular_scoring_example.png}
+  {Popular example from output scored chords.}
+
+\postersection{Q1 Overall Comparison}
+The first question compares the complete-piece consonance scores across the three corpora. Under this scoring method, the modern corpora are more consonant on average than the Classical corpus, and Rock is the most consonant group.
+
+\widefig{0.98}{8.2cm}{figures/q1_overall_comparison.png}
+\captionline{Duration-weighted consonance by corpus. Rock is highest, followed by Pop and Classical.}
+
+\begin{center}
+\metric{Classical}{3.219}{mean}
+\hfill
+\metric{Pop}{3.347}{mean}
+\hfill
+\metric{Rock}{3.458}{mean}
+\end{center}
+\vspace{0.18cm}
+The medians follow the same ordering: 3.232 for Classical, 3.395 for Pop, and 3.538 for Rock. Pairwise differences are significant with \(p < 0.001\).
+
+\postersection{Q2 Time Trend}
+\figtextrow{0.55}{0.41}
+  {figures/q2_time_trend.png}
+  {Classical consonance decreases over time; Pop and Rock show only weak positive trends.}
+  {The second question asks whether consonance changes over time inside each corpus. Classical pieces cover 1681--1925 and show a clear downward historical trend. Billboard songs cover 1958--1991 and do not show the same decrease.
+
+  Classical has \(r \approx -0.53\), about \(-0.12\) consonance points per century. Pop has \(r \approx 0.08\), and Rock has \(r \approx 0.10\); these are weak positive chart-year relationships.}
+
+\postersection{Q3 Convergence / Divergence}
+\figtextrow{0.55}{0.41}
+  {figures/q3_decade_variance.png}
+  {Within-decade variance of duration-weighted consonance.}
+  {For the third question, pieces are grouped by decade and we measure the variance of consonance within each decade. Lower variance means the corpus is becoming more similar in consonance; higher variance means it is becoming more diverse.
+
+  Classical shows mild divergence, while Pop and Rock become more convergent by decade-level variance.}
+
+\end{minipage}%
+\hspace{\ColumnGap}%
+\begin{minipage}[t]{\ColumnWidth}
+\justifying
+\BodyTextSetup
+
+\postersection{Q4 Within-Song Structure}
+The fourth question compares positions inside pieces and songs. Each item is divided into ten normalized progress bins from 0\% to 100\%. Events crossing a bin boundary are weighted by the duration that overlaps each bin, which allows long and short pieces to be compared on the same timeline.
+
+\begin{center}
+  \includegraphics[width=0.48\linewidth,height=9.8cm,keepaspectratio]{figures/q4_classical_progress_bins.png}
+  \hfill
+  \includegraphics[width=0.48\linewidth,height=9.8cm,keepaspectratio]{figures/q4_billboard_progress_bins.png}
+\end{center}
+\captionline{Normalized 0--100\% progress bins for Classical pieces and Billboard songs.}
+
+\widefig{0.88}{8.8cm}{figures/q4_section_consonance.png}
+\captionline{Billboard section labels show higher consonance in Pop choruses and outros than verses.}
+
+Classical and Pop are more consonant near beginnings and endings; Rock stays flatter around 3.45--3.47. For Billboard songs, section labels add a more musical interpretation. Pop choruses and outros are more consonant than verses, while Rock remains high and comparatively even across sections.
+
+% \postersection{Supplementary Output Views}
+% The generated output plots provide a second view of the notebook results. They are included to make the poster more visual and to show the same patterns before they are condensed into report figures.
+
+\begin{center}
+  \includegraphics[width=0.78\linewidth,height=7.8cm,keepaspectratio]{figures/supp_pop_rock_chart_year.png}
+\end{center}
+\captionline{Additional Billboard chart-year view from the generated output plots.}
+
+\postersection{Q5 Classification}
+The final question tests whether consonance features alone can distinguish Classical from Popular music. Classical pieces are labeled Classical, while Pop and Rock songs are combined as Popular. Metadata such as title, artist, composer, and year are not used.
+
+\widefig{0.86}{15.2cm}{figures/q5_classification.png}
+\captionline{Random Forest classification using consonance-derived features only.}
+
+\begin{center}
+{\BodyFont
+\begin{tabular}{lcc}
+\toprule
+Class & Precision & Recall \\
+\midrule
+Classical & 0.905 & 0.888 \\
+Popular & 0.933 & 0.944 \\
+\midrule
+Accuracy & \multicolumn{2}{c}{92.3\%} \\
+\bottomrule
+\end{tabular}}
+\end{center}
+
+The strongest features are event-level minimum consonance, standard deviation, median, mean, and lower-percentile consonance. The model's errors are balanced: 18 Classical pieces are predicted as Popular, and 15 Popular songs are predicted as Classical. This suggests that the signal is not just a corpus-size artifact.
+
+\postersection{Key Findings}
+\noindent\textbf{1.} Rock has the highest average consonance, then Pop, then Classical.\par
+\noindent\textbf{2.} Classical music shows a clear long-term decrease in consonance.\par
+\noindent\textbf{3.} Pop and Rock become more convergent in consonance across Billboard decades.\par
+\noindent\textbf{4.} Position matters: Classical and Pop emphasize more consonant openings and endings.\par
+\noindent\textbf{5.} Consonance-only features classify Classical vs. Popular music with 92.3\% accuracy.\par
+
+\postersection{Limitations}
+Consonance captures vertical harmony, not timbre, rhythm, vocal delivery, lyrics, production, arrangement density, distortion, or cultural familiarity. The classifier should therefore be read as a baseline stylistic signal, not a complete model of musical style. The consonance ratings are also based on a specific perceptual experiment, so they should not be treated as universal truths about all listeners or musical cultures.
+
+\postersection{References}
+{\CaptionFont
+\refitem{1}{Haunschild, F. (1998). \textit{Die neue Harmonielehre I: Ein musikalisches Arbeitsbuch f\"ur Klassik, Rock, Pop und Jazz}. AMA Verlag.}
+\refitem{2}{Bowling, D. L., Purves, D., \& Gill, K. Z. (2017). \textit{Vocal similarity predicts the relative attraction of musical chords}. Proceedings of the National Academy of Sciences of the United States of America, 115(1), 216--221.}
+\refitem{3}{Digital and Computational Musicology Lab (DCMLab). \textit{DCML corpora}. Accessed 2026-05-04.}
+\refitem{4}{McGill University. \textit{The McGill Billboard Project (Chord Analysis Dataset)}. Accessed 2026-05-04.}
+\refitem{5}{Harrison, P. M. C., \& Pearce, M. T. (2020). \textit{Simultaneous consonance in music perception and composition}. Psychological Review, 127(2), 216--244.}
+\refitem{6}{Lahdelma, I., \& Eerola, T. (2020). \textit{Cultural familiarity and musical expertise impact the pleasantness of consonance/dissonance but not its perceived tension}. Scientific Reports, 10, 8693.}
+\refitem{7}{Yust, J. (2019). \textit{Stylistic information in pitch-class distributions}. Journal of New Music Research, 48(3), 217--231.}
+\refitem{8}{Moss, F. C., Lieck, R., \& Rohrmeier, M. (2024). \textit{Computational modeling of interval distributions in tonal space reveals paradigmatic stylistic changes in Western music history}. Humanities and Social Sciences Communications, 11, 684.}
+\refitem{9}{Caplin, W. E. (2018). \textit{Beyond the Classical Cadence: Thematic Closure in Early Romantic Music}. Music Theory Spectrum, 40(1), 1--26.}
+\refitem{10}{Caplin, W. E. (2024). \textit{Cadence: A Study of Closure in Tonal Music}. Oxford University Press.}
+\refitem{11}{Mauch, M., MacCallum, R. M., Levy, M., \& Leroi, A. M. (2015). \textit{The evolution of popular music: USA 1960--2010}. Royal Society Open Science, 2, 150081.}
+\refitem{12}{de Clercq, T., \& Temperley, D. (2011). \textit{A corpus analysis of rock harmony}. Popular Music, 30(1), 47--70.}
+\refitem{13}{Everett, W. (2004). \textit{Making sense of rock's tonal systems}. Music Theory Online, 10(4).}
+\refitem{14}{Byron, T. P., Rushworth, C. T., \& Stewart, M. J. (2024). \textit{Popular Music Excerpts Are Rated As More Memorable And Salient If They Involve Vocals, Compound Hooks, and Choruses}. Music Perception, 42(3), 197--206.}}
+
+\end{minipage}
+\end{frame}
+\end{document}

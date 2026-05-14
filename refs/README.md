@@ -31,9 +31,15 @@ Downloaded PDFs for the sources cited in `conclusion.md`.
 - `byron_rushworth_stewart_2024_popular_music_excerpts_hooks.pdf`
   - Source: University of Wollongong / Figshare
   - URL: https://ndownloader.figshare.com/files/51624074
+- `harrison_pearce_2020_simultaneous_consonance_psychological_review.pdf`
+  - Source: Max Planck Society repository mirror
+  - URL: https://pure.mpg.de/rest/items/item_3257902_1/component/file_3257903/content
+- `caplin_2024_cadence_oup_preview.pdf`
+  - Source: public ebook preview PDF
+  - URL: https://api.pageplace.de/preview/DT0400.9780190056452_A49982822/preview-9780190056452_A49982822.pdf
 
 ## Not Downloaded
 
 - Caplin, W. E. (2024). *Cadence: A Study of Closure in Tonal Music*. Oxford University Press.
-  - Reason: this is a copyrighted OUP book/e-book, not a freely available article PDF. The OUP PDF endpoints returned `403 Forbidden`, and I did not use pirate mirrors.
-  - DOI: https://doi.org/10.1093/oso/9780190056445.001.0001
+  - Note: the full OUP ebook remains copyrighted. The local `caplin_2024_cadence_oup_preview.pdf` is only a public preview, used to verify the title page, copyright page, publisher, ISBNs, and DOI.
+  - Official DOI page: https://doi.org/10.1093/oso/9780190056445.001.0001
